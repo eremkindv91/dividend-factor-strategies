@@ -1,85 +1,254 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T15:16:22+03:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:43:57+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские и азиатские фондовые индексы закрылись ростом, цены на нефть Brent снижаются.",
+  "external_backdrop": "Индексы США и Японии выросли, Hang Seng и нефть Brent снизились.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7297.49",
-      "change_pct": "+1.60%",
-      "as_of": "2026-11-27",
+      "value": "7344.73",
+      "change_pct": "+0.65%",
+      "as_of": "2026-11-30",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "24129.50",
-      "change_pct": "+2.31%",
-      "as_of": "2026-11-27",
+      "value": "24479.21",
+      "change_pct": "+1.45%",
+      "as_of": "2026-11-30",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "60070.75",
-      "change_pct": "+2.32%",
-      "as_of": "2026-11-30",
+      "value": "60455.73",
+      "change_pct": "+0.64%",
+      "as_of": "2026-12-01",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22902.43",
-      "change_pct": "+0.92%",
-      "as_of": "2026-11-30",
+      "value": "22743.24",
+      "change_pct": "-0.70%",
+      "as_of": "2026-12-01",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "88.65",
-      "change_pct": "-7.11%",
-      "as_of": "2026-11-30",
+      "value": "89.20",
+      "change_pct": "-6.75%",
+      "as_of": "2026-12-01",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3674.40",
-      "change_pct": "+0.96%",
-      "as_of": "2026-11-30",
+      "value": "3664.10",
+      "change_pct": "-0.05%",
+      "as_of": "2026-12-01",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2337.46",
-      "change_pct": "-1.23%",
-      "as_of": "2026-11-30 15:16:19",
+      "value": "2341.68",
+      "change_pct": "+0.04%",
+      "as_of": "2026-12-01 08:43:55",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "895.00",
-      "change_pct": "-1.23%",
-      "as_of": "2026-11-30 15:16:20",
+      "value": "895.58",
+      "change_pct": "+0.04%",
+      "as_of": "2026-12-01 08:43:55",
       "group": "ru_equity"
-    },
-    {
-      "name": "USD/RUB",
-      "value": "82.94",
-      "change_pct": "+0.01%",
-      "as_of": "2026-11-30 15:16:11",
-      "group": "fx"
-    },
-    {
-      "name": "CNY/RUB",
-      "value": "12.36",
-      "change_pct": "+0.38%",
-      "as_of": "2026-11-30 15:16:21",
-      "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "minfin-ofz-floater-1trln",
-      "headline": "Минфин РФ зарегистрировал новый выпуск ОФЗ-ПК 29032 объемом один триллион рублей",
-      "context": "Предлагать новый выпуск флоатера ведомство сможет начиная с 9 декабря 2026 года.",
+      "id": "rosneft-9m-net-profit",
+      "headline": "Чистая прибыль Роснефти за девять месяцев выросла на 70%",
+      "context": "Издание Коммерсантъ сообщает о росте чистой прибыли компании по итогам девяти месяцев.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/395408"
+        }
+      ],
+      "published_at": "2026-12-01T08:00:00+03:00"
+    },
+    {
+      "id": "gazprom-ndpi-deduction-law",
+      "headline": "Подписан закон об увеличении налогового вычета по НДПИ для Газпрома",
+      "context": "Налоговый вычет увеличится до 8 млрд рублей в месяц с августа 2029 года за счет повышения налогов для независимых производителей.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1381656.php"
+        }
+      ],
+      "published_at": "2026-12-01T07:33:00+03:00"
+    },
+    {
+      "id": "crypto-trading-starts-moscow-spb-exchanges",
+      "headline": "Московская и СПБ биржа запускают торги криптовалютами 1 декабря",
+      "context": "Торги на Московской бирже будут проходить с 09:00 до 23:50 МСК.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87391"
+        },
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1381660.php"
+        }
+      ],
+      "published_at": "2026-12-01T08:29:00+03:00"
+    },
+    {
+      "id": "tech-tax-postponed-december-27",
+      "headline": "Правительство отложило введение технологического сбора до 27 декабря",
+      "context": "Сроки введения сбора перенесены по просьбе производителей электроники.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87390"
+        }
+      ],
+      "published_at": "2026-12-01T08:23:00+03:00"
+    },
+    {
+      "id": "spb-exchange-cfa-registry-removed",
+      "headline": "ЦБ исключил Петербургскую биржу из реестра операторов ЦФА",
+      "context": "На площадки объяснили решение сменой приоритетов развития.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318880"
+        }
+      ],
+      "published_at": "2026-12-01T07:44:00+03:00"
+    },
+    {
+      "id": "moldova-gazprom-infrastructure",
+      "headline": "Власти Молдавии рассматривают изъятие газовой инфраструктуры у Газпрома",
+      "context": "Власти страны обсуждают вывод Газпрома из числа собственников газораспределительной системы.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1381653.php"
+        }
+      ],
+      "published_at": "2026-12-01T07:20:00+03:00"
+    },
+    {
+      "id": "federal-budget-2027-signed",
+      "headline": "Президент подписал закон о федеральном бюджете на 2027 год",
+      "context": "Доходы бюджета в 2027 году запланированы на уровне 43,3 трлн рублей, расходы составят 48,8 трлн рублей.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87387"
+        }
+      ],
+      "published_at": "2026-11-30T22:03:00+03:00"
+    },
+    {
+      "id": "us-united-fidelity-bank-closed",
+      "headline": "Регуляторы США закрыли банк United Fidelity с активами 5,9 млрд долларов",
+      "context": "Организация стала седьмым закрытым американским банком с начала 2026 года.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318853"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24937"
+        }
+      ],
+      "published_at": "2026-11-30T19:45:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "putin-signs-tax-amendments-windfall-tax",
+      "headline": "Президент подписал пакет законов о налоговых поправках и налоге на сверхдоходы",
+      "context": "Документы включают изменения по НДФЛ и введенный налог на сверхдоходы для добывающих компаний.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9146263"
+        },
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/395359"
+        }
+      ],
+      "published_at": "2026-11-30T18:39:00+03:00"
+    },
+    {
+      "id": "diasoft-additional-dividend-9m",
+      "headline": "Совет директоров Диасофта рекомендовал дополнительные дивиденды в 48 рублей на акцию",
+      "context": "Выплата производится за девять месяцев 2026 года в дополнение к ранее рекомендованным 16 рублям.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@mozgovikresearch",
+          "url": "https://t.me/mozgovikresearch/4060"
+        }
+      ],
+      "published_at": "2026-11-30T17:11:00+03:00"
+    },
+    {
+      "id": "cb-restricts-crypto-hostile-non-residents",
+      "headline": "Центробанк приостановил на полгода операции с цифровыми активами для недружественных нерезидентов",
+      "context": "Ограничения введены с 1 декабря для предотвращения обхода лимитов на вывод капитала.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24928"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318781"
+        }
+      ],
+      "published_at": "2026-11-30T15:32:00+03:00"
+    },
+    {
+      "id": "minfin-floater-1-trillion-ofz",
+      "headline": "Минфин зарегистрировал выпуск ОФЗ-флоатера объемом 1 трлн рублей",
+      "context": "Размещение нового выпуска облигаций федерального займа запланировано на 9 декабря 2026 года.",
       "category": "macro",
       "investment_relevant": true,
       "importance": 5,
@@ -87,146 +256,167 @@
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/318757"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/11/30/1416596-vipusk-ofz-pk-1-trln"
         }
       ],
-      "published_at": "2026-11-30T12:56:00+03:00"
+      "published_at": "2026-11-30T13:44:00+03:00"
     },
     {
-      "id": "aeroflot-ifrs-9m-2026",
-      "headline": "Чистая прибыль Аэрофлота по МСФО за девять месяцев упала до 18,6 миллиарда рублей",
-      "context": "Выручка компании за тот же период выросла на 7,4% до 726,6 миллиарда рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
+      "id": "cbr-october-inflation-acceleration",
+      "headline": "Банк России зафиксировал ускорение роста цен в октябре",
+      "context": "Согласно релизу регулятора, октябрьские темпы роста цен превысили показатели сентября.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
       "sources": [
         {
-          "name": "Interfax",
-          "url": "https://t.me/interfax_news/383169"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/395363"
         },
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1381299.php"
+          "url": "https://smart-lab.ru/blog/1381540.php"
         }
       ],
-      "published_at": "2026-11-30T12:31:00+03:00"
+      "published_at": "2026-11-30T18:41:00+03:00"
     },
     {
-      "id": "mintsifry-tax-deferral-yandex-vk",
-      "headline": "Минцифры предложило дать годовую отсрочку по уплате налогов для Яндекса и VK",
-      "context": "Налоговые стимулы направлены на высвобождение ресурсов компаний для инвестиций в создание ЦОДов.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9145987"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/318740"
-        }
-      ],
-      "published_at": "2026-11-30T12:11:00+03:00"
-    },
-    {
-      "id": "chernogorsky-gok-launch-december",
-      "headline": "Русская платина запустит первую очередь Черногорского ГОКа в Арктике 2 декабря",
-      "context": "О завершении строительства медно-никелевого кластера главе государства доложил совладелец компании Муса Бажаев.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Interfax",
-          "url": "https://t.me/interfax_news/383152"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416579-putin-vstretilsya"
-        }
-      ],
-      "published_at": "2026-11-30T13:46:00+03:00"
-    },
-    {
-      "id": "precious-metals-export-ban-extension",
-      "headline": "Правительство России продлило запрет на вывоз лома драгоценных металлов до конца мая 2027 года",
-      "context": "Временное ограничение распространяется на вывоз отходов и лома драгоценных металлов с 1 декабря.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/11/30/1416582-kabmin-prodlil"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9145916"
-        }
-      ],
-      "published_at": "2026-11-30T13:31:00+03:00"
-    },
-    {
-      "id": "ozon-opens-freight-platform",
-      "headline": "Ozon открыл доступ к платформе магистральных перевозок Вози Ozon для внешних грузоотправителей",
-      "context": "Сторонние компании смогут размещать заказы на перевозку между логистическими объектами по аукционной модели.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/318675"
-        }
-      ],
-      "published_at": "2026-11-30T10:59:00+03:00"
-    },
-    {
-      "id": "banks-crypto-wallets-launch",
-      "headline": "Т-Банк и Сбербанк запустили сервисы криптокошельков в своих мобильных приложениях",
-      "context": "Запуск сервисов проходит накануне начала спотовых торгов цифровыми активами на российских биржах.",
+      "id": "long-term-deposits-insurance-increase",
+      "headline": "Подписан закон об увеличении страховки по длинным вкладам до 2 млн рублей",
+      "context": "Повышенный лимит страхового возмещения в российских банках заработает с 1 января 2027 года.",
       "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/318659"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1381534.php"
         },
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/finance/news/2026/11/30/1416577-prilozhenii-sberbanka"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/395358"
         }
       ],
-      "published_at": "2026-11-30T10:13:00+03:00"
+      "published_at": "2026-11-30T18:30:00+03:00"
     },
     {
-      "id": "vtb-key-rate-forecast-2030",
-      "headline": "ВТБ спрогнозировал снижение ключевой ставки Банка России ниже 10% только к 2030 году",
-      "context": "Первый зампред ВТБ Дмитрий Пьянов отметил сохранение проинфляционных рисков в экономике.",
-      "category": "cb_policy",
+      "id": "glorax-share-buyback-ipo-offer",
+      "headline": "Девелопер Glorax выкупил акции на 1,44 млрд рублей по оферте",
+      "context": "Доля акций компании в свободном обращении снизилась до 13,6%.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9146248"
+        }
+      ],
+      "published_at": "2026-11-30T18:19:00+03:00"
+    },
+    {
+      "id": "cbr-bankruptcy-borrowers-growth-h1",
+      "headline": "Число заемщиков с признаками банкротства выросло на 28% в первом полугодии",
+      "context": "По данным Банка России, количество таких физлиц достигло 349 тысяч человек.",
+      "category": "banks",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": ""
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/383225"
         }
       ],
-      "published_at": "2026-11-30T10:00:00+03:00"
+      "published_at": "2026-11-30T18:14:00+03:00"
+    },
+    {
+      "id": "tbank-crypto-wallet-launch",
+      "headline": "Т-Банк запустил сервис внебиржевой торговли криптовалютой в приложении",
+      "context": "Покупка Bitcoin и Ethereum доступна клиентам после прохождения теста Банка России.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24921"
+        },
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87377"
+        }
+      ],
+      "published_at": "2026-11-30T16:45:00+03:00"
+    },
+    {
+      "id": "digital-ministry-tax-deferral-vk-yandex",
+      "headline": "Минцифры предложило предоставить годовую отсрочку по налогам для VK и Яндекса",
+      "context": "Мера по отсрочке налога на прибыль и страховых взносов предложена после атак на дата-центры.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318740"
+        }
+      ],
+      "published_at": "2026-11-30T13:05:00+03:00"
+    },
+    {
+      "id": "cbr-official-ruble-rates-dec-1",
+      "headline": "Центробанк установил официальный курс доллара на 1 декабря на уровне 82,37 рубля",
+      "context": "Официальный курс юаня составил 12,37 рубля, евро — 90,25 рубля.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318800"
+        },
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1381514.php"
+        }
+      ],
+      "published_at": "2026-11-30T18:15:00+03:00"
+    },
+    {
+      "id": "digital-depositories-crypto-rules",
+      "headline": "Центробанк разрешил цифровым депозитариям расширить список хранимых криптовалют",
+      "context": "Перечень активов для хранения будут устанавливать сами депозитарии.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318772"
+        }
+      ],
+      "published_at": "2026-11-30T15:06:00+03:00"
+    },
+    {
+      "id": "anthropic-claude-russian-accounts-blocked",
+      "headline": "Разработчик ИИ Anthropic заблокировал 90% российских аккаунтов сервиса Claude",
+      "context": "Ограничения введены после обновления политики поддерживаемых регионов.",
+      "category": "tech",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/318750"
+        }
+      ],
+      "published_at": "2026-11-30T13:12:00+03:00"
     }
   ],
-  "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
-    "last_trading_day": "2026-11-27"
+    "kind": "premarket",
+    "title": "Сводка до открытия",
+    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "last_trading_day": "2026-11-30"
   }
 }
