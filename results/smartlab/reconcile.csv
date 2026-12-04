@@ -2,7 +2,7 @@ ticker,year,sl_field,panel_col,panel_mln,smartlab_mln,ratio,action,currency,sour
 ABIO,2024,revenue,revenue_mln,1521.5,1520.0,0.999,match,RUB,https://smart-lab.ru/q/ABIO/f/y/
 ABIO,2025,revenue,revenue_mln,1720.0,1720.0,1.0,match,RUB,https://smart-lab.ru/q/ABIO/f/y/
 ABIO,2024,net_income,net_profit_mln,241.2,215.0,0.892,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ABIO/f/y/
-ABIO,2025,net_income,net_profit_mln,,97.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ABIO/f/y/
+ABIO,2025,net_income,net_profit_mln,97.0,97.0,1.0,match,RUB,https://smart-lab.ru/q/ABIO/f/y/
 ABIO,2024,ebitda,ebitda_mln,321.2,322.0,1.002,flag(needs_mapping),RUB,https://smart-lab.ru/q/ABIO/f/y/
 ABIO,2025,ebitda,ebitda_mln,215.0,215.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ABIO/f/y/
 ABIO,2024,assets,assets_mln,2671.4,2670.0,0.999,match,RUB,https://smart-lab.ru/q/ABIO/f/y/
@@ -42,7 +42,7 @@ ABRD,2025,fcf,FCF,,868.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/A
 AFKS,2024,revenue,revenue_mln,1231607.0,1230000.0,0.999,match,RUB,https://smart-lab.ru/q/AFKS/f/y/
 AFKS,2025,revenue,revenue_mln,1332000.0,1332000.0,1.0,match,RUB,https://smart-lab.ru/q/AFKS/f/y/
 AFKS,2024,net_income,net_profit_mln,-11013.0,-26200.0,2.379,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/AFKS/f/y/
-AFKS,2025,net_income,net_profit_mln,,-222200.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/AFKS/f/y/
+AFKS,2025,net_income,net_profit_mln,-222200.0,-222200.0,1.0,match,RUB,https://smart-lab.ru/q/AFKS/f/y/
 AFKS,2024,ebitda,ebitda_mln,319980.0,316300.0,0.988,flag(needs_mapping),RUB,https://smart-lab.ru/q/AFKS/f/y/
 AFKS,2025,ebitda,ebitda_mln,306200.0,306200.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/AFKS/f/y/
 AFKS,2024,assets,assets_mln,2761416.0,2778000.0,1.006,match,RUB,https://smart-lab.ru/q/AFKS/f/y/
@@ -142,7 +142,7 @@ AMEZ,2025,fcf,FCF,,-2340.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 APRI,2024,revenue,revenue_mln,22956.3,23300.0,1.015,match,RUB,https://smart-lab.ru/q/APRI/f/y/
 APRI,2025,revenue,revenue_mln,25000.0,25000.0,1.0,match,RUB,https://smart-lab.ru/q/APRI/f/y/
 APRI,2024,net_income,net_profit_mln,2638.9,1710.0,0.648,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/APRI/f/y/
-APRI,2025,net_income,net_profit_mln,,2140.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/APRI/f/y/
+APRI,2025,net_income,net_profit_mln,2140.0,2140.0,1.0,match,RUB,https://smart-lab.ru/q/APRI/f/y/
 APRI,2024,ebitda,ebitda_mln,5788.9,7560.0,1.306,flag(needs_mapping),RUB,https://smart-lab.ru/q/APRI/f/y/
 APRI,2025,ebitda,ebitda_mln,9560.0,9560.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/APRI/f/y/
 APRI,2024,assets,assets_mln,61159.8,61500.0,1.006,match,RUB,https://smart-lab.ru/q/APRI/f/y/
@@ -162,15 +162,15 @@ APRI,2025,fcf,FCF,,-10500.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 APTK,2024,revenue,revenue_mln,87163.0,87200.0,1.0,match,RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2025,revenue,revenue_mln,117400.0,105600.0,0.899,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,net_income,net_profit_mln,267.0,866.0,3.243,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/APTK/f/y/
-APTK,2025,net_income,net_profit_mln,,263.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/APTK/f/y/
+APTK,2025,net_income,net_profit_mln,263.0,263.0,1.0,match,RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,ebitda,ebitda_mln,13363.0,6700.0,0.501,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2025,ebitda,ebitda_mln,8500.0,8500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,assets,assets_mln,60786.0,60800.0,1.0,match,RUB,https://smart-lab.ru/q/APTK/f/y/
-APTK,2025,assets,assets_mln,,64100.0,,FILL,RUB,https://smart-lab.ru/q/APTK/f/y/
+APTK,2025,assets,assets_mln,64100.0,64100.0,1.0,match,RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,net_assets,equity_mln,-7564.0,-7560.0,0.999,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2025,net_assets,equity_mln,64800.0,-7300.0,-0.113,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,debt,total_debt_mln,23100.0,23100.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
-APTK,2025,debt,total_debt_mln,,23200.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/APTK/f/y/
+APTK,2025,debt,total_debt_mln,23200.0,23200.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,net_debt,net_debt_mln,40111.0,21200.0,0.529,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2025,net_debt,net_debt_mln,0.0,21800.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
 APTK,2024,ocf,CFO_,6490.0,6490.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/APTK/f/y/
@@ -182,7 +182,7 @@ APTK,2025,fcf,FCF,,-397.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 AQUA,2024,revenue,revenue_mln,31545.6,31600.0,1.002,match,RUB,https://smart-lab.ru/q/AQUA/f/y/
 AQUA,2025,revenue,revenue_mln,24600.0,24600.0,1.0,match,RUB,https://smart-lab.ru/q/AQUA/f/y/
 AQUA,2024,net_income,net_profit_mln,7761.8,10300.0,1.327,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/AQUA/f/y/
-AQUA,2025,net_income,net_profit_mln,,2130.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/AQUA/f/y/
+AQUA,2025,net_income,net_profit_mln,2130.0,2130.0,1.0,match,RUB,https://smart-lab.ru/q/AQUA/f/y/
 AQUA,2024,ebitda,ebitda_mln,10127.6,12500.0,1.234,flag(needs_mapping),RUB,https://smart-lab.ru/q/AQUA/f/y/
 AQUA,2025,ebitda,ebitda_mln,5700.0,5700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/AQUA/f/y/
 AQUA,2024,assets,assets_mln,58762.5,58800.0,1.001,match,RUB,https://smart-lab.ru/q/AQUA/f/y/
@@ -222,7 +222,7 @@ ASSB,2025,fcf,FCF,,742.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/A
 ASTR,2024,revenue,revenue_mln,17206.1,17200.0,1.0,match,RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2025,revenue,revenue_mln,20400.0,20400.0,1.0,match,RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2024,net_income,net_profit_mln,6040.7,6470.0,1.071,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ASTR/f/y/
-ASTR,2025,net_income,net_profit_mln,,6300.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ASTR/f/y/
+ASTR,2025,net_income,net_profit_mln,6300.0,6300.0,1.0,match,RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2024,ebitda,ebitda_mln,6598.2,7000.0,1.061,flag(needs_mapping),RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2025,ebitda,ebitda_mln,8370.0,8370.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2024,assets,assets_mln,19172.2,19200.0,1.001,match,RUB,https://smart-lab.ru/q/ASTR/f/y/
@@ -240,7 +240,7 @@ ASTR,2025,capex,CAPEX_,,4420.0,,skip_empty(needs_mapping),RUB,https://smart-lab.
 ASTR,2024,fcf,FCF,1380.0,1350.0,0.978,flag(needs_mapping),RUB,https://smart-lab.ru/q/ASTR/f/y/
 ASTR,2025,fcf,FCF,,1190.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/ASTR/f/y/
 AVAN,2024,net_income,net_profit_mln,5040.2,5040.0,1.0,match,RUB,https://smart-lab.ru/q/AVAN/f/y/
-AVAN,2025,net_income,net_profit_mln,,5850.0,,FILL,RUB,https://smart-lab.ru/q/AVAN/f/y/
+AVAN,2025,net_income,net_profit_mln,5850.0,5850.0,1.0,match,RUB,https://smart-lab.ru/q/AVAN/f/y/
 BANE,2024,revenue,revenue_mln,1142767.0,1143000.0,1.0,match,RUB,https://smart-lab.ru/q/BANE/f/y/
 BANE,2025,revenue,revenue_mln,1002000.0,1002000.0,1.0,match,RUB,https://smart-lab.ru/q/BANE/f/y/
 BANE,2024,net_income,net_profit_mln,103873.0,104700.0,1.008,match,RUB,https://smart-lab.ru/q/BANE/f/y/
@@ -316,7 +316,7 @@ BELU,2025,fcf,FCF,,4870.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 BISVP,2024,revenue,revenue_mln,25904.2,25900.0,1.0,match,RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
 BISVP,2025,revenue,revenue_mln,25100.0,25100.0,1.0,match,RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
 BISVP,2024,net_income,net_profit_mln,878.8,545.0,0.62,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
-BISVP,2025,net_income,net_profit_mln,,1370.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
+BISVP,2025,net_income,net_profit_mln,1370.0,1370.0,1.0,match,RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
 BISVP,2024,ebitda,ebitda_mln,7578.3,7190.0,0.949,flag(needs_mapping),RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
 BISVP,2025,ebitda,ebitda_mln,5810.0,5810.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
 BISVP,2024,assets,assets_mln,39421.1,39400.0,0.999,match,RUB,https://smart-lab.ru/q/BISV/f/y/ (←BISV)
@@ -364,7 +364,7 @@ BSPB,2025,net_income,net_profit_mln,39700.0,37800.0,0.952,match,RUB,https://smar
 BSPBP,2024,net_income,net_profit_mln,50779.0,50300.0,0.991,match,RUB,https://smart-lab.ru/q/BSPB/f/y/ (←BSPB)
 BSPBP,2025,net_income,net_profit_mln,37800.0,37800.0,1.0,match,RUB,https://smart-lab.ru/q/BSPB/f/y/ (←BSPB)
 CARM,2024,revenue,revenue_mln,2079.7,3120.0,1.5,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/CARM/f/y/
-CARM,2025,revenue,revenue_mln,,3330.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/CARM/f/y/
+CARM,2025,revenue,revenue_mln,3330.0,3330.0,1.0,match,RUB,https://smart-lab.ru/q/CARM/f/y/
 CARM,2024,net_income,net_profit_mln,234.7,235.0,1.001,match,RUB,https://smart-lab.ru/q/CARM/f/y/
 CARM,2025,net_income,net_profit_mln,2.0,2.0,1.0,match,RUB,https://smart-lab.ru/q/CARM/f/y/
 CARM,2024,assets,assets_mln,8333.8,8330.0,1.0,match,RUB,https://smart-lab.ru/q/CARM/f/y/
@@ -424,7 +424,7 @@ CHMF,2025,fcf,FCF,-30500.0,-30500.0,1.0,flag(needs_mapping),RUB,https://smart-la
 CNRU,2024,revenue,revenue_mln,12987.0,13000.0,1.001,match,RUB,https://smart-lab.ru/q/CNRU/f/y/
 CNRU,2025,revenue,revenue_mln,15200.0,15200.0,1.0,match,RUB,https://smart-lab.ru/q/CNRU/f/y/
 CNRU,2024,net_income,net_profit_mln,2464.0,1700.0,0.69,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/CNRU/f/y/
-CNRU,2025,net_income,net_profit_mln,,2660.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/CNRU/f/y/
+CNRU,2025,net_income,net_profit_mln,2660.0,2660.0,1.0,match,RUB,https://smart-lab.ru/q/CNRU/f/y/
 CNRU,2024,ebitda,ebitda_mln,2977.0,3210.0,1.078,flag(needs_mapping),RUB,https://smart-lab.ru/q/CNRU/f/y/
 CNRU,2025,ebitda,ebitda_mln,3930.0,3930.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/CNRU/f/y/
 CNRU,2024,assets,assets_mln,13045.0,13100.0,1.004,match,RUB,https://smart-lab.ru/q/CNRU/f/y/
@@ -518,17 +518,17 @@ DELI,2025,capex,CAPEX_,,555.0,,skip_empty(needs_mapping),RUB,https://smart-lab.r
 DELI,2024,fcf,FCF,4760.0,-6940.0,-1.458,flag(needs_mapping),RUB,https://smart-lab.ru/q/DELI/f/y/
 DELI,2025,fcf,FCF,,-5630.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/DELI/f/y/
 DIAS,2024,revenue,revenue_mln,9139.7,10100.0,1.105,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,revenue,revenue_mln,,9780.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,revenue,revenue_mln,9780.0,9780.0,1.0,match,RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,net_income,net_profit_mln,3058.3,2400.0,0.785,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,net_income,net_profit_mln,,1110.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,net_income,net_profit_mln,1110.0,1110.0,1.0,match,RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,ebitda,ebitda_mln,3624.9,2950.0,0.814,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,ebitda,ebitda_mln,,1940.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,ebitda,ebitda_mln,1940.0,1940.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,assets,assets_mln,8616.0,8550.0,0.992,match,RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,assets,assets_mln,,8520.0,,FILL,RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,assets,assets_mln,8520.0,8520.0,1.0,match,RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,net_assets,equity_mln,6082.2,6660.0,1.095,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,net_assets,equity_mln,,5320.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,net_assets,equity_mln,5320.0,5320.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,debt,total_debt_mln,0.0,0.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
-DIAS,2025,debt,total_debt_mln,,461.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/DIAS/f/y/
+DIAS,2025,debt,total_debt_mln,461.0,461.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,net_debt,net_debt_mln,-2953.1,-790.0,0.268,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2025,net_debt,net_debt_mln,,-900.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
 DIAS,2024,ocf,CFO_,1620.0,1620.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DIAS/f/y/
@@ -564,7 +564,7 @@ DOMRF,2025,ocf,CFO_,-607000.0,-607000.0,1.0,flag(needs_mapping),RUB,https://smar
 DVEC,2024,revenue,revenue_mln,183510.0,183500.0,1.0,match,RUB,https://smart-lab.ru/q/DVEC/f/y/
 DVEC,2025,revenue,revenue_mln,179200.0,179200.0,1.0,match,RUB,https://smart-lab.ru/q/DVEC/f/y/
 DVEC,2024,net_income,net_profit_mln,3050.0,2760.0,0.905,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/DVEC/f/y/
-DVEC,2025,net_income,net_profit_mln,,5290.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/DVEC/f/y/
+DVEC,2025,net_income,net_profit_mln,5290.0,5290.0,1.0,match,RUB,https://smart-lab.ru/q/DVEC/f/y/
 DVEC,2024,ebitda,ebitda_mln,7569.0,10900.0,1.44,flag(needs_mapping),RUB,https://smart-lab.ru/q/DVEC/f/y/
 DVEC,2025,ebitda,ebitda_mln,14800.0,14800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DVEC/f/y/
 DVEC,2024,assets,assets_mln,97044.0,97000.0,1.0,match,RUB,https://smart-lab.ru/q/DVEC/f/y/
@@ -584,7 +584,7 @@ DVEC,2025,fcf,FCF,,1720.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 DZRD,2024,revenue,revenue_mln,3265.1,3270.0,1.001,match,RUB,https://smart-lab.ru/q/DZRD/f/y/
 DZRD,2025,revenue,revenue_mln,1780.0,1780.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/
 DZRD,2024,net_income,net_profit_mln,-891.2,-1210.0,1.358,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/DZRD/f/y/
-DZRD,2025,net_income,net_profit_mln,,-1310.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/DZRD/f/y/
+DZRD,2025,net_income,net_profit_mln,-1310.0,-1310.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/
 DZRD,2024,ebitda,ebitda_mln,-496.5,-402.0,0.81,flag(needs_mapping),RUB,https://smart-lab.ru/q/DZRD/f/y/
 DZRD,2025,ebitda,ebitda_mln,1390.0,1390.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DZRD/f/y/
 DZRD,2024,assets,assets_mln,5079.3,5080.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/
@@ -604,7 +604,7 @@ DZRD,2025,fcf,FCF,,-378.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 DZRDP,2024,revenue,revenue_mln,3265.1,3270.0,1.001,match,RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
 DZRDP,2025,revenue,revenue_mln,1780.0,1780.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
 DZRDP,2024,net_income,net_profit_mln,-891.2,-1210.0,1.358,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
-DZRDP,2025,net_income,net_profit_mln,,-1310.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
+DZRDP,2025,net_income,net_profit_mln,-1310.0,-1310.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
 DZRDP,2024,ebitda,ebitda_mln,-496.5,-402.0,0.81,flag(needs_mapping),RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
 DZRDP,2025,ebitda,ebitda_mln,1390.0,1390.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
 DZRDP,2024,assets,assets_mln,5079.3,5080.0,1.0,match,RUB,https://smart-lab.ru/q/DZRD/f/y/ (←DZRD)
@@ -664,7 +664,7 @@ ELFV,2025,fcf,FCF,,7200.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 ELMT,2024,revenue,revenue_mln,44004.0,44000.0,1.0,match,RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2025,revenue,revenue_mln,38600.0,38600.0,1.0,match,RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2024,net_income,net_profit_mln,8273.0,7240.0,0.875,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ELMT/f/y/
-ELMT,2025,net_income,net_profit_mln,,-2170.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ELMT/f/y/
+ELMT,2025,net_income,net_profit_mln,-2170.0,-2170.0,1.0,match,RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2024,ebitda,ebitda_mln,11092.0,11100.0,1.001,flag(needs_mapping),RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2025,ebitda,ebitda_mln,4920.0,4920.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2024,assets,assets_mln,114091.0,114100.0,1.0,match,RUB,https://smart-lab.ru/q/ELMT/f/y/
@@ -682,13 +682,13 @@ ELMT,2025,capex,CAPEX_,,8830.0,,skip_empty(needs_mapping),RUB,https://smart-lab.
 ELMT,2024,fcf,FCF,-15181.0,-12300.0,0.81,flag(needs_mapping),RUB,https://smart-lab.ru/q/ELMT/f/y/
 ELMT,2025,fcf,FCF,,-7790.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/ELMT/f/y/
 ENPG,2024,revenue,revenue_mln,14649.0,16043.7,1.095,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ENPG/f/y/
-ENPG,2025,revenue,revenue_mln,,17786.3,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ENPG/f/y/
+ENPG,2025,revenue,revenue_mln,17786.3,17786.3,1.0,match,RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2024,net_income,net_profit_mln,1348.0,1091.2,0.81,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ENPG/f/y/
-ENPG,2025,net_income,net_profit_mln,,430.2,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ENPG/f/y/
+ENPG,2025,net_income,net_profit_mln,430.2,430.2,1.0,match,RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2024,ebitda,ebitda_mln,2822.0,3205.1,1.136,flag(needs_mapping),RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2025,ebitda,ebitda_mln,2713.6,2713.6,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2024,assets,assets_mln,27473.0,30080.5,1.095,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ENPG/f/y/
-ENPG,2025,assets,assets_mln,,30861.7,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ENPG/f/y/
+ENPG,2025,assets,assets_mln,30861.7,30861.7,1.0,match,RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2024,net_assets,equity_mln,12281.0,8259.8,0.673,flag(needs_mapping),RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2025,net_assets,equity_mln,8501.4,8501.4,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ENPG/f/y/
 ENPG,2024,debt,total_debt_mln,980800.0,11787.0,0.012,flag(needs_mapping),RUB,https://smart-lab.ru/q/ENPG/f/y/
@@ -704,7 +704,7 @@ ENPG,2025,fcf,FCF,,-389.4,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 ETLN,2024,revenue,revenue_mln,130946.0,131000.0,1.0,match,RUB,https://smart-lab.ru/q/ETLN/f/y/
 ETLN,2025,revenue,revenue_mln,153600.0,153600.0,1.0,match,RUB,https://smart-lab.ru/q/ETLN/f/y/
 ETLN,2024,net_income,net_profit_mln,-6914.0,-2000.0,0.289,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ETLN/f/y/
-ETLN,2025,net_income,net_profit_mln,,-22300.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ETLN/f/y/
+ETLN,2025,net_income,net_profit_mln,-22300.0,-22300.0,1.0,match,RUB,https://smart-lab.ru/q/ETLN/f/y/
 ETLN,2024,ebitda,ebitda_mln,19641.0,28700.0,1.461,flag(needs_mapping),RUB,https://smart-lab.ru/q/ETLN/f/y/
 ETLN,2025,ebitda,ebitda_mln,29800.0,29800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ETLN/f/y/
 ETLN,2024,assets,assets_mln,323330.0,336400.0,1.04,match,RUB,https://smart-lab.ru/q/ETLN/f/y/
@@ -744,7 +744,7 @@ EUTR,2025,fcf,FCF,,-19800.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 FEES,2024,revenue,revenue_mln,1505655.0,1506000.0,1.0,match,RUB,https://smart-lab.ru/q/FEES/f/y/
 FEES,2025,revenue,revenue_mln,1834000.0,1834000.0,1.0,match,RUB,https://smart-lab.ru/q/FEES/f/y/
 FEES,2024,net_income,net_profit_mln,-116863.0,-149500.0,1.279,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/FEES/f/y/
-FEES,2025,net_income,net_profit_mln,,141400.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/FEES/f/y/
+FEES,2025,net_income,net_profit_mln,141400.0,141400.0,1.0,match,RUB,https://smart-lab.ru/q/FEES/f/y/
 FEES,2024,ebitda,ebitda_mln,85818.0,519400.0,6.052,flag(needs_mapping),RUB,https://smart-lab.ru/q/FEES/f/y/
 FEES,2025,ebitda,ebitda_mln,668200.0,668200.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FEES/f/y/
 FEES,2024,assets,assets_mln,3445757.0,3446000.0,1.0,match,RUB,https://smart-lab.ru/q/FEES/f/y/
@@ -788,7 +788,7 @@ FIXR,2025,net_income,net_profit_mln,11100.0,11100.0,1.0,match,RUB,https://smart-
 FIXR,2024,ebitda,ebitda_mln,53268.0,33300.0,0.625,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2025,ebitda,ebitda_mln,23300.0,23300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2024,assets,assets_mln,136708.0,123600.0,0.904,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/FIXR/f/y/
-FIXR,2025,assets,assets_mln,,142600.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/FIXR/f/y/
+FIXR,2025,assets,assets_mln,142600.0,142600.0,1.0,match,RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2024,net_assets,equity_mln,48777.0,49700.0,1.019,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2025,net_assets,equity_mln,60900.0,60900.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2024,debt,total_debt_mln,18300.0,18300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
@@ -802,13 +802,13 @@ FIXR,2025,capex,CAPEX_,,10100.0,,skip_empty(needs_mapping),RUB,https://smart-lab
 FIXR,2024,fcf,FCF,21042.0,10300.0,0.489,flag(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FIXR,2025,fcf,FCF,,9400.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/FIXR/f/y/
 FLOT,2024,revenue,revenue_mln,172951.7,141500.0,0.818,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/FLOT/f/y/
-FLOT,2025,revenue,revenue_mln,,88500.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/FLOT/f/y/
+FLOT,2025,revenue,revenue_mln,88500.0,88500.0,1.0,match,RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2024,net_income,net_profit_mln,39261.5,46200.0,1.177,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/FLOT/f/y/
-FLOT,2025,net_income,net_profit_mln,,-52000.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/FLOT/f/y/
+FLOT,2025,net_income,net_profit_mln,-52000.0,-52000.0,1.0,match,RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2024,ebitda,ebitda_mln,90814.9,102100.0,1.124,flag(needs_mapping),RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2025,ebitda,ebitda_mln,43100.0,43100.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2024,assets,assets_mln,618321.9,679700.0,1.099,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/FLOT/f/y/
-FLOT,2025,assets,assets_mln,,542500.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/FLOT/f/y/
+FLOT,2025,assets,assets_mln,542500.0,542500.0,1.0,match,RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2024,net_assets,equity_mln,464870.3,500000.0,1.076,flag(needs_mapping),RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2025,net_assets,equity_mln,354500.0,354500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/FLOT/f/y/
 FLOT,2024,debt,total_debt_mln,12533750.0,135500.0,0.011,flag(needs_mapping),RUB,https://smart-lab.ru/q/FLOT/f/y/
@@ -824,7 +824,7 @@ FLOT,2025,fcf,FCF,,-1060.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 GAZP,2024,revenue,revenue_mln,10714686.0,10715000.0,1.0,match,RUB,https://smart-lab.ru/q/GAZP/f/y/
 GAZP,2025,revenue,revenue_mln,9771000.0,9771000.0,1.0,match,RUB,https://smart-lab.ru/q/GAZP/f/y/
 GAZP,2024,net_income,net_profit_mln,1318710.0,1461000.0,1.108,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/GAZP/f/y/
-GAZP,2025,net_income,net_profit_mln,,1074000.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/GAZP/f/y/
+GAZP,2025,net_income,net_profit_mln,1074000.0,1074000.0,1.0,match,RUB,https://smart-lab.ru/q/GAZP/f/y/
 GAZP,2024,ebitda,ebitda_mln,3076172.0,3108000.0,1.01,flag(needs_mapping),RUB,https://smart-lab.ru/q/GAZP/f/y/
 GAZP,2025,ebitda,ebitda_mln,2918000.0,2918000.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/GAZP/f/y/
 GAZP,2024,assets,assets_mln,30698255.0,30698000.0,1.0,match,RUB,https://smart-lab.ru/q/GAZP/f/y/
@@ -1004,7 +1004,7 @@ HNFG,2025,fcf,FCF,,-81.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/H
 HYDR,2024,revenue,revenue_mln,579817.0,579800.0,1.0,match,RUB,https://smart-lab.ru/q/HYDR/f/y/
 HYDR,2025,revenue,revenue_mln,663800.0,663800.0,1.0,match,RUB,https://smart-lab.ru/q/HYDR/f/y/
 HYDR,2024,net_income,net_profit_mln,-61162.0,67400.0,-1.102,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/HYDR/f/y/
-HYDR,2025,net_income,net_profit_mln,,94300.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/HYDR/f/y/
+HYDR,2025,net_income,net_profit_mln,94300.0,94300.0,1.0,match,RUB,https://smart-lab.ru/q/HYDR/f/y/
 HYDR,2024,ebitda,ebitda_mln,63328.0,150800.0,2.381,flag(needs_mapping),RUB,https://smart-lab.ru/q/HYDR/f/y/
 HYDR,2025,ebitda,ebitda_mln,219900.0,219900.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/HYDR/f/y/
 HYDR,2024,assets,assets_mln,1365732.0,1366000.0,1.0,match,RUB,https://smart-lab.ru/q/HYDR/f/y/
@@ -1230,17 +1230,17 @@ KCHEP,2025,capex,CAPEX_,,5020.0,,skip_empty(needs_mapping),RUB,https://smart-lab
 KCHEP,2024,fcf,FCF,523.0,-1210.0,-2.314,flag(needs_mapping),RUB,https://smart-lab.ru/q/KCHE/f/y/ (←KCHE)
 KCHEP,2025,fcf,FCF,,-447.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/KCHE/f/y/ (←KCHE)
 KFBA,2024,revenue,revenue_mln,46990.0,47000.0,1.0,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,revenue,revenue_mln,,46800.0,,FILL,RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,revenue,revenue_mln,46800.0,46800.0,1.0,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,net_income,net_profit_mln,-3038.0,-3040.0,1.001,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,net_income,net_profit_mln,,3270.0,,FILL,RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,net_income,net_profit_mln,3270.0,3270.0,1.0,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,ebitda,ebitda_mln,5059.0,5060.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,ebitda,ebitda_mln,,19800.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,ebitda,ebitda_mln,19800.0,19800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,assets,assets_mln,206747.0,206700.0,1.0,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,assets,assets_mln,,148700.0,,FILL,RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,assets,assets_mln,148700.0,148700.0,1.0,match,RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,net_assets,equity_mln,7882.0,7860.0,0.997,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,net_assets,equity_mln,,10700.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2024,debt,total_debt_mln,,147800.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/KFBA/f/y/
-KFBA,2025,debt,total_debt_mln,,104300.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,net_assets,equity_mln,10700.0,10700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2024,debt,total_debt_mln,147800.0,147800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
+KFBA,2025,debt,total_debt_mln,104300.0,104300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,net_debt,net_debt_mln,143212.0,110700.0,0.773,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2025,net_debt,net_debt_mln,,88200.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
 KFBA,2024,ocf,CFO_,-44707.0,-44700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KFBA/f/y/
@@ -1252,7 +1252,7 @@ KFBA,2025,fcf,FCF,,-28900.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 KGKC,2024,revenue,revenue_mln,10567.8,10600.0,1.003,match,RUB,https://smart-lab.ru/q/KGKC/f/y/
 KGKC,2025,revenue,revenue_mln,11100.0,11100.0,1.0,match,RUB,https://smart-lab.ru/q/KGKC/f/y/
 KGKC,2024,net_income,net_profit_mln,153.6,125.0,0.814,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/KGKC/f/y/
-KGKC,2025,net_income,net_profit_mln,,-277.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/KGKC/f/y/
+KGKC,2025,net_income,net_profit_mln,-277.0,-277.0,1.0,match,RUB,https://smart-lab.ru/q/KGKC/f/y/
 KGKC,2024,ebitda,ebitda_mln,1351.2,1500.0,1.11,flag(needs_mapping),RUB,https://smart-lab.ru/q/KGKC/f/y/
 KGKC,2025,ebitda,ebitda_mln,775.0,775.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KGKC/f/y/
 KGKC,2024,assets,assets_mln,14314.2,14200.0,0.992,match,RUB,https://smart-lab.ru/q/KGKC/f/y/
@@ -1272,7 +1272,7 @@ KGKC,2025,fcf,FCF,,442.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/K
 KGKCP,2024,revenue,revenue_mln,10567.8,10600.0,1.003,match,RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
 KGKCP,2025,revenue,revenue_mln,11100.0,11100.0,1.0,match,RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
 KGKCP,2024,net_income,net_profit_mln,153.6,125.0,0.814,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
-KGKCP,2025,net_income,net_profit_mln,,-277.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
+KGKCP,2025,net_income,net_profit_mln,-277.0,-277.0,1.0,match,RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
 KGKCP,2024,ebitda,ebitda_mln,1351.2,1500.0,1.11,flag(needs_mapping),RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
 KGKCP,2025,ebitda,ebitda_mln,775.0,775.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
 KGKCP,2024,assets,assets_mln,14314.2,14200.0,0.992,match,RUB,https://smart-lab.ru/q/KGKC/f/y/ (←KGKC)
@@ -1432,7 +1432,7 @@ KRKOP,2025,fcf,FCF,,-2380.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 KROT,2024,revenue,revenue_mln,24247.3,24300.0,1.002,match,RUB,https://smart-lab.ru/q/KROT/f/y/
 KROT,2025,revenue,revenue_mln,24300.0,24300.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/
 KROT,2024,net_income,net_profit_mln,46.2,4.0,0.087,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/KROT/f/y/
-KROT,2025,net_income,net_profit_mln,,93.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/KROT/f/y/
+KROT,2025,net_income,net_profit_mln,93.0,93.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/
 KROT,2024,ebitda,ebitda_mln,-576.4,-479.0,0.831,flag(needs_mapping),RUB,https://smart-lab.ru/q/KROT/f/y/
 KROT,2025,ebitda,ebitda_mln,161.0,161.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KROT/f/y/
 KROT,2024,assets,assets_mln,21190.2,21200.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/
@@ -1452,7 +1452,7 @@ KROT,2025,fcf,FCF,,46.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/KR
 KROTP,2024,revenue,revenue_mln,24247.3,24300.0,1.002,match,RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
 KROTP,2025,revenue,revenue_mln,24300.0,24300.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
 KROTP,2024,net_income,net_profit_mln,46.2,4.0,0.087,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
-KROTP,2025,net_income,net_profit_mln,,93.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
+KROTP,2025,net_income,net_profit_mln,93.0,93.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
 KROTP,2024,ebitda,ebitda_mln,-576.4,-479.0,0.831,flag(needs_mapping),RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
 KROTP,2025,ebitda,ebitda_mln,161.0,161.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
 KROTP,2024,assets,assets_mln,21190.2,21200.0,1.0,match,RUB,https://smart-lab.ru/q/KROT/f/y/ (←KROT)
@@ -1584,7 +1584,7 @@ LENT,2025,capex,CAPEX_,,45700.0,,skip_empty(needs_mapping),RUB,https://smart-lab
 LENT,2024,fcf,FCF,31700.0,31500.0,0.994,flag(needs_mapping),RUB,https://smart-lab.ru/q/LENT/f/y/
 LENT,2025,fcf,FCF,,14300.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/LENT/f/y/
 LKOH,2024,revenue,revenue_mln,8621561.0,4421000.0,0.513,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/LKOH/f/y/
-LKOH,2025,revenue,revenue_mln,,3768000.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/LKOH/f/y/
+LKOH,2025,revenue,revenue_mln,3768000.0,3768000.0,1.0,match,RUB,https://smart-lab.ru/q/LKOH/f/y/
 LKOH,2024,net_income,net_profit_mln,851546.0,792500.0,0.931,match,RUB,https://smart-lab.ru/q/LKOH/f/y/
 LKOH,2025,net_income,net_profit_mln,92500.0,92500.0,1.0,match,RUB,https://smart-lab.ru/q/LKOH/f/y/
 LKOH,2024,ebitda,ebitda_mln,1678971.0,1390000.0,0.828,flag(needs_mapping),RUB,https://smart-lab.ru/q/LKOH/f/y/
@@ -1744,7 +1744,7 @@ LSRG,2025,fcf,FCF,,-142900.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru
 LVHK,2024,revenue,revenue_mln,1168.1,1170.0,1.002,match,RUB,https://smart-lab.ru/q/LVHK/f/y/
 LVHK,2025,revenue,revenue_mln,1190.0,1190.0,1.0,match,RUB,https://smart-lab.ru/q/LVHK/f/y/
 LVHK,2024,net_income,net_profit_mln,109.7,-17.0,-0.155,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/LVHK/f/y/
-LVHK,2025,net_income,net_profit_mln,,37.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/LVHK/f/y/
+LVHK,2025,net_income,net_profit_mln,37.0,37.0,1.0,match,RUB,https://smart-lab.ru/q/LVHK/f/y/
 LVHK,2024,ebitda,ebitda_mln,185.6,240.0,1.293,flag(needs_mapping),RUB,https://smart-lab.ru/q/LVHK/f/y/
 LVHK,2025,ebitda,ebitda_mln,184.0,184.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/LVHK/f/y/
 LVHK,2024,assets,assets_mln,1341.8,1340.0,0.999,match,RUB,https://smart-lab.ru/q/LVHK/f/y/
@@ -1764,7 +1764,7 @@ LVHK,2025,fcf,FCF,,-53.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/L
 MAGE,2024,revenue,revenue_mln,14664.0,14700.0,1.002,match,RUB,https://smart-lab.ru/q/MAGE/f/y/
 MAGE,2025,revenue,revenue_mln,23500.0,23500.0,1.0,match,RUB,https://smart-lab.ru/q/MAGE/f/y/
 MAGE,2024,net_income,net_profit_mln,-3482.0,-3990.0,1.146,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/MAGE/f/y/
-MAGE,2025,net_income,net_profit_mln,,675.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/MAGE/f/y/
+MAGE,2025,net_income,net_profit_mln,675.0,675.0,1.0,match,RUB,https://smart-lab.ru/q/MAGE/f/y/
 MAGE,2024,ebitda,ebitda_mln,-1968.0,-1340.0,0.681,flag(needs_mapping),RUB,https://smart-lab.ru/q/MAGE/f/y/
 MAGE,2025,ebitda,ebitda_mln,4290.0,4290.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/MAGE/f/y/
 MAGE,2024,assets,assets_mln,21335.0,20200.0,0.947,match,RUB,https://smart-lab.ru/q/MAGE/f/y/
@@ -1784,7 +1784,7 @@ MAGE,2025,fcf,FCF,,-1860.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 MAGEP,2024,revenue,revenue_mln,14664.0,14700.0,1.002,match,RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
 MAGEP,2025,revenue,revenue_mln,23500.0,23500.0,1.0,match,RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
 MAGEP,2024,net_income,net_profit_mln,-3482.0,-3990.0,1.146,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
-MAGEP,2025,net_income,net_profit_mln,,675.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
+MAGEP,2025,net_income,net_profit_mln,675.0,675.0,1.0,match,RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
 MAGEP,2024,ebitda,ebitda_mln,-1968.0,-1340.0,0.681,flag(needs_mapping),RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
 MAGEP,2025,ebitda,ebitda_mln,4290.0,4290.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
 MAGEP,2024,assets,assets_mln,21335.0,20200.0,0.947,match,RUB,https://smart-lab.ru/q/MAGE/f/y/ (←MAGE)
@@ -2122,7 +2122,7 @@ MRKY,2025,fcf,FCF,,1770.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/
 MRKZ,2024,revenue,revenue_mln,62720.1,62700.0,1.0,match,RUB,https://smart-lab.ru/q/MRKZ/f/y/
 MRKZ,2025,revenue,revenue_mln,81700.0,81700.0,1.0,match,RUB,https://smart-lab.ru/q/MRKZ/f/y/
 MRKZ,2024,net_income,net_profit_mln,1787.4,467.0,0.261,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/MRKZ/f/y/
-MRKZ,2025,net_income,net_profit_mln,,5160.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/MRKZ/f/y/
+MRKZ,2025,net_income,net_profit_mln,5160.0,5160.0,1.0,match,RUB,https://smart-lab.ru/q/MRKZ/f/y/
 MRKZ,2024,ebitda,ebitda_mln,8116.9,10200.0,1.257,flag(needs_mapping),RUB,https://smart-lab.ru/q/MRKZ/f/y/
 MRKZ,2025,ebitda,ebitda_mln,14000.0,14000.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/MRKZ/f/y/
 MRKZ,2024,assets,assets_mln,71227.2,71200.0,1.0,match,RUB,https://smart-lab.ru/q/MRKZ/f/y/
@@ -2242,7 +2242,7 @@ MTLRP,2025,fcf,FCF,,-13500.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru
 MTSS,2024,revenue,revenue_mln,703741.0,703700.0,1.0,match,RUB,https://smart-lab.ru/q/MTSS/f/y/
 MTSS,2025,revenue,revenue_mln,807200.0,807200.0,1.0,match,RUB,https://smart-lab.ru/q/MTSS/f/y/
 MTSS,2024,net_income,net_profit_mln,51300.0,29300.0,0.571,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/MTSS/f/y/
-MTSS,2025,net_income,net_profit_mln,,35200.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/MTSS/f/y/
+MTSS,2025,net_income,net_profit_mln,35200.0,35200.0,1.0,match,RUB,https://smart-lab.ru/q/MTSS/f/y/
 MTSS,2024,ebitda,ebitda_mln,244308.0,246400.0,1.009,flag(needs_mapping),RUB,https://smart-lab.ru/q/MTSS/f/y/
 MTSS,2025,ebitda,ebitda_mln,279700.0,279700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/MTSS/f/y/
 MTSS,2024,assets,assets_mln,1516963.0,1517000.0,1.0,match,RUB,https://smart-lab.ru/q/MTSS/f/y/
@@ -2522,7 +2522,7 @@ NVTK,2025,fcf,FCF,353200.0,353200.0,1.0,flag(needs_mapping),RUB,https://smart-la
 OKEY,2024,revenue,revenue_mln,219358.2,219400.0,1.0,match,RUB,https://smart-lab.ru/q/OKEY/f/y/
 OKEY,2025,revenue,revenue_mln,80000.0,80000.0,1.0,match,RUB,https://smart-lab.ru/q/OKEY/f/y/
 OKEY,2024,net_income,net_profit_mln,1988.3,1680.0,0.845,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/OKEY/f/y/
-OKEY,2025,net_income,net_profit_mln,,14500.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/OKEY/f/y/
+OKEY,2025,net_income,net_profit_mln,14500.0,14500.0,1.0,match,RUB,https://smart-lab.ru/q/OKEY/f/y/
 OKEY,2024,ebitda,ebitda_mln,19781.4,12500.0,0.632,flag(needs_mapping),RUB,https://smart-lab.ru/q/OKEY/f/y/
 OKEY,2025,ebitda,ebitda_mln,17200.0,-836.0,-0.049,flag(needs_mapping),RUB,https://smart-lab.ru/q/OKEY/f/y/
 OKEY,2024,assets,assets_mln,119187.9,119200.0,1.0,match,RUB,https://smart-lab.ru/q/OKEY/f/y/
@@ -2542,7 +2542,7 @@ OKEY,2025,fcf,FCF,,-4850.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 OMZZP,2024,revenue,revenue_mln,27257.4,27300.0,1.002,match,RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
 OMZZP,2025,revenue,revenue_mln,23700.0,23700.0,1.0,match,RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
 OMZZP,2024,net_income,net_profit_mln,9276.2,1900.0,0.205,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
-OMZZP,2025,net_income,net_profit_mln,,-3050.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
+OMZZP,2025,net_income,net_profit_mln,-3050.0,-3050.0,1.0,match,RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
 OMZZP,2024,ebitda,ebitda_mln,7071.4,890.0,0.126,flag(needs_mapping),RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
 OMZZP,2025,ebitda,ebitda_mln,2940.0,2940.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
 OMZZP,2024,assets,assets_mln,87804.4,87800.0,1.0,match,RUB,https://smart-lab.ru/q/OMZZ/f/y/ (←OMZZ)
@@ -2589,10 +2589,10 @@ OZPH,2024,assets,assets_mln,49543.1,49500.0,0.999,match,RUB,https://smart-lab.ru
 OZPH,2025,assets,assets_mln,53200.0,53200.0,1.0,match,RUB,https://smart-lab.ru/q/OZPH/f/y/
 OZPH,2024,net_assets,equity_mln,25337.2,25300.0,0.999,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
 OZPH,2025,net_assets,equity_mln,33200.0,33200.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
-OZPH,2024,debt,total_debt_mln,15500.0,15500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
-OZPH,2025,debt,total_debt_mln,11800.0,11800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
-OZPH,2024,net_debt,net_debt_mln,10078.8,9940.0,0.986,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
-OZPH,2025,net_debt,net_debt_mln,,8980.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
+OZPH,2024,debt,total_debt_mln,15500.0,19100.0,1.232,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
+OZPH,2025,debt,total_debt_mln,11800.0,17100.0,1.449,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
+OZPH,2024,net_debt,net_debt_mln,10078.8,13500.0,1.339,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
+OZPH,2025,net_debt,net_debt_mln,,14300.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
 OZPH,2024,ocf,CFO_,5829.6,5830.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
 OZPH,2025,ocf,CFO_,,3250.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
 OZPH,2024,capex,CAPEX_,4281.9,4280.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/OZPH/f/y/
@@ -2622,7 +2622,7 @@ PAZA,2025,fcf,FCF,,-6020.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 PHOR,2024,revenue,revenue_mln,507689.0,507700.0,1.0,match,RUB,https://smart-lab.ru/q/PHOR/f/y/
 PHOR,2025,revenue,revenue_mln,573600.0,573600.0,1.0,match,RUB,https://smart-lab.ru/q/PHOR/f/y/
 PHOR,2024,net_income,net_profit_mln,84469.0,100400.0,1.189,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/PHOR/f/y/
-PHOR,2025,net_income,net_profit_mln,,102900.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/PHOR/f/y/
+PHOR,2025,net_income,net_profit_mln,102900.0,102900.0,1.0,match,RUB,https://smart-lab.ru/q/PHOR/f/y/
 PHOR,2024,ebitda,ebitda_mln,154787.0,177000.0,1.144,flag(needs_mapping),RUB,https://smart-lab.ru/q/PHOR/f/y/
 PHOR,2025,ebitda,ebitda_mln,176300.0,176300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/PHOR/f/y/
 PHOR,2024,assets,assets_mln,592470.0,592500.0,1.0,match,RUB,https://smart-lab.ru/q/PHOR/f/y/
@@ -2642,7 +2642,7 @@ PHOR,2025,fcf,FCF,,20700.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 PIKK,2024,revenue,revenue_mln,675051.0,675100.0,1.0,match,RUB,https://smart-lab.ru/q/PIKK/f/y/
 PIKK,2025,revenue,revenue_mln,769200.0,769200.0,1.0,match,RUB,https://smart-lab.ru/q/PIKK/f/y/
 PIKK,2024,net_income,net_profit_mln,28666.0,56100.0,1.957,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/PIKK/f/y/
-PIKK,2025,net_income,net_profit_mln,,68300.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/PIKK/f/y/
+PIKK,2025,net_income,net_profit_mln,68300.0,68300.0,1.0,match,RUB,https://smart-lab.ru/q/PIKK/f/y/
 PIKK,2024,ebitda,ebitda_mln,104384.0,144200.0,1.381,flag(needs_mapping),RUB,https://smart-lab.ru/q/PIKK/f/y/
 PIKK,2025,ebitda,ebitda_mln,120100.0,120100.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/PIKK/f/y/
 PIKK,2024,assets,assets_mln,1522549.0,1523000.0,1.0,match,RUB,https://smart-lab.ru/q/PIKK/f/y/
@@ -2782,7 +2782,7 @@ PRMD,2025,fcf,FCF,,-4640.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 RAGR,2024,revenue,revenue_mln,340089.5,340100.0,1.0,match,RUB,https://smart-lab.ru/q/RAGR/f/y/
 RAGR,2025,revenue,revenue_mln,396500.0,396500.0,1.0,match,RUB,https://smart-lab.ru/q/RAGR/f/y/
 RAGR,2024,net_income,net_profit_mln,31577.0,36100.0,1.143,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RAGR/f/y/
-RAGR,2025,net_income,net_profit_mln,,18500.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RAGR/f/y/
+RAGR,2025,net_income,net_profit_mln,18500.0,18500.0,1.0,match,RUB,https://smart-lab.ru/q/RAGR/f/y/
 RAGR,2024,ebitda,ebitda_mln,52942.0,53000.0,1.001,flag(needs_mapping),RUB,https://smart-lab.ru/q/RAGR/f/y/
 RAGR,2025,ebitda,ebitda_mln,56000.0,56000.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RAGR/f/y/
 RAGR,2024,assets,assets_mln,488244.7,508800.0,1.042,match,RUB,https://smart-lab.ru/q/RAGR/f/y/
@@ -2840,11 +2840,11 @@ RENI,2025,capex,CAPEX_,,2490.0,,skip_empty(needs_mapping),RUB,https://smart-lab.
 RENI,2024,fcf,FCF,,26300.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RENI/f/y/
 RENI,2025,fcf,FCF,,-8290.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RENI/f/y/
 RGSS,2024,revenue,revenue_mln,103924.1,94300.0,0.907,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RGSS/f/y/
-RGSS,2025,revenue,revenue_mln,,100100.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RGSS/f/y/
+RGSS,2025,revenue,revenue_mln,100100.0,100100.0,1.0,match,RUB,https://smart-lab.ru/q/RGSS/f/y/
 RGSS,2024,net_income,net_profit_mln,8030.1,10000.0,1.245,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RGSS/f/y/
-RGSS,2025,net_income,net_profit_mln,,8770.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RGSS/f/y/
+RGSS,2025,net_income,net_profit_mln,8770.0,8770.0,1.0,match,RUB,https://smart-lab.ru/q/RGSS/f/y/
 RGSS,2024,assets,assets_mln,160291.6,128000.0,0.799,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RGSS/f/y/
-RGSS,2025,assets,assets_mln,,135000.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RGSS/f/y/
+RGSS,2025,assets,assets_mln,135000.0,135000.0,1.0,match,RUB,https://smart-lab.ru/q/RGSS/f/y/
 RGSS,2024,net_assets,equity_mln,62494.0,65700.0,1.051,flag(needs_mapping),RUB,https://smart-lab.ru/q/RGSS/f/y/
 RGSS,2025,net_assets,equity_mln,74500.0,74500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RGSS/f/y/
 RGSS,2024,net_debt,net_debt_mln,1057.3,-390.0,-0.369,flag(needs_mapping),RUB,https://smart-lab.ru/q/RGSS/f/y/
@@ -2898,7 +2898,7 @@ RNFT,2025,fcf,FCF,,-12400.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 ROLO,2024,revenue,revenue_mln,7455.3,7460.0,1.001,match,RUB,https://smart-lab.ru/q/ROLO/f/y/
 ROLO,2025,revenue,revenue_mln,9180.0,9180.0,1.0,match,RUB,https://smart-lab.ru/q/ROLO/f/y/
 ROLO,2024,net_income,net_profit_mln,-3405.7,-2370.0,0.696,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ROLO/f/y/
-ROLO,2025,net_income,net_profit_mln,,-3120.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ROLO/f/y/
+ROLO,2025,net_income,net_profit_mln,-3120.0,-3120.0,1.0,match,RUB,https://smart-lab.ru/q/ROLO/f/y/
 ROLO,2024,ebitda,ebitda_mln,-1376.1,692.0,-0.503,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROLO/f/y/
 ROLO,2025,ebitda,ebitda_mln,1190.0,1190.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROLO/f/y/
 ROLO,2024,assets,assets_mln,34569.4,34600.0,1.001,match,RUB,https://smart-lab.ru/q/ROLO/f/y/
@@ -2918,7 +2918,7 @@ ROLO,2025,fcf,FCF,,-8090.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 ROSN,2024,revenue,revenue_mln,10139000.0,10139000.0,1.0,match,RUB,https://smart-lab.ru/q/ROSN/f/y/
 ROSN,2025,revenue,revenue_mln,8236000.0,8236000.0,1.0,match,RUB,https://smart-lab.ru/q/ROSN/f/y/
 ROSN,2024,net_income,net_profit_mln,1341000.0,1084000.0,0.808,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ROSN/f/y/
-ROSN,2025,net_income,net_profit_mln,,293000.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ROSN/f/y/
+ROSN,2025,net_income,net_profit_mln,293000.0,293000.0,1.0,match,RUB,https://smart-lab.ru/q/ROSN/f/y/
 ROSN,2024,ebitda,ebitda_mln,2741000.0,3029000.0,1.105,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROSN/f/y/
 ROSN,2025,ebitda,ebitda_mln,2173000.0,2173000.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROSN/f/y/
 ROSN,2024,assets,assets_mln,20682000.0,20682000.0,1.0,match,RUB,https://smart-lab.ru/q/ROSN/f/y/
@@ -2936,7 +2936,7 @@ ROSN,2025,fcf,FCF,,700000.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 ROST,2024,revenue,revenue_mln,7765.6,7770.0,1.001,match,RUB,https://smart-lab.ru/q/ROST/f/y/
 ROST,2025,revenue,revenue_mln,7770.0,7770.0,1.0,match,RUB,https://smart-lab.ru/q/ROST/f/y/
 ROST,2024,net_income,net_profit_mln,1.5,-17.0,-11.311,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/ROST/f/y/
-ROST,2025,net_income,net_profit_mln,,-173.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/ROST/f/y/
+ROST,2025,net_income,net_profit_mln,-173.0,-173.0,1.0,match,RUB,https://smart-lab.ru/q/ROST/f/y/
 ROST,2024,ebitda,ebitda_mln,2644.8,2380.0,0.9,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROST/f/y/
 ROST,2025,ebitda,ebitda_mln,2540.0,2540.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/ROST/f/y/
 ROST,2024,assets,assets_mln,9354.7,9360.0,1.001,match,RUB,https://smart-lab.ru/q/ROST/f/y/
@@ -2956,7 +2956,7 @@ ROST,2025,fcf,FCF,,-1000.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 RTGZ,2024,revenue,revenue_mln,11868.7,11900.0,1.003,match,RUB,https://smart-lab.ru/q/RTGZ/f/y/
 RTGZ,2025,revenue,revenue_mln,13100.0,13100.0,1.0,match,RUB,https://smart-lab.ru/q/RTGZ/f/y/
 RTGZ,2024,net_income,net_profit_mln,-160.1,-677.0,4.229,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RTGZ/f/y/
-RTGZ,2025,net_income,net_profit_mln,,282.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RTGZ/f/y/
+RTGZ,2025,net_income,net_profit_mln,282.0,282.0,1.0,match,RUB,https://smart-lab.ru/q/RTGZ/f/y/
 RTGZ,2024,ebitda,ebitda_mln,889.2,1570.0,1.766,flag(needs_mapping),RUB,https://smart-lab.ru/q/RTGZ/f/y/
 RTGZ,2025,ebitda,ebitda_mln,1800.0,1800.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RTGZ/f/y/
 RTGZ,2024,assets,assets_mln,42943.4,42900.0,0.999,match,RUB,https://smart-lab.ru/q/RTGZ/f/y/
@@ -2996,7 +2996,7 @@ RTKM,2025,fcf,FCF,5160.0,5160.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru
 RTKMP,2024,revenue,revenue_mln,779945.0,780000.0,1.0,match,RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
 RTKMP,2025,revenue,revenue_mln,872800.0,872800.0,1.0,match,RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
 RTKMP,2024,net_income,net_profit_mln,24060.0,15200.0,0.632,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
-RTKMP,2025,net_income,net_profit_mln,,11400.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
+RTKMP,2025,net_income,net_profit_mln,11400.0,11400.0,1.0,match,RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
 RTKMP,2024,ebitda,ebitda_mln,286944.0,302500.0,1.054,flag(needs_mapping),RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
 RTKMP,2025,ebitda,ebitda_mln,331000.0,331000.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
 RTKMP,2024,assets,assets_mln,1380952.0,1381000.0,1.0,match,RUB,https://smart-lab.ru/q/RTKM/f/y/ (←RTKM)
@@ -3054,13 +3054,13 @@ RTSBP,2025,capex,CAPEX_,,814.0,,skip_empty(needs_mapping),RUB,https://smart-lab.
 RTSBP,2024,fcf,FCF,1671.8,1910.0,1.142,flag(needs_mapping),RUB,https://smart-lab.ru/q/RTSB/f/y/ (←RTSB)
 RTSBP,2025,fcf,FCF,,2460.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RTSB/f/y/ (←RTSB)
 RUAL,2024,revenue,revenue_mln,12082.0,13231.6,1.095,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RUAL/f/y/
-RUAL,2025,revenue,revenue_mln,,14890.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RUAL/f/y/
+RUAL,2025,revenue,revenue_mln,14890.0,14890.0,1.0,match,RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2024,net_income,net_profit_mln,803.0,786.0,0.979,match,RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2025,net_income,net_profit_mln,-790.8,-790.8,1.0,match,RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2024,ebitda,ebitda_mln,1470.0,1635.6,1.113,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2025,ebitda,ebitda_mln,1058.8,1058.8,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2024,assets,assets_mln,22201.0,24312.0,1.095,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RUAL/f/y/
-RUAL,2025,assets,assets_mln,,23554.9,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RUAL/f/y/
+RUAL,2025,assets,assets_mln,23554.9,23554.9,1.0,match,RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2024,net_assets,equity_mln,11216.0,12282.2,1.095,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2025,net_assets,equity_mln,11023.9,11023.9,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2024,debt,total_debt_mln,721500.0,8670.8,0.012,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
@@ -3074,13 +3074,13 @@ RUAL,2025,capex,CAPEX_,,1484.2,,skip_empty(needs_mapping),RUB,https://smart-lab.
 RUAL,2024,fcf,FCF,-883.0,-1380.8,1.564,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUAL,2025,fcf,FCF,,-344.9,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RUAL/f/y/
 RUSI,2024,revenue,revenue_mln,180.7,166.0,0.919,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/RUSI/f/y/
-RUSI,2025,revenue,revenue_mln,,149.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/RUSI/f/y/
+RUSI,2025,revenue,revenue_mln,149.0,149.0,1.0,match,RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2024,net_income,net_profit_mln,-552.6,-552.0,0.999,match,RUB,https://smart-lab.ru/q/RUSI/f/y/
-RUSI,2025,net_income,net_profit_mln,,-269.0,,FILL,RUB,https://smart-lab.ru/q/RUSI/f/y/
+RUSI,2025,net_income,net_profit_mln,-269.0,-269.0,1.0,match,RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2024,assets,assets_mln,3790.3,3790.0,1.0,match,RUB,https://smart-lab.ru/q/RUSI/f/y/
-RUSI,2025,assets,assets_mln,,3530.0,,FILL,RUB,https://smart-lab.ru/q/RUSI/f/y/
+RUSI,2025,assets,assets_mln,3530.0,3530.0,1.0,match,RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2024,net_assets,equity_mln,3583.0,3570.0,0.996,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUSI/f/y/
-RUSI,2025,net_assets,equity_mln,,3300.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/RUSI/f/y/
+RUSI,2025,net_assets,equity_mln,3300.0,3300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2024,net_debt,net_debt_mln,,-1810.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2025,net_debt,net_debt_mln,,-1210.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/RUSI/f/y/
 RUSI,2024,ocf,CFO_,-339.1,-339.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/RUSI/f/y/
@@ -3196,7 +3196,7 @@ SBERP,2025,net_income,net_profit_mln,1707000.0,1707000.0,1.0,match,RUB,https://s
 SELG,2024,revenue,revenue_mln,59289.0,59300.0,1.0,match,RUB,https://smart-lab.ru/q/SELG/f/y/
 SELG,2025,revenue,revenue_mln,86900.0,86900.0,1.0,match,RUB,https://smart-lab.ru/q/SELG/f/y/
 SELG,2024,net_income,net_profit_mln,-12824.8,5500.0,-0.429,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/SELG/f/y/
-SELG,2025,net_income,net_profit_mln,,-7940.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/SELG/f/y/
+SELG,2025,net_income,net_profit_mln,-7940.0,-7940.0,1.0,match,RUB,https://smart-lab.ru/q/SELG/f/y/
 SELG,2024,ebitda,ebitda_mln,2890.4,23600.0,8.165,flag(needs_mapping),RUB,https://smart-lab.ru/q/SELG/f/y/
 SELG,2025,ebitda,ebitda_mln,36300.0,36300.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/SELG/f/y/
 SELG,2024,assets,assets_mln,179171.0,179200.0,1.0,match,RUB,https://smart-lab.ru/q/SELG/f/y/
@@ -3216,7 +3216,7 @@ SELG,2025,fcf,FCF,,-44800.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 SFIN,2024,revenue,revenue_mln,45955.6,43300.0,0.942,match,RUB,https://smart-lab.ru/q/SFIN/f/y/
 SFIN,2025,revenue,revenue_mln,5820.0,5820.0,1.0,match,RUB,https://smart-lab.ru/q/SFIN/f/y/
 SFIN,2024,net_income,net_profit_mln,22887.4,20900.0,0.913,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/SFIN/f/y/
-SFIN,2025,net_income,net_profit_mln,,4630.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/SFIN/f/y/
+SFIN,2025,net_income,net_profit_mln,4630.0,4630.0,1.0,match,RUB,https://smart-lab.ru/q/SFIN/f/y/
 SFIN,2024,assets,assets_mln,353866.5,353900.0,1.0,match,RUB,https://smart-lab.ru/q/SFIN/f/y/
 SFIN,2025,assets,assets_mln,67600.0,67600.0,1.0,match,RUB,https://smart-lab.ru/q/SFIN/f/y/
 SFIN,2024,net_assets,equity_mln,101379.8,93800.0,0.925,flag(needs_mapping),RUB,https://smart-lab.ru/q/SFIN/f/y/
@@ -3294,7 +3294,7 @@ SLEN,2025,fcf,FCF,,-1960.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q
 SMLT,2024,revenue,revenue_mln,339056.0,339100.0,1.0,match,RUB,https://smart-lab.ru/q/SMLT/f/y/
 SMLT,2025,revenue,revenue_mln,366800.0,366800.0,1.0,match,RUB,https://smart-lab.ru/q/SMLT/f/y/
 SMLT,2024,net_income,net_profit_mln,8158.0,5410.0,0.663,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/SMLT/f/y/
-SMLT,2025,net_income,net_profit_mln,,-1730.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/SMLT/f/y/
+SMLT,2025,net_income,net_profit_mln,-1730.0,-1730.0,1.0,match,RUB,https://smart-lab.ru/q/SMLT/f/y/
 SMLT,2024,ebitda,ebitda_mln,83603.0,109200.0,1.306,flag(needs_mapping),RUB,https://smart-lab.ru/q/SMLT/f/y/
 SMLT,2025,ebitda,ebitda_mln,125200.0,125200.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/SMLT/f/y/
 SMLT,2024,assets,assets_mln,961122.0,961100.0,1.0,match,RUB,https://smart-lab.ru/q/SMLT/f/y/
@@ -3542,7 +3542,7 @@ TORSP,2025,fcf,FCF,,99.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/T
 TRMK,2024,revenue,revenue_mln,532165.0,532200.0,1.0,match,RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRMK,2025,revenue,revenue_mln,404400.0,404400.0,1.0,match,RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRMK,2024,net_income,net_profit_mln,-27728.0,-23900.0,0.862,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/TRMK/f/y/
-TRMK,2025,net_income,net_profit_mln,,-21100.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/TRMK/f/y/
+TRMK,2025,net_income,net_profit_mln,-21100.0,-21100.0,1.0,match,RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRMK,2024,ebitda,ebitda_mln,56098.0,92400.0,1.647,flag(needs_mapping),RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRMK,2025,ebitda,ebitda_mln,74700.0,74700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRMK,2024,assets,assets_mln,692913.0,692900.0,1.0,match,RUB,https://smart-lab.ru/q/TRMK/f/y/
@@ -3561,8 +3561,8 @@ TRMK,2024,fcf,FCF,91600.0,36000.0,0.393,flag(needs_mapping),RUB,https://smart-la
 TRMK,2025,fcf,FCF,,-64400.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/TRMK/f/y/
 TRNFP,2024,revenue,revenue_mln,1423904.0,1424000.0,1.0,match,RUB,https://smart-lab.ru/q/TRNFP/f/y/
 TRNFP,2025,revenue,revenue_mln,1440000.0,1440000.0,1.0,match,RUB,https://smart-lab.ru/q/TRNFP/f/y/
-TRNFP,2024,net_income,net_profit_mln,299976.0,287700.0,0.959,match,RUB,https://smart-lab.ru/q/TRNFP/f/y/
-TRNFP,2025,net_income,net_profit_mln,226100.0,226100.0,1.0,match,RUB,https://smart-lab.ru/q/TRNFP/f/y/
+TRNFP,2024,net_income,net_profit_mln,299976.0,274000.0,0.913,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/TRNFP/f/y/
+TRNFP,2025,net_income,net_profit_mln,226100.0,292000.0,1.291,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/TRNFP/f/y/
 TRNFP,2024,ebitda,ebitda_mln,567869.0,545000.0,0.96,flag(needs_mapping),RUB,https://smart-lab.ru/q/TRNFP/f/y/
 TRNFP,2025,ebitda,ebitda_mln,584600.0,584600.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/TRNFP/f/y/
 TRNFP,2024,assets,assets_mln,3691024.0,3691000.0,1.0,match,RUB,https://smart-lab.ru/q/TRNFP/f/y/
@@ -3795,17 +3795,17 @@ UWGN,2025,capex,CAPEX_,,2800.0,,skip_empty(needs_mapping),RUB,https://smart-lab.
 UWGN,2024,fcf,FCF,5936.0,-12700.0,-2.139,flag(needs_mapping),RUB,https://smart-lab.ru/q/UWGN/f/y/
 UWGN,2025,fcf,FCF,,8690.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/UWGN/f/y/
 VGSB,2024,revenue,revenue_mln,31947.3,32000.0,1.002,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,revenue,revenue_mln,,35800.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,revenue,revenue_mln,35800.0,35800.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,net_income,net_profit_mln,2230.1,2230.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,net_income,net_profit_mln,,2140.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,net_income,net_profit_mln,2140.0,2140.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,ebitda,ebitda_mln,1754.4,1830.0,1.043,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,ebitda,ebitda_mln,,2500.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,ebitda,ebitda_mln,2500.0,2500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,assets,assets_mln,7308.7,7310.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,assets,assets_mln,,8590.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,assets,assets_mln,8590.0,8590.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,net_assets,equity_mln,-1363.6,-1360.0,0.997,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,net_assets,equity_mln,,771.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2024,debt,total_debt_mln,,0.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/
-VGSB,2025,debt,total_debt_mln,,0.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,net_assets,equity_mln,771.0,771.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2024,debt,total_debt_mln,0.0,0.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
+VGSB,2025,debt,total_debt_mln,0.0,0.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,net_debt,net_debt_mln,-2132.8,-2280.0,1.069,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2025,net_debt,net_debt_mln,,-1900.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2024,ocf,CFO_,1443.3,1440.0,0.998,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
@@ -3815,17 +3815,17 @@ VGSB,2025,capex,CAPEX_,,277.0,,skip_empty(needs_mapping),RUB,https://smart-lab.r
 VGSB,2024,fcf,FCF,1295.7,1240.0,0.957,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSB,2025,fcf,FCF,,-79.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/
 VGSBP,2024,revenue,revenue_mln,31947.3,32000.0,1.002,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,revenue,revenue_mln,,35800.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,revenue,revenue_mln,35800.0,35800.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,net_income,net_profit_mln,2230.1,2230.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,net_income,net_profit_mln,,2140.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,net_income,net_profit_mln,2140.0,2140.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,ebitda,ebitda_mln,1754.4,1830.0,1.043,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,ebitda,ebitda_mln,,2500.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,ebitda,ebitda_mln,2500.0,2500.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,assets,assets_mln,7308.7,7310.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,assets,assets_mln,,8590.0,,FILL,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,assets,assets_mln,8590.0,8590.0,1.0,match,RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,net_assets,equity_mln,-1363.6,-1360.0,0.997,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,net_assets,equity_mln,,771.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2024,debt,total_debt_mln,,0.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
-VGSBP,2025,debt,total_debt_mln,,0.0,,FILL_gap(SL-def),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,net_assets,equity_mln,771.0,771.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2024,debt,total_debt_mln,0.0,0.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
+VGSBP,2025,debt,total_debt_mln,0.0,0.0,,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,net_debt,net_debt_mln,-2132.8,-2280.0,1.069,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2025,net_debt,net_debt_mln,,-1900.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
 VGSBP,2024,ocf,CFO_,1443.3,1440.0,0.998,flag(needs_mapping),RUB,https://smart-lab.ru/q/VGSB/f/y/ (←VGSB)
@@ -4119,11 +4119,11 @@ YDEX,2025,fcf,FCF,109700.0,109700.0,1.0,flag(needs_mapping),RUB,https://smart-la
 YKEN,2024,revenue,revenue_mln,33583.0,33600.0,1.001,match,RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2025,revenue,revenue_mln,42100.0,42100.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2024,net_income,net_profit_mln,-20263.0,-25300.0,1.249,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/YKEN/f/y/
-YKEN,2025,net_income,net_profit_mln,,-14400.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/YKEN/f/y/
+YKEN,2025,net_income,net_profit_mln,-14400.0,-14400.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2024,ebitda,ebitda_mln,-9836.0,-14700.0,1.495,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2025,ebitda,ebitda_mln,3330.0,3330.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2024,assets,assets_mln,71766.0,60000.0,0.836,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/YKEN/f/y/
-YKEN,2025,assets,assets_mln,,81900.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/YKEN/f/y/
+YKEN,2025,assets,assets_mln,81900.0,81900.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2024,net_assets,equity_mln,-12172.0,-20200.0,1.66,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2025,net_assets,equity_mln,-31400.0,-31400.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/
 YKEN,2024,debt,total_debt_mln,58700.0,58700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/
@@ -4139,11 +4139,11 @@ YKEN,2025,fcf,FCF,,-34400.0,,skip_empty(needs_mapping),RUB,https://smart-lab.ru/
 YKENP,2024,revenue,revenue_mln,33583.0,33600.0,1.001,match,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2025,revenue,revenue_mln,42100.0,42100.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2024,net_income,net_profit_mln,-20263.0,-25300.0,1.249,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
-YKENP,2025,net_income,net_profit_mln,,-14400.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
+YKENP,2025,net_income,net_profit_mln,-14400.0,-14400.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2024,ebitda,ebitda_mln,-9836.0,-14700.0,1.495,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2025,ebitda,ebitda_mln,3330.0,3330.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2024,assets,assets_mln,71766.0,60000.0,0.836,FLAG_DIVERGENCE,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
-YKENP,2025,assets,assets_mln,,81900.0,,FILL(diverged_new_year_flagged),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
+YKENP,2025,assets,assets_mln,81900.0,81900.0,1.0,match,RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2024,net_assets,equity_mln,-12172.0,-20200.0,1.66,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2025,net_assets,equity_mln,-31400.0,-31400.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
 YKENP,2024,debt,total_debt_mln,58700.0,58700.0,1.0,flag(needs_mapping),RUB,https://smart-lab.ru/q/YKEN/f/y/ (←YKEN)
