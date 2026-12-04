@@ -1,411 +1,319 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T16:04:14+03:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:33:56+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы закрылись ростом, нефть Brent и золото подорожали.",
+  "external_backdrop": "Фондовые индексы США завершили торги ростом, в то время как азиатские площадки, нефть Brent и золото снижаются.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7404.20",
-      "change_pct": "+0.81%",
-      "as_of": "2026-12-01",
+      "value": "7405.98",
+      "change_pct": "+0.06%",
+      "as_of": "2026-12-03",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "24800.05",
-      "change_pct": "+1.31%",
-      "as_of": "2026-12-01",
+      "value": "24773.02",
+      "change_pct": "+0.34%",
+      "as_of": "2026-12-03",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "60632.73",
-      "change_pct": "+0.46%",
-      "as_of": "2026-12-02",
+      "value": "61257.45",
+      "change_pct": "-0.57%",
+      "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22663.35",
-      "change_pct": "-0.60%",
-      "as_of": "2026-12-02",
+      "value": "22392.23",
+      "change_pct": "-0.64%",
+      "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "96.25",
-      "change_pct": "+1.54%",
-      "as_of": "2026-12-02",
+      "value": "89.58",
+      "change_pct": "-3.62%",
+      "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3667.20",
-      "change_pct": "+1.09%",
-      "as_of": "2026-12-02",
+      "value": "3716.70",
+      "change_pct": "-1.44%",
+      "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2304.16",
-      "change_pct": "+0.51%",
-      "as_of": "2026-12-02 16:04:11",
+      "value": "2303.04",
+      "change_pct": "-0.15%",
+      "as_of": "2026-12-03 23:50:02",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "874.10",
-      "change_pct": "+0.51%",
-      "as_of": "2026-12-02 16:04:12",
+      "value": "875.81",
+      "change_pct": "+0.10%",
+      "as_of": "2026-12-03 23:50:02",
       "group": "ru_equity"
-    },
-    {
-      "name": "USD/RUB",
-      "value": "83.56",
-      "change_pct": "+0.07%",
-      "as_of": "2026-12-02 16:04:11",
-      "group": "fx"
-    },
-    {
-      "name": "CNY/RUB",
-      "value": "12.45",
-      "change_pct": "+0.47%",
-      "as_of": "2026-12-02 16:04:13",
-      "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "rosneft-q3-results",
-      "headline": "Чистая прибыль Роснефти по МСФО в третьем квартале составила 273 миллиарда рублей",
-      "context": "Показатель чистой прибыли компании за три месяца вырос по сравнению с 200 млрд рублей за первое полугодие.",
-      "category": "corporate",
+      "id": "vtb-spo-wildberries",
+      "headline": "ВТБ запускает допэмиссию 6,3 млрд акций по 87 рублей для покупки доли в Wildberries",
+      "context": "Размещение акций начнется 4 декабря по открытой подписке на внебиржевом рынке.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "mozgovikresearch",
-          "url": "https://t.me/mozgovikresearch/4067"
+          "name": "market twits",
+          "url": "https://t.me/markettwits/395911"
+        },
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87485"
         }
       ],
-      "published_at": "2026-12-01T23:15:00+03:00"
+      "published_at": "2026-12-03T19:11:00+03:00"
     },
     {
-      "id": "mvideo-rating-downgrade",
-      "headline": "Агентство Эксперт РА понизило рейтинг кредитоспособности М.видео до уровня ruBB",
-      "context": "Снижение рейтинга сопровождает негативный прогноз на фоне сокращения выручки компании на 38% и роста долга до 178 млрд рублей.",
+      "id": "lukoil-assets-deal-us",
+      "headline": "Сделка по продаже активов ЛУКОЙЛа при поддержке США может занять до одного года",
+      "context": "По данным СМИ, американская DFC в рамках сделки может получить долю в 17,5%.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/319225"
-        },
+          "name": "market twits",
+          "url": "https://t.me/markettwits/395912"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+03:00"
+    },
+    {
+      "id": "tesla-spacex-merger",
+      "headline": "Tesla и SpaceX рассчитывают согласовать слияние до конца декабря",
+      "context": "Компании намерены объявить о сделке до наступления Рождества.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/02/1417374"
+          "url": "https://www.vedomosti.ru/business/news/2026/12/03/1417922-tesla-i-spacex"
         }
       ],
-      "published_at": "2026-12-02T15:09:00+03:00"
+      "published_at": "2026-12-04T00:39:00+03:00"
     },
     {
-      "id": "warren-buffett-death",
-      "headline": "Американский инвестор и руководитель Berkshire Hathaway Уоррен Баффетт скончался в возрасте 96 лет",
-      "context": "Инвестиционный холдинг Berkshire Hathaway официально сообщил о смерти своего бессменного руководителя.",
-      "category": "markets",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24961"
-        },
-        {
-          "name": "dohod",
-          "url": "https://t.me/dohod/13254"
-        }
-      ],
-      "published_at": "2026-12-02T08:50:00+03:00"
-    },
-    {
-      "id": "europlan-listing-level",
-      "headline": "Мосбиржа переводит акции Европлана в третий уровень листинга из-за размера free-float",
-      "context": "Перевод бумаг с первого уровня листинга запланирован на 3 декабря из-за несоответствия требованиям по количеству акций в свободном обращении.",
-      "category": "corporate",
+      "id": "btc-postquantum-proposals",
+      "headline": "Разработчики Bitcoin представят предложения по постквантовой защите сети в январе 2027 года",
+      "context": "Анонс сделан на фоне обсуждения рисков квантовых вычислений для криптографических стандартов.",
+      "category": "tech",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/quote/02/12/2026/6b100c99793369699dac1524"
-        },
-        {
-          "name": "markettwits",
-          "url": "https://t.me/markettwits/395549"
+          "name": "market twits",
+          "url": "https://t.me/markettwits/395925"
         }
       ],
-      "published_at": "2026-12-02T15:39:00+03:00"
+      "published_at": "2026-12-04T00:22:00+03:00"
     },
     {
-      "id": "ofz-auction-results",
-      "headline": "Минфин разместил ОФЗ 26218 на 73,6 миллиарда рублей при спросе 94,4 миллиарда",
-      "context": "Средневзвешенная доходность размещенного выпуска облигаций федерального займа составила 16,13% годовых.",
-      "category": "macro",
+      "id": "nvidia-huang-clearance",
+      "headline": "США отозвали у главы Nvidia Дженсена Хуанга допуск к секретным ядерным данным",
+      "context": "Отозванный допуск ранее позволял руководителю компании знакомиться с материалами ядерной программы США.",
+      "category": "tech",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "markettwits",
-          "url": "https://t.me/markettwits/395685"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9149384"
         }
       ],
-      "published_at": "2026-12-02T14:14:00+03:00"
+      "published_at": "2026-12-04T05:42:00+03:00"
     },
     {
-      "id": "uk-sanctions-expansion",
-      "headline": "Великобритания ввела санкции против шестнадцати российских компаний включая Бюро 1440",
-      "context": "Под ограничения также попали Газпром космические системы, Элтекс, ИКС Холдинг, Уралредмет и Время-Ч.",
+      "id": "us-eu-talks-ukraine",
+      "headline": "Представители США провели переговоры по Украине с советниками по нацбезопасности стран Европы",
+      "context": "Встреча прошла в Вашингтоне с участием советников из Великобритании, Франции и Германии.",
       "category": "geopolitics",
-      "investment_relevant": true,
-      "importance": 4,
+      "investment_relevant": false,
+      "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/319181"
-        },
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24965"
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/world/1133269"
         }
       ],
-      "published_at": "2026-12-02T10:16:00+03:00"
-    },
-    {
-      "id": "domrf-10m-profit",
-      "headline": "Чистая прибыль группы ДОМ.РФ по МСФО за десять месяцев выросла на 38 процентов",
-      "context": "За январь–октябрь 2026 года финансовый результат группы достиг 96,9 млрд рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "mozgovikresearch",
-          "url": "https://t.me/mozgovikresearch/4066"
-        }
-      ],
-      "published_at": "2026-12-01T20:29:00+03:00"
+      "published_at": "2026-12-04T01:24:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "vtb-sber-samolet-support",
-      "headline": "ВТБ и Сбербанк намерены принять участие в реструктуризации девелопера Самолет",
-      "context": "Глава ВТБ Андрей Костин заявила, что проблемы застройщика связаны с управлением и объемом строительства, а руководство компании будет меняться.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87418"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9147336"
-        }
-      ],
-      "published_at": "2026-12-01T18:45:00+03:00"
-    },
-    {
-      "id": "minfin-ofz-borrowing-cut",
-      "headline": "Минфин сократит план заимствований ОФЗ в 2026 году на 200–300 миллиардов рублей",
-      "context": "Общий объем валовых заимствований снизится до 6,2–6,3 трлн рублей, при этом предложение флоатеров в декабре составит 1–1,5 трлн рублей.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "markettwits",
-          "url": "https://t.me/markettwits/395553"
-        }
-      ],
-      "published_at": "2026-12-01T18:48:00+03:00"
-    },
-    {
-      "id": "aflt-flot-spo-2027",
-      "headline": "Минфин запланировал проведение SPO Аэрофлота и Совкомфлота на 2027 год",
-      "context": "О планируемых сроках вторичных размещений акций государственных компаний сообщил министр финансов Антон Силуанов.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "markettwits",
-          "url": "https://t.me/markettwits/395551"
-        },
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87420"
-        }
-      ],
-      "published_at": "2026-12-01T18:44:00+03:00"
-    },
-    {
-      "id": "vtb-dividends-2027",
-      "headline": "ВТБ планирует направить 25 процентов чистой прибыли за 2026 год на дивиденды",
-      "context": "Об этом сообщил заместитель председателя правления банка Дмитрий Пьянов.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87417"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/01/1417080"
-        }
-      ],
-      "published_at": "2026-12-01T18:03:00+03:00"
-    },
-    {
-      "id": "putin-stock-market-measures",
-      "headline": "Владимир Путин предложил обеспечить предсказуемость дивидендов и стимулы для выхода компаний на биржу",
-      "context": "Президент поручил продумать дополнительные меры поддержки ликвидности и емкости российского фондового рынка.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87408"
-        },
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87409"
-        }
-      ],
-      "published_at": "2026-12-01T15:13:00+03:00"
-    },
-    {
-      "id": "vtb-profit-target-2027",
-      "headline": "ВТБ рассчитывает заработать 660 миллиардов рублей чистой прибыли в 2027 году",
-      "context": "Прогноз чистой прибыли на 2027 год превышает ожидаемый результат 2026 года в 600 млрд рублей на 10%.",
-      "category": "banks",
+      "id": "duma-cb-powers-extension",
+      "headline": "Комитет Госдумы одобрил продление антикризисных полномочий Банка России до конца 2027 года",
+      "context": "Регулятор сохранит право ограничивать операции банков и разрешать скрывать часть отчетности.",
+      "category": "cb_policy",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/318942"
-        },
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24951"
+          "url": "https://t.me/frank_media/24993"
         }
       ],
-      "published_at": "2026-12-01T13:13:00+03:00"
+      "published_at": "2026-12-03T18:48:00+03:00"
     },
     {
-      "id": "gazprom-neft-fuel-limits",
-      "headline": "Сеть АЗС Газпром нефть ввела лимиты на отпуск бензина на автозаправочных станциях",
-      "context": "Продажи ограничены объемом в 60 литров на обычных АЗС и 40 литров на автоматических станциях.",
+      "id": "cb-crypto-reporting",
+      "headline": "Банк России обяжет крупные компании отчитываться о вложениях в криптовалюту с 2028 года",
+      "context": "Требование коснется организаций с годовым балансом от 1 млрд рублей.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/24981"
+        }
+      ],
+      "published_at": "2026-12-03T09:00:00+03:00"
+    },
+    {
+      "id": "delimobil-shares-drop",
+      "headline": "Акции Делимобиля упали до исторического минимума после публикации финансовой отчетности",
+      "context": "По итогам девяти месяцев чистый убыток компании вырос до 2,5 млрд рублей.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87416"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9147332"
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87482"
         }
       ],
-      "published_at": "2026-12-01T18:33:00+03:00"
+      "published_at": "2026-12-03T18:43:00+03:00"
     },
     {
-      "id": "developers-loan-reserves-growth",
-      "headline": "Объем резервов банков по кредитам девелоперам достиг 285 миллиардов рублей на 1 октября",
-      "context": "Центробанк зафиксировал рост резервов за девять месяцев на фоне увеличения доли проблемных кредитов IV–V категорий качества.",
-      "category": "banks",
-      "investment_relevant": false,
+      "id": "crypto-market-drop-ai",
+      "headline": "Капитализация крипторынка снизилась после предупреждений властей США об угрозах шифрованию",
+      "context": "Биткоин снижался в моменте более чем на 10% на фоне призывов технологических компаний к постквантовому шифрованию.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87481"
+        }
+      ],
+      "published_at": "2026-12-03T17:55:00+03:00"
+    },
+    {
+      "id": "cbr-repo-auction-limit",
+      "headline": "ЦБ РФ установил лимит аукциона месячного репо на 7 декабря в 2 трлн рублей",
+      "context": "Параметры аукциона утверждены в рамках регулирования банковской ликвидности.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383073.php"
+        }
+      ],
+      "published_at": "2026-12-03T17:21:00+03:00"
+    },
+    {
+      "id": "eu-lng-embargo-novatek",
+      "headline": "Евросоюз с 1 января 2027 года прекратит доступ на свой рынок для российского СПГ",
+      "context": "Истекает переходный период по долгосрочным контрактам, заключенным до 17 июня 2025 года.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87473"
+        }
+      ],
+      "published_at": "2026-12-03T13:44:00+03:00"
+    },
+    {
+      "id": "minfin-fx-gold-purchases",
+      "headline": "Минфин РФ сократит объем покупок валюты и золота в декабре до 8 млрд рублей в день",
+      "context": "Планируемый дневной объем покупок уменьшился почти вдвое по сравнению с ноябрем.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/318980"
-        },
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24953"
+          "url": "https://frankmedia.ru/319401"
         }
       ],
-      "published_at": "2026-12-01T15:24:00+03:00"
+      "published_at": "2026-12-03T12:33:00+03:00"
     },
     {
-      "id": "nspk-ipo-dividends",
-      "headline": "Центробанк допустил проведение IPO НСПК после приватизации и выплат не менее 50 процентов прибыли",
-      "context": "Банк России планирует закрепить норму о направлении половины прибыли на дивиденды и снизить платежные тарифы.",
+      "id": "cbr-foreign-representatives",
+      "headline": "Комитет Госдумы одобрил право Банка России направлять представителей в загранучреждения",
+      "context": "Сотрудники ЦБ смогут работать в посольствах, консульствах и торгпредствах РФ.",
       "category": "cb_policy",
       "investment_relevant": false,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/318935"
-        },
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24952"
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1133218"
         }
       ],
-      "published_at": "2026-12-01T13:32:00+03:00"
+      "published_at": "2026-12-03T18:14:00+03:00"
     },
     {
-      "id": "ozon-pvz-fees-postponed",
-      "headline": "Маркетплейс Ozon перенес введение агентской платы для владельцев ПВЗ на апрель 2027 года",
-      "context": "Ранее компания предполагала начать взимать плату за оказываемые пунктам выдачи услуги с 1 декабря 2026 года.",
+      "id": "glorax-bonds-redemption",
+      "headline": "Глоракс заявил об отсутствии планов досрочно погашать облигации при присоединении НТВО",
+      "context": "Застройщик сообщил, что реорганизация не ухудшит положение владельцев ценных бумаг.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/318923"
-        },
-        {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24947"
+          "url": "https://frankmedia.ru/319415"
         }
       ],
-      "published_at": "2026-12-01T11:15:00+03:00"
+      "published_at": "2026-12-03T14:18:00+03:00"
     },
     {
-      "id": "tech-tax-effective-date",
-      "headline": "Новый технологический сбор на ввозимые и производимые в РФ товары вступит в силу 27 декабря",
-      "context": "Сбор является неналоговым платежом в бюджет и будет взиматься за каждую единицу товара согласно постановлению правительства.",
-      "category": "macro",
+      "id": "duma-nabiullina-term",
+      "headline": "В Госдуме допустили возможность обсуждения поправок о сроках полномочий председателя ЦБ",
+      "context": "Текущий третий срок полномочий Эльвиры Набиуллиной истекает 24 июня 2027 года.",
+      "category": "cb_policy",
       "investment_relevant": false,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "frank_media",
-          "url": "https://t.me/frank_media/24946"
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/24986"
         }
       ],
-      "published_at": "2026-12-01T10:48:00+03:00"
+      "published_at": "2026-12-03T12:43:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
-    "last_trading_day": "2026-12-01"
+    "kind": "premarket",
+    "title": "Сводка до открытия",
+    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "last_trading_day": "2026-12-03"
   }
 }
