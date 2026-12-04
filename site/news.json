@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:33:56+03:00",
+  "generated_at": "2026-12-04T08:36:29+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Фондовые индексы США завершили торги ростом, в то время как азиатские площадки, нефть Brent и золото снижаются.",
+  "external_backdrop": "Американские фондовые индексы закрылись незначительным ростом, в то время как азиатские биржи, нефть Brent и золото снижаются",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,210 +20,225 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "61257.45",
-      "change_pct": "-0.57%",
+      "value": "60141.96",
+      "change_pct": "-2.38%",
       "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22392.23",
-      "change_pct": "-0.64%",
+      "value": "22310.63",
+      "change_pct": "-1.00%",
       "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "89.58",
-      "change_pct": "-3.62%",
+      "value": "89.32",
+      "change_pct": "-3.89%",
       "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3716.70",
-      "change_pct": "-1.44%",
+      "value": "3688.70",
+      "change_pct": "-2.18%",
       "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2303.04",
-      "change_pct": "-0.15%",
-      "as_of": "2026-12-03 23:50:02",
+      "value": "2300.46",
+      "change_pct": "-0.26%",
+      "as_of": "2026-12-04 08:36:26",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "875.81",
-      "change_pct": "+0.10%",
-      "as_of": "2026-12-03 23:50:02",
+      "value": "874.84",
+      "change_pct": "-0.26%",
+      "as_of": "2026-12-04 08:36:27",
       "group": "ru_equity"
     }
   ],
   "overnight": [
     {
-      "id": "vtb-spo-wildberries",
-      "headline": "ВТБ запускает допэмиссию 6,3 млрд акций по 87 рублей для покупки доли в Wildberries",
-      "context": "Размещение акций начнется 4 декабря по открытой подписке на внебиржевом рынке.",
-      "category": "banks",
+      "id": "vtb-dopemission-start",
+      "headline": "ВТБ начинает дополнительную эмиссию акций для финансирования покупки доли в Wildberries",
+      "context": "Банк размещает 6,3 млрд акций по цене 87 рублей за бумагу на внебиржевом рынке.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "market twits",
-          "url": "https://t.me/markettwits/395911"
-        },
-        {
-          "name": "IF Market News",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87485"
         }
       ],
-      "published_at": "2026-12-03T19:11:00+03:00"
+      "published_at": "2026-12-03T19:37:00+03:00"
     },
     {
-      "id": "lukoil-assets-deal-us",
-      "headline": "Сделка по продаже активов ЛУКОЙЛа при поддержке США может занять до одного года",
-      "context": "По данным СМИ, американская DFC в рамках сделки может получить долю в 17,5%.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "market twits",
-          "url": "https://t.me/markettwits/395912"
-        }
-      ],
-      "published_at": "2026-12-03T19:11:00+03:00"
-    },
-    {
-      "id": "tesla-spacex-merger",
-      "headline": "Tesla и SpaceX рассчитывают согласовать слияние до конца декабря",
-      "context": "Компании намерены объявить о сделке до наступления Рождества.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/03/1417922-tesla-i-spacex"
-        }
-      ],
-      "published_at": "2026-12-04T00:39:00+03:00"
-    },
-    {
-      "id": "btc-postquantum-proposals",
-      "headline": "Разработчики Bitcoin представят предложения по постквантовой защите сети в январе 2027 года",
-      "context": "Анонс сделан на фоне обсуждения рисков квантовых вычислений для криптографических стандартов.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "market twits",
-          "url": "https://t.me/markettwits/395925"
-        }
-      ],
-      "published_at": "2026-12-04T00:22:00+03:00"
-    },
-    {
-      "id": "nvidia-huang-clearance",
-      "headline": "США отозвали у главы Nvidia Дженсена Хуанга допуск к секретным ядерным данным",
-      "context": "Отозванный допуск ранее позволял руководителю компании знакомиться с материалами ядерной программы США.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9149384"
-        }
-      ],
-      "published_at": "2026-12-04T05:42:00+03:00"
-    },
-    {
-      "id": "us-eu-talks-ukraine",
-      "headline": "Представители США провели переговоры по Украине с советниками по нацбезопасности стран Европы",
-      "context": "Встреча прошла в Вашингтоне с участием советников из Великобритании, Франции и Германии.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/world/1133269"
-        }
-      ],
-      "published_at": "2026-12-04T01:24:00+03:00"
-    }
-  ],
-  "yesterday": [
-    {
-      "id": "duma-cb-powers-extension",
-      "headline": "Комитет Госдумы одобрил продление антикризисных полномочий Банка России до конца 2027 года",
-      "context": "Регулятор сохранит право ограничивать операции банков и разрешать скрывать часть отчетности.",
+      "id": "sber-rate-cut-forecast",
+      "headline": "Сбербанк прогнозирует начало снижения ключевой ставки Банка России только во второй половине 2027 года",
+      "context": "В своей инвестиционной стратегии банк указывает на риски превышения плановых расходов государственного бюджета.",
       "category": "cb_policy",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
+          "url": "https://frankmedia.ru/319469"
+        }
+      ],
+      "published_at": "2026-12-03T19:34:00+03:00"
+    },
+    {
+      "id": "novatek-smp-lng-exports",
+      "headline": "Отгрузки сжиженного природного газа по Северному морскому пути в Азию выросли до 4,45 миллиона тонн",
+      "context": "Около 60% объема поставки обеспечил проект Ямал СПГ компании НОВАТЭК.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/395942"
+        }
+      ],
+      "published_at": "2026-12-04T08:35:00+03:00"
+    },
+    {
+      "id": "nspk-interchange-postponed",
+      "headline": "НСПК отложила на один год снижение межбанковской комиссии по картам Visa и Mastercard",
+      "context": "Снижение комиссии до 1% перенесено на 2028 год, а её полное обнуление запланировано на 2029 год.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24996"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9149392"
+        }
+      ],
+      "published_at": "2026-12-04T07:55:00+03:00"
+    },
+    {
+      "id": "business-refinancing-needs-2027",
+      "headline": "Потребность российского бизнеса в рефинансировании задолженности в 2027 году составит около 6 триллионов рублей",
+      "context": "Конкуренция с государственным долгом за привлечение средств инвесторов создаёт дополнительные риски дефолтов.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383216.php"
+        }
+      ],
+      "published_at": "2026-12-04T07:09:00+03:00"
+    },
+    {
+      "id": "mortgage-budget-expenses-2027-2029",
+      "headline": "Расходы государственного бюджета на субсидирование льготной ипотеки составят 3 триллиона рублей в 2027–2029 годах",
+      "context": "Минфин оценил суммарный объем необходимых ассигнований на трехлетний период.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383147.php"
+        }
+      ],
+      "published_at": "2026-12-03T20:22:00+03:00"
+    },
+    {
+      "id": "syria-refuses-russia-debt",
+      "headline": "Министерство финансов Сирии заявило об отказе признавать и выплачивать финансовые долги перед Россией",
+      "context": "По оценке Всемирного банка на конец 2024 года задолженность Сирии перед Россией составляла 1,2 млрд долларов.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87483"
+        }
+      ],
+      "published_at": "2026-12-03T19:08:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "cb-anticrisis-powers-extension",
+      "headline": "Комитет Госдумы одобрил продление антикризисных полномочий Банка России до конца 2027 года",
+      "context": "Регулятор сохранит право ограничивать операции банков и разрешать скрывать часть финансовой информации.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@frank_media",
           "url": "https://t.me/frank_media/24993"
         }
       ],
       "published_at": "2026-12-03T18:48:00+03:00"
     },
     {
-      "id": "cb-crypto-reporting",
-      "headline": "Банк России обяжет крупные компании отчитываться о вложениях в криптовалюту с 2028 года",
-      "context": "Требование коснется организаций с годовым балансом от 1 млрд рублей.",
-      "category": "cb_policy",
+      "id": "minfin-forex-gold-purchases-december",
+      "headline": "Минфин России вдвое сократит ежедневные покупки валюты и золота в декабре по бюджетному правилу",
+      "context": "Объем ежедневных операций в декабре составит 8 миллиардов рублей.",
+      "category": "macro",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://t.me/frank_media/24981"
+          "url": "https://frankmedia.ru/319401"
         }
       ],
-      "published_at": "2026-12-03T09:00:00+03:00"
+      "published_at": "2026-12-03T12:33:00+03:00"
     },
     {
-      "id": "delimobil-shares-drop",
-      "headline": "Акции Делимобиля упали до исторического минимума после публикации финансовой отчетности",
-      "context": "По итогам девяти месяцев чистый убыток компании вырос до 2,5 млрд рублей.",
+      "id": "delimobil-shares-all-time-low",
+      "headline": "Акции компании Делимобиль упали до исторического минимума после публикации убыточного финансового отчета",
+      "context": "Чистый убыток за девять месяцев вырос до 2,5 млрд рублей, а АКРА поместило рейтинг компании под наблюдение.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "IF Market News",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87482"
         }
       ],
       "published_at": "2026-12-03T18:43:00+03:00"
     },
     {
-      "id": "crypto-market-drop-ai",
-      "headline": "Капитализация крипторынка снизилась после предупреждений властей США об угрозах шифрованию",
-      "context": "Биткоин снижался в моменте более чем на 10% на фоне призывов технологических компаний к постквантовому шифрованию.",
-      "category": "markets",
+      "id": "espo-oil-premiums-china-decline",
+      "headline": "Премии на российскую нефть маркерного сорта ESPO в Китае снизились в два раза",
+      "context": "Размер премии сократился до 11–13 долларов за баррель по отношению к котировкам эталонной марки Brent.",
+      "category": "macro",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87481"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383090.php"
         }
       ],
-      "published_at": "2026-12-03T17:55:00+03:00"
+      "published_at": "2026-12-03T17:53:00+03:00"
     },
     {
-      "id": "cbr-repo-auction-limit",
-      "headline": "ЦБ РФ установил лимит аукциона месячного репо на 7 декабря в 2 трлн рублей",
-      "context": "Параметры аукциона утверждены в рамках регулирования банковской ликвидности.",
+      "id": "cb-repo-auction-limit",
+      "headline": "Банк России установил лимит проведения аукциона месячного репо на уровне двух триллионов рублей",
+      "context": "Аукцион предоставит рублевую ликвидность участникам финансового рынка 7 декабря.",
       "category": "cb_policy",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
@@ -234,79 +249,94 @@
       "published_at": "2026-12-03T17:21:00+03:00"
     },
     {
-      "id": "eu-lng-embargo-novatek",
-      "headline": "Евросоюз с 1 января 2027 года прекратит доступ на свой рынок для российского СПГ",
-      "context": "Истекает переходный период по долгосрочным контрактам, заключенным до 17 июня 2025 года.",
-      "category": "corporate",
+      "id": "eu-lng-embargo-2027",
+      "headline": "Евросоюз полностью закрывает свой рынок для долгосрочных контрактов на российский СПГ с 2027 года",
+      "context": "За 11 месяцев 2026 года на европейское направление пришлось 43,8% всего экспортного объема СПГ из России.",
+      "category": "macro",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "IF Market News",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87473"
         }
       ],
       "published_at": "2026-12-03T13:44:00+03:00"
     },
     {
-      "id": "minfin-fx-gold-purchases",
-      "headline": "Минфин РФ сократит объем покупок валюты и золота в декабре до 8 млрд рублей в день",
-      "context": "Планируемый дневной объем покупок уменьшился почти вдвое по сравнению с ноябрем.",
-      "category": "macro",
+      "id": "cb-crypto-reporting-requirements",
+      "headline": "Центральный банк обяжет крупные российские компании раскрывать информацию об активах в криптовалюте",
+      "context": "Требование вступит в силу с первого квартала 2028 года для организаций с балансом от 1 млрд рублей.",
+      "category": "cb_policy",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/319401"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24981"
         }
       ],
-      "published_at": "2026-12-03T12:33:00+03:00"
+      "published_at": "2026-12-03T09:00:00+03:00"
     },
     {
-      "id": "cbr-foreign-representatives",
-      "headline": "Комитет Госдумы одобрил право Банка России направлять представителей в загранучреждения",
-      "context": "Сотрудники ЦБ смогут работать в посольствах, консульствах и торгпредствах РФ.",
+      "id": "pervouralskbank-bonds-issuance-banned",
+      "headline": "Судебные органы запретили Первоуральскбанку осуществлять размещение новых выпусков облигаций",
+      "context": "Запрет распространяется на ценные бумаги в рамках зарегистрированной программы серии 001Р.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383100.php"
+        }
+      ],
+      "published_at": "2026-12-03T18:22:00+03:00"
+    },
+    {
+      "id": "cb-foreign-representatives-bill",
+      "headline": "Госдума одобрила право Банка России направлять своих представителей в зарубежные учреждения",
+      "context": "Сотрудники ЦБ смогут работать при посольствах, торговых представительствах и международных организациях РФ.",
       "category": "cb_policy",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1133218"
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/384084"
         }
       ],
       "published_at": "2026-12-03T18:14:00+03:00"
     },
     {
-      "id": "glorax-bonds-redemption",
-      "headline": "Глоракс заявил об отсутствии планов досрочно погашать облигации при присоединении НТВО",
-      "context": "Застройщик сообщил, что реорганизация не ухудшит положение владельцев ценных бумаг.",
+      "id": "google-appeal-rejected-supreme-court",
+      "headline": "Верховный суд России отказался пересматривать решение о взыскании с Google 160 миллиардов рублей",
+      "context": "Суд отклонил жалобу компании на решения нижестоящих инстанций.",
       "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/319415"
-        }
-      ],
-      "published_at": "2026-12-03T14:18:00+03:00"
-    },
-    {
-      "id": "duma-nabiullina-term",
-      "headline": "В Госдуме допустили возможность обсуждения поправок о сроках полномочий председателя ЦБ",
-      "context": "Текущий третий срок полномочий Эльвиры Набиуллиной истекает 24 июня 2027 года.",
-      "category": "cb_policy",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/24986"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/society/news/2026/12/03/1417821-vziskanie-s-google"
         }
       ],
-      "published_at": "2026-12-03T12:43:00+03:00"
+      "published_at": "2026-12-03T17:37:00+03:00"
+    },
+    {
+      "id": "sber-launches-svyazi-platform",
+      "headline": "Сбербанк готовится запустить деловую социальную сеть Связи для предпринимателей до конца года",
+      "context": "Платформа разрабатывается на базе сервиса Сбербизнес, предварительное закрытое тестирование проходило около года.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/24979"
+        }
+      ],
+      "published_at": "2026-12-03T08:04:00+03:00"
     }
   ],
   "today_agenda": [],
