@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T02:06:42+03:00",
+  "generated_at": "2026-12-05T19:27:51+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы и нефть Brent завершили торги снижением, золото выросло.",
+  "external_backdrop": "Американские и азиатские фондовые индексы снизились, цены на нефть Brent опустились, золото показало рост.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,44 +20,44 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "61609.90",
-      "change_pct": "+1.61%",
-      "as_of": "2026-12-03",
+      "value": "59944.73",
+      "change_pct": "-2.70%",
+      "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22536.62",
-      "change_pct": "-0.56%",
-      "as_of": "2026-12-03",
+      "value": "22272.52",
+      "change_pct": "-1.17%",
+      "as_of": "2026-12-04",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "91.44",
-      "change_pct": "-1.61%",
+      "value": "91.63",
+      "change_pct": "-1.41%",
       "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3820.10",
-      "change_pct": "+1.30%",
+      "value": "3783.30",
+      "change_pct": "+0.33%",
       "as_of": "2026-12-04",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2269.81",
-      "change_pct": "-1.59%",
-      "as_of": "2026-12-04 23:50:03",
+      "value": "2275.51",
+      "change_pct": "+0.16%",
+      "as_of": "2026-12-05 19:00:03",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "857.59",
-      "change_pct": "-2.22%",
-      "as_of": "2026-12-04 23:50:02",
+      "value": "859.74",
+      "change_pct": "+0.16%",
+      "as_of": "2026-12-05 19:00:02",
       "group": "ru_equity"
     },
     {
@@ -77,133 +77,44 @@
   ],
   "overnight": [
     {
-      "id": "phosagro-dividends-9m-2026",
-      "headline": "Акционеры ФосАгро одобрили дивиденды за девять месяцев 2026 года в размере 309 рублей на акцию",
-      "context": "Отсечка по дивидендным выплатам компании назначена на 13 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/396055"
-        }
-      ],
-      "published_at": "2026-12-05T01:00:00+03:00"
-    },
-    {
-      "id": "nvidia-postpones-10q-filing",
-      "headline": "Nvidia отложила подачу квартального отчета из за недостатков во внутреннем контроле финансовой отчетности",
-      "context": "Совет директоров компании проверяет гендиректора Дженсена Хуанга на предмет конфликта интересов.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/396053"
-        }
-      ],
-      "published_at": "2026-12-05T00:46:00+03:00"
-    },
-    {
-      "id": "sec-lawsuit-freedom-holding",
-      "headline": "SEC обвинила Freedom Holding в мошенничестве а брокер заявил о намерении оспорить иск в суде",
-      "context": "Глава компании Тимур Турлов сообщил что судебное разбирательство касается правил маржинальной торговли и может занять от одного года до двух лет.",
-      "category": "corporate",
+      "id": "sec-freedom-holding-fraud-charges",
+      "headline": "SEC обвинила Freedom Holding и Тимура Турлова в мошенничестве с ценными бумагами",
+      "context": "Компания заявила о намерении оспаривать иск в суде, а регуляторы Казахстана подтвердили соответствие работы местной группы.",
+      "category": "markets",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://t.me/frank_media/25007"
+          "url": "https://frankmedia.ru/319756"
         },
         {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/396038"
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/396081"
         }
       ],
-      "published_at": "2026-12-04T19:05:00+03:00"
+      "published_at": "2026-12-05T18:34:00+03:00"
     },
     {
-      "id": "eu-us-ready-for-talks-with-russia",
-      "headline": "Евросоюз и спецпосланники США заявили о готовности к началу переговоров с Россией по Украине",
-      "context": "Совместное заявление было опубликовано по итогам координационной встречи с участием представителей Украины и европейских стран.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Интерфакс",
-          "url": "https://t.me/interfax_news/384362"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164289"
-        }
-      ],
-      "published_at": "2026-12-05T01:39:00+03:00"
-    },
-    {
-      "id": "vtb-key-rate-forecast-three-years",
-      "headline": "ВТБ ожидает сохранения двузначной ключевой ставки Банка России в течение трех лет",
-      "context": "О соответствующем прогнозе банковской группы заявил первый зампред правления ВТБ Дмитрий Пьянов.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1383607.php"
-        },
-        {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/396048"
-        }
-      ],
-      "published_at": "2026-12-04T19:38:00+03:00"
-    },
-    {
-      "id": "ksir-tanker-explosion-hormuz",
-      "headline": "Иранский КСИР сообщил о подрыве нефтяного танкера на мине к востоку от Ормузского пролива",
-      "context": "По заявлению ВМС КСИР судно следовало по несанкционированному Тегераном маршруту.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Интерфакс",
-          "url": "https://t.me/interfax_news/384361"
-        }
-      ],
-      "published_at": "2026-12-05T01:24:00+03:00"
-    }
-  ],
-  "yesterday": [
-    {
-      "id": "cb-acn-increase-signal-2027",
-      "headline": "Банк России допустил повышение антициклической надбавки для банков до 1 процента в 2027 году",
-      "context": "Регулятор отметил ускоренный рост кредитования который составил 12,3 процента в годовом выражении на 1 октября.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "phosagro-shareholders-approve-dividend",
+      "headline": "Акционеры Фосагро одобрили дивиденды за девять месяцев в размере 309 рублей на акцию",
+      "context": "Дивидендная доходность выплаты составляет 6%, реестр акционеров закрывается 13 декабря.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25003"
-        },
-        {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1383553.php"
+          "url": "https://smart-lab.ru/blog/1383685.php"
         }
       ],
-      "published_at": "2026-12-04T17:55:00+03:00"
+      "published_at": "2026-12-05T09:26:00+03:00"
     },
     {
-      "id": "vtb-private-off-market-offering",
-      "headline": "ВТБ проведет дополнительную эмиссию акций во внебиржевом порядке без участия розничных инвесторов",
-      "context": "Группа рассчитывает закрыть сделку по допэмиссии до конца текущего года.",
-      "category": "corporate",
+      "id": "vtb-additional-share-issuance",
+      "headline": "ВТБ проведет дополнительную эмиссию акций во внебиржевом порядке без розничных инвесторов",
+      "context": "Банковская группа рассчитывает закрыть сделку по размещению акций до конца года.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
@@ -215,9 +126,79 @@
       "published_at": "2026-12-04T18:50:00+03:00"
     },
     {
-      "id": "rusal-shareholders-no-dividends-9m",
-      "headline": "Акционеры Русала приняли решение не выплачивать дивиденды по итогам девяти месяцев 2026 года",
-      "context": "Соответствующее решение было утверждено на общем собрании акционеров компании.",
+      "id": "us-eu-ukraine-peace-talks-statement",
+      "headline": "Западные страны и Украина не смогли согласовать общее заявление по переговорам с Россией",
+      "context": "Основным разногласием в ходе консультаций стало обсуждение будущей европейской архитектуры безопасности.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383683.php"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/396069"
+        }
+      ],
+      "published_at": "2026-12-05T10:49:00+03:00"
+    },
+    {
+      "id": "bitcoin-drops-below-44k",
+      "headline": "Биткоин опустился ниже 44 тысяч долларов из-за крупных ликвидаций на крипторынке",
+      "context": "В ходе торгов котировки криптовалюты снижались до минимальных отметок с января 2024 года.",
+      "category": "markets",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383688.php"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/396068"
+        }
+      ],
+      "published_at": "2026-12-05T09:37:00+03:00"
+    },
+    {
+      "id": "alfa-bank-third-dividend-payment",
+      "headline": "Альфа-банк выплатит дивиденды в размере 8,1 миллиарда рублей из прибыли прошлых лет",
+      "context": "Кредитная организация осуществляет дивидендные выплаты акционерам в третий раз за текущий год.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/319788"
+        }
+      ],
+      "published_at": "2026-12-04T20:26:00+03:00"
+    },
+    {
+      "id": "christine-lagarde-wef-head",
+      "headline": "Совет попечителей Всемирного экономического форума предложил Кристин Лагард возглавить ВЭФ",
+      "context": "Президент ЕЦБ может приступить к исполнению обязанностей во второй половине марта.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/319798"
+        }
+      ],
+      "published_at": "2026-12-04T21:12:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "rusal-no-dividends-9m",
+      "headline": "Акционеры Русала приняли решение не выплачивать дивиденды за девять месяцев 2026 года",
+      "context": "Решение о невыплате дивидендов было утверждено на внеочередном общем собрании акционеров.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -231,12 +212,42 @@
           "url": "https://www.vedomosti.ru/investments/news/2026/12/04/1418200-aktsioneri-odobrili"
         }
       ],
-      "published_at": "2026-12-04T18:12:00+03:00"
+      "published_at": "2026-12-04T17:33:00+03:00"
     },
     {
-      "id": "transneft-pipeline-tariff-increase",
-      "headline": "Тарифы Транснефти на транспортировку нефти вырастут на 4,99 процента с начала 2027 года",
-      "context": "Минюст зарегистрировал приказ ФАС об индексации услуг компании по системе магистральных трубопроводов.",
+      "id": "banks-net-profit-9m",
+      "headline": "Банки РФ заработали 3,6 триллиона рублей чистой прибыли за девять месяцев 2026 года",
+      "context": "Рентабельность капитала банков составила 21,3%, а объем выплаченных дивидендов достиг 1,3 трлн рублей.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87501"
+        }
+      ],
+      "published_at": "2026-12-04T14:40:00+03:00"
+    },
+    {
+      "id": "cb-countercyclical-buffer-increase",
+      "headline": "Банк России допускает повышение антициклической надбавки к капиталу банков в начале 2027 года",
+      "context": "Регулятор связывает возможное ужесточение политики с ростом кредитования на 12,3% в годовом выражении.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25003"
+        }
+      ],
+      "published_at": "2026-12-04T14:15:00+03:00"
+    },
+    {
+      "id": "transneft-tariff-increase-approved",
+      "headline": "Минюст зарегистрировал приказ ФАС о повышении тарифов Транснефти на 4,99 процента",
+      "context": "Индексация тарифов на услуги по транспортировке нефти по системе магистральных трубопроводов вступает в силу с 1 января 2027 года.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
@@ -249,77 +260,84 @@
       "published_at": "2026-12-04T18:04:00+03:00"
     },
     {
-      "id": "russian-banking-sector-profit-9m",
-      "headline": "Банки РФ заработали 3,6 триллиона рублей чистой прибыли за девять месяцев 2026 года",
-      "context": "Рентабельность капитала банковского сектора на 1 октября составила 21,3 процента против 20,0 процента годом ранее.",
-      "category": "banks",
-      "investment_relevant": false,
+      "id": "samolet-debt-restructuring-call",
+      "headline": "Группа Самолет проведет встречу с аналитиками по статусу реструктуризации долга 7 декабря",
+      "context": "Девелопер запланировал обсуждение процесса реструктуризации корпоративных облигаций и кредитов.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "IF News",
-          "url": "https://t.me/if_market_news/87501"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1383542.php"
         }
       ],
-      "published_at": "2026-12-04T14:40:00+03:00"
+      "published_at": "2026-12-04T17:32:00+03:00"
     },
     {
-      "id": "cb-bondholder-sanction-protection",
-      "headline": "Банк России предложил усилить защиту держателей облигаций компаний при проведении санации",
-      "context": "Регулятор готовит поправки которые сделают обязательным участие владельцев облигаций в комплексной санации.",
+      "id": "cb-bondholders-protection-sanction",
+      "headline": "Банк России предложил расширить права владельцев облигаций в процедурах санации эмитентов",
+      "context": "Законодательные поправки направлены на обязательное участие держателей публичного долга в комплексной санации.",
       "category": "cb_policy",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "IF News",
+          "name": "Telegram @if_market_news",
           "url": "https://t.me/if_market_news/87504"
         }
       ],
       "published_at": "2026-12-04T16:16:00+03:00"
     },
     {
-      "id": "telecom-spectrum-fee-hike-proposal",
-      "headline": "Минцифры предложило повысить плату за использование радиочастот операторами связи в 2,7 раза",
-      "context": "Рост ставок планируется провести поэтапно с 2027 по 2031 год с предоставлением скидок за отечественное 5G оборудование.",
-      "category": "corporate",
+      "id": "leasing-problem-loans-record-high",
+      "headline": "Доля проблемных долгов в портфелях лизинговых компаний выросла до рекордных 21,4 процента",
+      "context": "Рост проблемных активов произошел из-за увеличения реструктуризаций и просрочки в сегменте железнодорожного транспорта.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/24997"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1383549.php"
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25004"
         }
       ],
-      "published_at": "2026-12-04T17:41:00+03:00"
+      "published_at": "2026-12-04T14:25:00+03:00"
     },
     {
-      "id": "bigtech-total-debt-growth",
-      "headline": "Совокупный долг крупнейших российских технологических компаний вырос на 10 процентов за полгода",
-      "context": "Общий объем задолженности пяти крупнейших представителей отрасли достиг 2,2 триллиона рублей.",
-      "category": "tech",
+      "id": "corporate-receivables-overdue-growth",
+      "headline": "Просроченная дебиторская задолженность российских компаний выросла до 9,1 триллиона рублей",
+      "context": "По данным ЦБ, объем просрочки за январь-август вырос на 18%, превысив средний показатель за 10 лет.",
+      "category": "macro",
       "investment_relevant": false,
-      "importance": 3,
+      "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://t.me/interfax_news/384316"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25005"
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25002"
         }
       ],
-      "published_at": "2026-12-04T18:04:00+03:00"
+      "published_at": "2026-12-04T14:02:00+03:00"
     },
     {
-      "id": "moex-index-composition-update",
-      "headline": "Московская биржа включит акции Базис и В2В РТС в индекс малой капитализации вместо ЛСР",
-      "context": "Изменения базы расчета индексов вступят в силу по решению биржевой площадки.",
+      "id": "telecom-frequency-fee-hike-proposal",
+      "headline": "Минцифры предложило поэтапно повысить плату за использование радиочастот операторами связи",
+      "context": "Ставка за мегагерц к 2031 году может вырасти до 700 313 рублей при введении скидок за российское оборудование 5G.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/24997"
+        }
+      ],
+      "published_at": "2026-12-04T08:50:00+03:00"
+    },
+    {
+      "id": "moex-index-small-mid-cap-changes",
+      "headline": "Московская биржа включит акции Базис и В2В-РТС в индекс малой капитализации",
+      "context": "Бумаги Группы ЛСР будут исключены из состава индекса средней и малой капитализации.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 3,
@@ -332,49 +350,19 @@
       "published_at": "2026-12-04T17:30:00+03:00"
     },
     {
-      "id": "russia-diesel-exports-surge-november",
-      "headline": "Экспорт российского дизельного топлива в ноябре вырос на 42 процента к предыдущему месяцу",
-      "context": "Объем поставок достиг 436 тысяч баррелей в сутки с основными закупками со стороны Турции Бразилии и Марокко.",
+      "id": "russia-diesel-export-growth-november",
+      "headline": "Морской экспорт российского дизельного топлива в ноябре вырос на 42 процента",
+      "context": "Поставки достигли 436 тысяч баррелей в сутки, что стало максимальным показателем с июня.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "IF News",
+          "name": "Telegram @if_market_news",
           "url": "https://t.me/if_market_news/87505"
         }
       ],
       "published_at": "2026-12-04T17:19:00+03:00"
-    },
-    {
-      "id": "corporate-overdue-receivables-cb",
-      "headline": "Объем просроченной дебиторской задолженности российских компаний вырос до 9,1 триллиона рублей",
-      "context": "По данным ЦБ просроченная задолженность корпоративного сектора увеличилась на 18 процентов за восемь месяцев.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25002"
-        }
-      ],
-      "published_at": "2026-12-04T14:02:00+03:00"
-    },
-    {
-      "id": "leasing-bad-debts-record-high",
-      "headline": "Доля проблемной задолженности в портфеле лизинговых компаний достигла рекордных 21,4 процента",
-      "context": "Показатель вырос на 8 процентных пунктов с начала года в основном за счет клиентов из железнодорожного сегмента.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25004"
-        }
-      ],
-      "published_at": "2026-12-04T14:25:00+03:00"
     }
   ],
   "today_agenda": [],
