@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T11:29:48+00:00",
-  "data_as_of": "2026-12-03",
+  "generated_at": "2026-12-05T04:06:32+00:00",
+  "data_as_of": "2026-12-04",
   "benchmark": "MCFTR",
   "horizon_sessions": 20,
   "run": {
-    "run_id": "2026-12-03-18cea5a4-e25a3316",
-    "as_of": "2026-12-03",
-    "calculated_at": "2026-12-04T11:29:48+00:00",
+    "run_id": "2026-12-04-18cea5a4-e25a3316",
+    "as_of": "2026-12-04",
+    "calculated_at": "2026-12-05T04:06:32+00:00",
     "model_version": "elastic_net:18cea5a48c8bf9dd",
     "artifact_hash": "18cea5a48c8bf9dd",
-    "universe_version": "6c7aac41b3e8d23e",
+    "universe_version": "87a20b8934898b8f",
     "features_version": "828cfe7417561355",
     "constraints_hash": "e25a33166a958b0b",
     "cost_model_version": "one_way_30bps_v1",
@@ -31,12 +31,12 @@
   },
   "published_portfolio": null,
   "candidate_portfolio": {
-    "run_id": "2026-12-03-18cea5a4-e25a3316",
-    "as_of": "2026-12-03",
-    "calculated_at": "2026-12-04T11:29:48+00:00",
+    "run_id": "2026-12-04-18cea5a4-e25a3316",
+    "as_of": "2026-12-04",
+    "calculated_at": "2026-12-05T04:06:32+00:00",
     "model_version": "elastic_net:18cea5a48c8bf9dd",
     "artifact_hash": "18cea5a48c8bf9dd",
-    "universe_version": "6c7aac41b3e8d23e",
+    "universe_version": "87a20b8934898b8f",
     "features_version": "828cfe7417561355",
     "constraints_hash": "e25a33166a958b0b",
     "cost_model_version": "one_way_30bps_v1",
@@ -50,102 +50,102 @@
         "ticker": "SBERP",
         "name": "Сбербанк-п",
         "sector": "Финансы (Банки)",
-        "calculated_weight": 0.059873,
-        "expected_excess_return_20d": -0.009546,
-        "sector_drivers": []
-      },
-      {
-        "ticker": "SNGSP",
-        "name": "Сургутнефтегаз ап",
-        "sector": "Нефть и газ",
-        "calculated_weight": 0.053846,
-        "expected_excess_return_20d": -0.00991,
+        "calculated_weight": 0.059829,
+        "expected_excess_return_20d": -0.008478,
         "sector_drivers": []
       },
       {
         "ticker": "DOMRF",
         "name": "ДОМ.РФ",
         "sector": "Финансы",
-        "calculated_weight": 0.047663,
-        "expected_excess_return_20d": -0.006392,
+        "calculated_weight": 0.059668,
+        "expected_excess_return_20d": -0.006899,
         "sector_drivers": []
       },
       {
         "ticker": "PRMD",
         "name": "iПРОМОМЕД",
         "sector": "Здравоохранение",
-        "calculated_weight": 0.046167,
-        "expected_excess_return_20d": -0.00683,
+        "calculated_weight": 0.04759,
+        "expected_excess_return_20d": -0.005543,
         "sector_drivers": []
       },
       {
         "ticker": "HEAD",
         "name": "Хэдхантер",
         "sector": "IT",
-        "calculated_weight": 0.045144,
-        "expected_excess_return_20d": -0.004931,
+        "calculated_weight": 0.044658,
+        "expected_excess_return_20d": -0.005483,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "SNGSP",
+        "name": "Сургутнефтегаз ап",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.035625,
+        "expected_excess_return_20d": -0.010486,
         "sector_drivers": []
       },
       {
         "ticker": "MOEX",
         "name": "МосБиржа",
         "sector": "Финансы",
-        "calculated_weight": 0.031764,
-        "expected_excess_return_20d": -0.009979,
+        "calculated_weight": 0.028294,
+        "expected_excess_return_20d": -0.009553,
         "sector_drivers": []
       },
       {
         "ticker": "SIBN",
         "name": "Газпрнефть",
         "sector": "Нефть и газ",
-        "calculated_weight": 0.02703,
-        "expected_excess_return_20d": -0.004303,
-        "sector_drivers": []
-      },
-      {
-        "ticker": "YDEX",
-        "name": "ЯНДЕКС",
-        "sector": "IT",
-        "calculated_weight": 0.021976,
-        "expected_excess_return_20d": -0.010323,
-        "sector_drivers": []
-      },
-      {
-        "ticker": "FLOT",
-        "name": "Совкомфлот",
-        "sector": "Транспорт",
-        "calculated_weight": 0.019995,
-        "expected_excess_return_20d": -0.008594,
-        "sector_drivers": []
-      },
-      {
-        "ticker": "GMKN",
-        "name": "ГМКНорНик",
-        "sector": "Металлы и добыча",
-        "calculated_weight": 0.017514,
-        "expected_excess_return_20d": -0.009007,
+        "calculated_weight": 0.023909,
+        "expected_excess_return_20d": -0.003777,
         "sector_drivers": []
       },
       {
         "ticker": "TATNP",
         "name": "Татнфт 3ап",
         "sector": "Нефть и газ",
-        "calculated_weight": 0.012349,
-        "expected_excess_return_20d": -0.004305,
+        "calculated_weight": 0.022142,
+        "expected_excess_return_20d": -0.004162,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "FLOT",
+        "name": "Совкомфлот",
+        "sector": "Транспорт",
+        "calculated_weight": 0.022092,
+        "expected_excess_return_20d": -0.007811,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "PHOR",
+        "name": "ФосАгро ао",
+        "sector": "Химия",
+        "calculated_weight": 0.020496,
+        "expected_excess_return_20d": -0.010348,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "GMKN",
+        "name": "ГМКНорНик",
+        "sector": "Металлы и добыча",
+        "calculated_weight": 0.016786,
+        "expected_excess_return_20d": -0.010158,
         "sector_drivers": []
       },
       {
         "ticker": "TATN",
         "name": "Татнфт 3ао",
         "sector": "Нефть и газ",
-        "calculated_weight": 0.010296,
-        "expected_excess_return_20d": -0.005649,
+        "calculated_weight": 0.014832,
+        "expected_excess_return_20d": -0.005676,
         "sector_drivers": []
       }
     ],
-    "cash_weight": 0.606383,
-    "diagnostic_turnover": 0.393617,
-    "diagnostic_cost_rub": 1180.85,
+    "cash_weight": 0.604078,
+    "diagnostic_turnover": 0.395922,
+    "diagnostic_cost_rub": 1187.76,
     "affects_current_portfolio": false
   },
   "execution": {
@@ -198,7 +198,7 @@
       "FINANCIAL_SERVICES"
     ],
     "blocked_issuer_exposures": true,
-    "last_checked_at": "2026-12-04T11:23:24.453232+00:00"
+    "last_checked_at": "2026-12-05T03:59:52.634405+00:00"
   },
   "diagnostics": {
     "predictive_gate": {
@@ -230,7 +230,7 @@
       }
     },
     "constraints": {
-      "turnover_actual": 0.393617,
+      "turnover_actual": 0.395922,
       "turnover_cap": 0.4,
       "one_way_cost_bps": 30.0,
       "solver_method": "HRP"
