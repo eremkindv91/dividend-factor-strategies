@@ -1,220 +1,208 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T00:58:36+03:00",
+  "generated_at": "2026-12-07T15:04:25+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Фондовые индексы США и Азии, а также нефть Brent завершили предыдущие торги снижением, золото выросло.",
+  "external_backdrop": "Американские фондовые индексы закрылись снижением, азиатские рынки торгуются разнонаправленно, а мировые цены на нефть и золото демонстрируют незначительный рост.",
   "market_snapshot": [
     {
       "name": "S&P 500",
       "value": "7297.07",
       "change_pct": "-1.47%",
-      "as_of": "2026-12-04",
+      "as_of": "04.12",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
       "value": "24186.78",
       "change_pct": "-2.37%",
-      "as_of": "2026-12-04",
+      "as_of": "04.12",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "59944.73",
-      "change_pct": "-2.70%",
-      "as_of": "2026-12-04",
+      "value": "59623.36",
+      "change_pct": "-0.54%",
+      "as_of": "07.12",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22272.52",
-      "change_pct": "-1.17%",
-      "as_of": "2026-12-04",
+      "value": "22351.86",
+      "change_pct": "+0.36%",
+      "as_of": "07.12",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "91.63",
-      "change_pct": "-1.41%",
-      "as_of": "2026-12-04",
+      "value": "91.90",
+      "change_pct": "+0.29%",
+      "as_of": "07.12",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3783.30",
-      "change_pct": "+0.33%",
-      "as_of": "2026-12-04",
+      "value": "3789.30",
+      "change_pct": "+0.16%",
+      "as_of": "07.12",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2272.08",
-      "change_pct": "+0.01%",
-      "as_of": "2026-12-06 19:00:01",
+      "value": "2263.38",
+      "change_pct": "-0.37%",
+      "as_of": "15:04",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "858.44",
-      "change_pct": "+0.01%",
-      "as_of": "2026-12-06 19:00:02",
+      "value": "855.17",
+      "change_pct": "-0.37%",
+      "as_of": "15:04",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.45",
-      "change_pct": "+0.06%",
-      "as_of": "2026-12-04 23:55:00",
+      "value": "83.67",
+      "change_pct": "+0.01%",
+      "as_of": "15:04",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.41",
-      "change_pct": "+0.04%",
-      "as_of": "2026-12-04 23:50:02",
+      "value": "12.44",
+      "change_pct": "+0.25%",
+      "as_of": "15:04",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "eu-sanctions-relief-proposal",
-      "headline": "ЕС согласовал возможность ослабления санкций против России при мирном соглашении",
-      "context": "Европейские союзники согласовали структуру переговоров, предусматривающую поэтапное снятие ограничений.",
-      "category": "geopolitics",
-      "investment_relevant": false,
+      "id": "samolet-debt-restructuring",
+      "headline": "ГК Самолет договорилась с банковским консорциумом о реструктуризации корпоративного долга и выносит вопрос на ВОСА",
+      "context": "Программа реструктуризации задолженности разрабатывалась при участии Сбербанка, ВТБ, Совкомбанка и Россельхозбанка.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Politico",
-          "url": "https://www.interfax.ru/world/1133712"
-        },
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1133859"
+        }
+      ],
+      "published_at": "2026-12-07T14:34:00+03:00"
+    },
+    {
+      "id": "phosagro-dividend-approval",
+      "headline": "Акционеры ФосАгро утвердили выплату промежуточных дивидендов за девять месяцев в размере 309 рублей на акцию",
+      "context": "Утвержденная сумма дивидендов соответствует максимальному из ранее предложенных советом директоров вариантов.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164746"
+          "url": "https://www.kommersant.ru/doc/9165201"
         }
       ],
-      "published_at": "2026-12-06T21:44:00+03:00"
+      "published_at": "2026-12-07T13:56:00+03:00"
     },
     {
-      "id": "opec-plus-quotas-2027",
-      "headline": "Страны ОПЕК плюс сохранят текущие квоты на добычу нефти с 2027 года",
-      "context": "Вице-премьер Александр Новак подтвердил продолжение действия действующего объема ограничений.",
-      "category": "macro",
+      "id": "cb-extends-transfer-restrictions",
+      "headline": "Банк России продлил ограничения на зарубежные переводы для нерезидентов из недружественных стран до 7 июня 2027 года",
+      "context": "Запрет не распространяется на выведение средств иностранными инвесторами со счетов типа Ин при вложениях в российский финансовый рынок.",
+      "category": "cb_policy",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1133684"
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25015"
         }
       ],
-      "published_at": "2026-12-06T18:45:00+03:00"
+      "published_at": "2026-12-07T10:28:00+03:00"
     },
     {
-      "id": "ofz-floater-auction-december",
-      "headline": "Минфин РФ предложит облигации с плавающей доходностью на аукционе девятого декабря",
-      "context": "Министр финансов Антон Силуанов подтвердил планы размещения флоатеров на ближайшем аукционе.",
-      "category": "markets",
+      "id": "ukraine-talks-and-sanctions-status",
+      "headline": "В Кремле заявили об отсутствии договоренностей о проведении трехсторонних переговоров по Украине до конца года",
+      "context": "Одновременно с этим Еврокомиссия опровергла заявления о готовности обсуждать условия отмены санкций против России.",
+      "category": "geopolitics",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1133675"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9165233"
         }
       ],
-      "published_at": "2026-12-06T14:31:00+03:00"
+      "published_at": "2026-12-07T14:18:00+03:00"
     },
     {
-      "id": "oil-companies-ebitda-q4-decline",
-      "headline": "Совокупная EBITDA российских нефтяных компаний в четвертом квартале может снизиться на тринадцать процентов",
-      "context": "Снижение показателя до 21,1 тысячи рублей на тонну связывают со снижением цен на нефть Brent.",
+      "id": "rspp-key-rate-proposal",
+      "headline": "Глава РСПП предложил наделать Национальный финансовый совет правом голоса при принятии решения по ключевой ставке",
+      "context": "Александр Шохин считает возможным разбить голоса между Советом директоров ЦБ и НФС при сохранении решающего голоса за председателем Банка России.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87541"
+        }
+      ],
+      "published_at": "2026-12-07T14:44:00+03:00"
+    },
+    {
+      "id": "yurchenko-afk-sistema-appointment",
+      "headline": "Евгений Юрченко станет управляющим партнером АФК Система и войдет в совет директоров застройщика Эталон",
+      "context": "Инвестор подтвердил назначение и заявил о наличии долей во всех публично торгуемых активах группы.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164796"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/319883"
         }
       ],
-      "published_at": "2026-12-07T00:13:00+03:00"
+      "published_at": "2026-12-07T11:15:00+03:00"
     },
     {
-      "id": "fed-rate-cut-trump-call",
-      "headline": "Дональд Трамп призвал ФРС пойти на гигантское снижение базовой ставки",
-      "context": "Президент США заявил о необходимости снижения ставки для эффективного обслуживания государственного долга.",
-      "category": "cb_policy",
+      "id": "t-technologies-q3-dividend",
+      "headline": "Акционеры Т-Технологий одобрили выплату дивидендов за третий квартал в размере 4,8 рубля на акцию",
+      "context": "Дивидендная доходность выплаты составит 1,7%, а закрытие реестра назначено на 14 декабря.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87525"
+        }
+      ],
+      "published_at": "2026-12-07T10:02:00+03:00"
+    },
+    {
+      "id": "platform-workers-tax-regime",
+      "headline": "Профильные ведомства обсуждают параметры отдельного налогового режима для граждан с платформенной занятостью",
+      "context": "Инициатива включена в проект стратегии развития цифровых платформ и призвана обеспечить формирование пенсионных прав работников.",
+      "category": "macro",
       "investment_relevant": false,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164791"
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25011"
         }
       ],
-      "published_at": "2026-12-06T21:41:00+03:00"
-    },
-    {
-      "id": "ru-fuel-market-situation-novak",
-      "headline": "Александр Новак назвал сложной ситуацию на внутреннем топливном рынке России",
-      "context": "Власти совместно с нефтяными компаниями прорабатывают меры по насыщению рынка топливом.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/06/1418424-novak-nazval-situatsiyu"
-        },
-        {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1133685"
-        }
-      ],
-      "published_at": "2026-12-06T18:23:00+03:00"
-    },
-    {
-      "id": "cbr-anticyclical-buffer-2027",
-      "headline": "Банк России может повысить антициклическую надбавку к капиталу банков в 2027 году",
-      "context": "Решение будет зависеть от сохранения высоких темпов роста корпоративного кредитования.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164718"
-        }
-      ],
-      "published_at": "2026-12-06T17:52:00+03:00"
-    },
-    {
-      "id": "grain-export-duties-zero-2027",
-      "headline": "Экспортные пошлины на зерно в РФ с января могут сохраниться на нулевом уровне",
-      "context": "Вице-премьер Дмитрий Патрушев допустил продление нулевых пошлин при сохранении текущей методологии.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9164681"
-        },
-        {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1133689"
-        }
-      ],
-      "published_at": "2026-12-06T16:02:00+03:00"
+      "published_at": "2026-12-07T08:18:00+03:00"
     }
   ],
   "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "premarket",
-    "title": "Сводка до открытия",
-    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "kind": "intraday",
+    "title": "Сводка к текущей сессии",
+    "context": "уже во время основной сессии Мосбиржи",
     "last_trading_day": "2026-12-04"
   }
 }
