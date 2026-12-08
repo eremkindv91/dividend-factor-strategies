@@ -1,118 +1,268 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T15:04:25+03:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:06:13+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись снижением, азиатские рынки торгуются разнонаправленно, а мировые цены на нефть и золото демонстрируют незначительный рост.",
+  "external_backdrop": "Американские и японские индексы снизились, в то время как Hang Seng и золото показали рост.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7297.07",
-      "change_pct": "-1.47%",
-      "as_of": "04.12",
+      "value": "7206.78",
+      "change_pct": "-0.22%",
+      "as_of": "2026-12-08",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "24186.78",
-      "change_pct": "-2.37%",
-      "as_of": "04.12",
+      "value": "23812.97",
+      "change_pct": "-0.05%",
+      "as_of": "2026-12-08",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
       "value": "59623.36",
       "change_pct": "-0.54%",
-      "as_of": "07.12",
+      "as_of": "2026-12-07",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
       "value": "22351.86",
       "change_pct": "+0.36%",
-      "as_of": "07.12",
+      "as_of": "2026-12-07",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "91.90",
-      "change_pct": "+0.29%",
-      "as_of": "07.12",
+      "value": "89.75",
+      "change_pct": "-0.16%",
+      "as_of": "2026-12-08",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3789.30",
-      "change_pct": "+0.16%",
-      "as_of": "07.12",
+      "value": "3802.30",
+      "change_pct": "+0.46%",
+      "as_of": "2026-12-08",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2263.38",
-      "change_pct": "-0.37%",
-      "as_of": "15:04",
+      "value": "2240.06",
+      "change_pct": "-0.34%",
+      "as_of": "2026-12-08 19:06:09",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "855.17",
-      "change_pct": "-0.37%",
-      "as_of": "15:04",
+      "value": "842.10",
+      "change_pct": "-0.99%",
+      "as_of": "2026-12-08 19:06:11",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.67",
-      "change_pct": "+0.01%",
-      "as_of": "15:04",
+      "value": "83.41",
+      "change_pct": "+0.28%",
+      "as_of": "2026-12-08 19:06:11",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.44",
-      "change_pct": "+0.25%",
-      "as_of": "15:04",
+      "value": "12.38",
+      "change_pct": "+0.01%",
+      "as_of": "2026-12-08 19:06:12",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "samolet-debt-restructuring",
-      "headline": "ГК Самолет договорилась с банковским консорциумом о реструктуризации корпоративного долга и выносит вопрос на ВОСА",
-      "context": "Программа реструктуризации задолженности разрабатывалась при участии Сбербанка, ВТБ, Совкомбанка и Россельхозбанка.",
-      "category": "corporate",
-      "investment_relevant": true,
+      "id": "cbr-inflation-report-nov",
+      "headline": "Аналитики ЦБ отметили сохранение перегрева экономики и повышенного инфляционного давления",
+      "context": "В регуляторе заявили о сохранении смещения баланса рисков в сторону проинфляционных факторов.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1133859"
+          "name": "MarketTwits",
+          "url": "https://t.me/markettwits/396408"
+        },
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1385037.php"
         }
       ],
-      "published_at": "2026-12-07T14:34:00+03:00"
+      "published_at": "2026-12-08T19:00:00+03:00"
     },
     {
-      "id": "phosagro-dividend-approval",
-      "headline": "Акционеры ФосАгро утвердили выплату промежуточных дивидендов за девять месяцев в размере 309 рублей на акцию",
-      "context": "Утвержденная сумма дивидендов соответствует максимальному из ранее предложенных советом директоров вариантов.",
+      "id": "nabuullina-term-limit",
+      "headline": "Власти подготовили поправки об отмене ограничения по срокам полномочий председателя Банка России",
+      "context": "Изменения могут позволить Эльвире Набиуллиной остаться на посту главы регулятора на четвертый срок.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25037"
+        }
+      ],
+      "published_at": "2026-12-08T11:58:00+03:00"
+    },
+    {
+      "id": "baltleasing-bankruptcy-claim",
+      "headline": "Автоторгбанк планирует обратиться в суд с заявлением о банкротстве Балтлизинга",
+      "context": "Заявление связано с неисполнением обязательств по погашению задолженности.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1385025.php"
+        }
+      ],
+      "published_at": "2026-12-08T18:51:00+03:00"
+    },
+    {
+      "id": "fuel-damper-calculation-changes",
+      "headline": "Правительство России рассматривает изменение параметров расчета топливного демпфера",
+      "context": "Об обсуждении корректировок сообщили источники на нефтяном рынке.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9165201"
+          "url": "https://www.kommersant.ru/doc/9166427"
         }
       ],
-      "published_at": "2026-12-07T13:56:00+03:00"
+      "published_at": "2026-12-08T18:35:00+03:00"
     },
     {
-      "id": "cb-extends-transfer-restrictions",
-      "headline": "Банк России продлил ограничения на зарубежные переводы для нерезидентов из недружественных стран до 7 июня 2027 года",
-      "context": "Запрет не распространяется на выведение средств иностранными инвесторами со счетов типа Ин при вложениях в российский финансовый рынок.",
+      "id": "rgbi-index-drop",
+      "headline": "Индекс российских государственных облигаций RGBI опустился ниже уровня 110 пунктов",
+      "context": "Показатель достиг минимальных значений с мая 2025 года.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87581"
+        }
+      ],
+      "published_at": "2026-12-08T17:03:00+03:00"
+    },
+    {
+      "id": "freedom-holding-nvidia-order",
+      "headline": "Freedom Holding разместил заказ у Nvidia на поставку чипов стоимостью более 400 млн долларов",
+      "context": "Оборудование предназначено для строительства ИИ-хаба в Казахстане.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320329"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25045"
+        }
+      ],
+      "published_at": "2026-12-08T17:02:00+03:00"
+    },
+    {
+      "id": "cbr-foreign-representatives-law",
+      "headline": "Госдума приняла закон о праве Банка России направлять представителей в зарубежные учреждения",
+      "context": "Расходы на содержание зарубежного аппарата регулятор будет нести самостоятельно.",
       "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25043"
+        }
+      ],
+      "published_at": "2026-12-08T15:25:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "cian-t-technologies-offer",
+      "headline": "Совет директоров Циана рекомендовал акционерам принять добровольную оферту Т-Технологий",
+      "context": "Предложение предусматривает выкуп акций компании по цене 993,05 рубля за бумагу.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
+      "sources": [
+        {
+          "name": "MarketTwits",
+          "url": "https://t.me/markettwits/396249"
+        },
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87550"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/07/1418752-tsiana-t-tehnologii"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9165571"
+        }
+      ],
+      "published_at": "2026-12-07T18:27:00+03:00"
+    },
+    {
+      "id": "samolet-debt-restructuring",
+      "headline": "Группа Самолет договорилась с банками о реструктуризации корпоративного долга",
+      "context": "Сбербанк, ВТБ, Совкомбанк и Россельхозбанк предоставят застройщику синдицированный кредит.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87540"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/319970"
+        }
+      ],
+      "published_at": "2026-12-07T14:29:00+03:00"
+    },
+    {
+      "id": "cod-external-management-rules",
+      "headline": "Правительство РФ получит право вводить внешнее управление в коммерческих ЦОДах",
+      "context": "Основанием станет неисполнение указа о резервировании 10% мощностей и нарушения безопасности.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25022"
+        },
+        {
+          "name": "IF Market News",
+          "url": "https://t.me/if_market_news/87549"
+        }
+      ],
+      "published_at": "2026-12-07T18:05:00+03:00"
+    },
+    {
+      "id": "cbr-nonresident-transfers-extension",
+      "headline": "Банк России продлил ограничения на вывод средств за рубеж для нерезидентов",
+      "context": "Запрет на переводы для лиц из недружественных стран продлен до 7 июня 2027 года.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
@@ -122,87 +272,71 @@
       "published_at": "2026-12-07T10:28:00+03:00"
     },
     {
-      "id": "ukraine-talks-and-sanctions-status",
-      "headline": "В Кремле заявили об отсутствии договоренностей о проведении трехсторонних переговоров по Украине до конца года",
-      "context": "Одновременно с этим Еврокомиссия опровергла заявления о готовности обсуждать условия отмены санкций против России.",
-      "category": "geopolitics",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9165233"
-        }
-      ],
-      "published_at": "2026-12-07T14:18:00+03:00"
-    },
-    {
-      "id": "rspp-key-rate-proposal",
-      "headline": "Глава РСПП предложил наделать Национальный финансовый совет правом голоса при принятии решения по ключевой ставке",
-      "context": "Александр Шохин считает возможным разбить голоса между Советом директоров ЦБ и НФС при сохранении решающего голоса за председателем Банка России.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87541"
-        }
-      ],
-      "published_at": "2026-12-07T14:44:00+03:00"
-    },
-    {
-      "id": "yurchenko-afk-sistema-appointment",
-      "headline": "Евгений Юрченко станет управляющим партнером АФК Система и войдет в совет директоров застройщика Эталон",
-      "context": "Инвестор подтвердил назначение и заявил о наличии долей во всех публично торгуемых активах группы.",
+      "id": "kristall-fns-pledge",
+      "headline": "Алкогольная группа Кристалл планирует заложить в ФНС 50% дочерней компании из-за долга",
+      "context": "Обеспечение предоставляется по причине сформированной налоговой задолженности.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/319883"
+          "url": "https://frankmedia.ru/320038"
         }
       ],
-      "published_at": "2026-12-07T11:15:00+03:00"
+      "published_at": "2026-12-07T18:24:00+03:00"
     },
     {
-      "id": "t-technologies-q3-dividend",
-      "headline": "Акционеры Т-Технологий одобрили выплату дивидендов за третий квартал в размере 4,8 рубля на акцию",
-      "context": "Дивидендная доходность выплаты составит 1,7%, а закрытие реестра назначено на 14 декабря.",
-      "category": "corporate",
+      "id": "alpha-bank-cds-trades",
+      "headline": "Альфа-Банк заключил первые сделки с кредитно-дефолтными свопами на Московской бирже",
+      "context": "Операции проведены в день официального запуска торгов на рынке СПФИ.",
+      "category": "banks",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87525"
+          "name": "MarketTwits",
+          "url": "https://t.me/markettwits/396246"
         }
       ],
-      "published_at": "2026-12-07T10:02:00+03:00"
+      "published_at": "2026-12-07T18:03:00+03:00"
     },
     {
-      "id": "platform-workers-tax-regime",
-      "headline": "Профильные ведомства обсуждают параметры отдельного налогового режима для граждан с платформенной занятостью",
-      "context": "Инициатива включена в проект стратегии развития цифровых платформ и призвана обеспечить формирование пенсионных прав работников.",
-      "category": "macro",
+      "id": "nkr-bank-profit-forecast-2027",
+      "headline": "Агентство НКР спрогнозировало прибыль банковского сектора в 2027 году до 5,3 трлн рублей",
+      "context": "Главным драйвером роста прибыли кредитных организаций станет корпоративное кредитование.",
+      "category": "banks",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://t.me/frank_media/25011"
+          "url": "https://t.me/frank_media/25021"
         }
       ],
-      "published_at": "2026-12-07T08:18:00+03:00"
+      "published_at": "2026-12-07T17:15:00+03:00"
+    },
+    {
+      "id": "cbr-auditor-supervision-expansion",
+      "headline": "Центробанк совместно с Минфином готовит расширение полномочий по надзору за аудиторами",
+      "context": "Регулятор рассчитывает получить более вариативный инструментарий реагирования на недобросовестные практики.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25018"
+        }
+      ],
+      "published_at": "2026-12-07T14:50:00+03:00"
     }
   ],
-  "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
-    "last_trading_day": "2026-12-04"
+    "kind": "evening",
+    "title": "Итоги торгового дня",
+    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
+    "last_trading_day": "2026-12-07"
   }
 }
