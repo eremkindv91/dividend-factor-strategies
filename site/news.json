@@ -1,305 +1,326 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:18:04+03:00",
+  "generated_at": "2026-12-09T18:29:05+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Фондовые индексы США завершили торги ростом, цены на нефть Brent поднялись выше 90 долларов за баррель.",
+  "external_backdrop": "Американские фондовые индексы S&P 500 и Nasdaq закрылись ростом, цены на нефть Brent снижаются, а золото дорожает.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7257.08",
-      "change_pct": "+0.48%",
-      "as_of": "2026-12-08",
-      "group": "global_equity"
-    },
-    {
-      "name": "Nasdaq",
-      "value": "24026.11",
-      "change_pct": "+0.84%",
-      "as_of": "2026-12-08",
-      "group": "global_equity"
-    },
-    {
-      "name": "Nikkei 225",
-      "value": "59554.59",
-      "change_pct": "-0.12%",
+      "value": "7262.90",
+      "change_pct": "+0.08%",
       "as_of": "2026-12-09",
       "group": "global_equity"
     },
     {
+      "name": "Nasdaq",
+      "value": "24068.48",
+      "change_pct": "+0.18%",
+      "as_of": "2026-12-09",
+      "group": "global_equity"
+    },
+    {
+      "name": "Nikkei 225",
+      "value": "60012.33",
+      "change_pct": "+0.65%",
+      "as_of": "2026-12-08",
+      "group": "global_equity"
+    },
+    {
       "name": "Hang Seng",
-      "value": "22351.86",
-      "change_pct": "+0.36%",
-      "as_of": "2026-12-07",
+      "value": "22443.29",
+      "change_pct": "-0.49%",
+      "as_of": "2026-12-09",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "90.60",
-      "change_pct": "+0.79%",
+      "value": "88.84",
+      "change_pct": "-2.10%",
       "as_of": "2026-12-09",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3770.20",
-      "change_pct": "-0.39%",
+      "value": "3836.50",
+      "change_pct": "+1.04%",
       "as_of": "2026-12-09",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2249.84",
-      "change_pct": "+0.10%",
-      "as_of": "2026-12-08 23:50:03",
+      "value": "2242.07",
+      "change_pct": "+0.02%",
+      "as_of": "2026-12-09 18:28:14",
       "group": "ru_equity"
-    },
-    {
-      "name": "RTS",
-      "value": "845.77",
-      "change_pct": "-0.55%",
-      "as_of": "2026-12-08 23:50:02",
-      "group": "ru_equity"
-    },
-    {
-      "name": "USD/RUB",
-      "value": "83.41",
-      "change_pct": "-0.52%",
-      "as_of": "2026-12-08 23:55:00",
-      "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.38",
-      "change_pct": "-0.65%",
-      "as_of": "2026-12-08 23:50:03",
+      "value": "12.25",
+      "change_pct": "-1.01%",
+      "as_of": "2026-12-09 18:29:05",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "fuel-damper-formula-change",
-      "headline": "Правительство и Минфин обсуждают изменение параметров формулы расчёта топливного демпфера",
-      "context": "В формулу расчёта планируется добавить отсечку по разнице между внешними ценами на нефть и нефтепродукты.",
+      "id": "minfin-ofz-plan-fulfilled",
+      "headline": "Минфин РФ выполнил годовой план заимствований и отменил оставшиеся аукционы ОФЗ",
+      "context": "Ведомство разместило два выпуска ОФЗ на 1,5 трлн рублей и отказалось от проведения аукционов 16 и 23 декабря.",
       "category": "macro",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9166541"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87616"
         },
         {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87587"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9167339"
         }
       ],
-      "published_at": "2026-12-08T19:29:00+03:00"
+      "published_at": "2026-12-09T17:46:00+03:00"
     },
     {
-      "id": "cbr-rate-policy-deflation",
-      "headline": "Аналитики ЦБ указали на необходимость выверенных решений по ставке для возврата к инфляции в 4%",
-      "context": "Возобновление дезинфляционных процессов и замедление инфляции требуют осторожных шагов по ключевой ставке.",
-      "category": "cb_policy",
+      "id": "sberbank-rsbu-11m-results",
+      "headline": "Сбербанк увеличил чистую прибыль по РСБУ за 11 месяцев 2026 года до 1,84 трлн рублей",
+      "context": "Чистая прибыль банка за ноябрь составила 166,9 млрд рублей при рентабельности капитала на уровне 22,9%.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
+      "sources": [
+        {
+          "name": "@mozgovikresearch",
+          "url": "https://t.me/mozgovikresearch/4082"
+        }
+      ],
+      "published_at": "2026-12-09T18:03:00+03:00"
+    },
+    {
+      "id": "khusnullin-no-new-preferential-mortgage",
+      "headline": "Правительство РФ исключило запуск новых льготных ипотечных программ из-за состояния бюджета",
+      "context": "Вице-премьер Марат Хуснуллин заявил об отсутствии планов по созданию новых льготных ипотечных программ.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87617"
+        },
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1385521.php"
+        }
+      ],
+      "published_at": "2026-12-09T17:57:00+03:00"
+    },
+    {
+      "id": "baltiyskiy-leasing-bankruptcy-notice",
+      "headline": "Балтийский лизинг оспорил намерение Автоторгбанка подать заявление о банкротстве компании",
+      "context": "Эмитент заявила об отсутствии кредитов от данного банка и указала на признаки манипулирования рынком.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320416"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25054"
+        }
+      ],
+      "published_at": "2026-12-09T13:15:00+03:00"
+    },
+    {
+      "id": "lsr-shares-surge-discrete-auction",
+      "headline": "Московская биржа провела дискретный аукцион по акциям ЛСР из-за роста цены более чем на 20%",
+      "context": "Акции девелопера продемонстрировали рост на 32% в ходе торгов текущей сессии.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1385037.php"
+          "url": "https://smart-lab.ru/blog/1385533.php"
+        },
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396576"
         }
       ],
-      "published_at": "2026-12-08T19:01:00+03:00"
+      "published_at": "2026-12-09T18:04:00+03:00"
     },
     {
-      "id": "novak-primorye-fuel-imports",
-      "headline": "Вице-премьер Новак поручил снять ограничения на перевалку продукции ТЭКа в портах Приморья",
-      "context": "Ведомствам также поручено разработать меры по расширению возможностей приёма импортного топлива через морские порты.",
-      "category": "macro",
+      "id": "trump-letter-fed-rate-cut",
+      "headline": "Дональд Трамп направленным письмом потребовал от ФРС снижения процентных ставок в США",
+      "context": "Президент США обратился к совету управляющих ФРС с заявлением о необходимости установления самых низких ставок в мире.",
+      "category": "cb_policy",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9166509"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320553"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25060"
         }
       ],
-      "published_at": "2026-12-09T00:01:00+03:00"
+      "published_at": "2026-12-09T18:18:00+03:00"
     },
     {
-      "id": "mgkl-bondholders-claim",
-      "headline": "Представитель облигационеров МГКЛ направил досудебную претензию с требованием выкупить бумаги",
-      "context": "Первоуральскбанк потребовал от компании погасить задолженность перед держателями облигаций на 1,68 млрд рублей.",
+      "id": "samsung-modexus-deal",
+      "headline": "Samsung договорилась о покупке производителя систем охлаждения Modexus Solutions за 14,5 млрд долларов",
+      "context": "Приобретение станет крупнейшей сделкой в истории южнокорейской компании и направлено на укрепление позиций в сегменте ЦОД.",
       "category": "corporate",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/320386"
+          "url": "https://frankmedia.ru/320512"
         },
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/08/1419093-pogasit-dolg"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25056"
         }
       ],
-      "published_at": "2026-12-08T21:22:00+03:00"
-    },
-    {
-      "id": "eu-sanctions-package-22",
-      "headline": "Евросоюз предложил включить в 22-й пакет санкций свыше 60 российских банков",
-      "context": "Предложение также включает ограничения в отношении более чем 70 судов теневого флота РФ.",
-      "category": "geopolitics",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1385074.php"
-        }
-      ],
-      "published_at": "2026-12-08T20:47:00+03:00"
-    },
-    {
-      "id": "baltleasing-bankruptcy-claim",
-      "headline": "Автоторгбанк намерен обратиться в суд с заявлением о банкротстве Балтлизинга",
-      "context": "Иск будет подан из-за неисполнения обязательств по погашению задолженности.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1385025.php"
-        }
-      ],
-      "published_at": "2026-12-08T18:51:00+03:00"
-    },
-    {
-      "id": "us-russian-fertilizers-import",
-      "headline": "США в октябре увеличили импорт российских удобрений до 91,7 млн долларов",
-      "context": "Объем закупок вырос на 21,5% по сравнению с предыдущим месяцем.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87590"
-        }
-      ],
-      "published_at": "2026-12-08T21:08:00+03:00"
-    },
-    {
-      "id": "mts-bank-acra-rating",
-      "headline": "АКРА подтвердило кредитный рейтинг МТС Банка на уровне А(RU) с позитивным прогнозом",
-      "context": "Прогноз по рейтингу банка был изменен со стабильного на позитивный.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1385055.php"
-        }
-      ],
-      "published_at": "2026-12-08T19:34:00+03:00"
+      "published_at": "2026-12-09T14:04:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "rgbi-index-drop-below-110",
-      "headline": "Индекс государственных облигаций RGBI опустился ниже уровня 110 пунктов",
-      "context": "Показатель снизился до уровней мая 2025 года, когда ключевая ставка составляла 21%.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87581"
-        }
-      ],
-      "published_at": "2026-12-08T17:03:00+03:00"
-    },
-    {
-      "id": "samolet-debt-restructuring",
-      "headline": "Девелопер Самолет договорился с крупнейшими банками о комплексной санации долга на 160 млрд рублей",
-      "context": "Под реструктуризацию подпадает необеспеченный корпоративный долг со средней ставкой 19,8% годовых.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Доходъ",
-          "url": "https://t.me/dohod/13258"
-        }
-      ],
-      "published_at": "2026-12-08T14:45:00+03:00"
-    },
-    {
-      "id": "nabiullina-cbr-term-limits",
-      "headline": "Власти подготовили поправки об отмене ограничения по срокам для председателя Банка России",
+      "id": "nabiullina-fourth-term-amendments",
+      "headline": "Власти подготовили поправки для снятия ограничения по срокам полномочий председателя Банка России",
       "context": "Изменения законодательства позволят Эльвире Набиуллиной остаться на посту главы регулятора на четвертый срок.",
       "category": "cb_policy",
       "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "Frank Media",
+          "name": "@frank_media",
           "url": "https://t.me/frank_media/25037"
         }
       ],
       "published_at": "2026-12-08T11:58:00+03:00"
     },
     {
-      "id": "medsi-pre-ipo-alfa-bank",
-      "headline": "Альфа-Банк начал сбор заявок в рамках раунда pre-IPO сети медицинских клиник Медси",
-      "context": "Инвестиции доступны квалифицированным инвесторам через доверительное управление УК Альфа-Капитал.",
+      "id": "samolet-restructuring-debt",
+      "headline": "Группа Самолет договорилась с крупными банками о реструктуризации долга на 160 млрд рублей",
+      "context": "Сделка включает выдачу синдицированного кредита с последующим подписанием соглашения о комплексной санации.",
       "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@dohod",
+          "url": "https://t.me/dohod/13258"
+        }
+      ],
+      "published_at": "2026-12-08T14:45:00+03:00"
+    },
+    {
+      "id": "rgbi-below-110",
+      "headline": "Индекс российских государственных облигаций RGBI опустился ниже 110 пунктов",
+      "context": "Показатель снизился до минимальных значений с мая 2025 года.",
+      "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/396400"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87581"
         }
       ],
-      "published_at": "2026-12-08T18:01:00+03:00"
+      "published_at": "2026-12-08T17:03:00+03:00"
     },
     {
-      "id": "rspp-tax-system-discussion",
-      "headline": "Бизнес обсудит с президентом донастройку налоговой системы с акцентом на прибыль",
-      "context": "РСПП предлагает ориентировать налогообложение на финансовый результат компаний, а не на их доходы.",
+      "id": "rspp-tax-adjustment-proposal",
+      "headline": "РСПП предложил акцентировать донастройку налоговой системы РФ на обложении прибыли бизнеса",
+      "context": "Глава РСПП Александр Шохин сообщил о планах обсудить вопрос налогообложения финансового результата на встрече с президентом.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "IF Market News",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87582"
         }
       ],
       "published_at": "2026-12-08T17:33:00+03:00"
     },
     {
-      "id": "freedom-holding-nvidia-chips",
-      "headline": "Freedom Holding разместил у Nvidia заказ на ИИ-чипы стоимостью более 400 млн долларов",
-      "context": "Поставка оборудования начнется после получения соответствующей лицензии регуляторов США.",
-      "category": "tech",
+      "id": "vtb-apartments-mortgage",
+      "headline": "ВТБ запустил выдачу ипотеки на покупку инвестиционных апартаментов со ставкой от 20,5%",
+      "context": "Первоначальный взнос по программе составляет не менее 30,1%, а максимальная сумма кредита достигает 60 млн рублей.",
+      "category": "banks",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25035"
+        }
+      ],
+      "published_at": "2026-12-08T10:48:00+03:00"
+    },
+    {
+      "id": "t-bank-currency-exchange-atm",
+      "headline": "Т-Банк открыл доступ к обмену наличной валюты в банкоматах для держателей карт Мир",
+      "context": "Операция доступна клиентам сторонних банков при условии авторизации картой национальной платежной системы.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25039"
+        }
+      ],
+      "published_at": "2026-12-08T12:42:00+03:00"
+    },
+    {
+      "id": "cb-foreign-representatives-law",
+      "headline": "Госдума приняла закон о праве ЦБ РФ направлять представителей в зарубежные госучреждения",
+      "context": "Сотрудники Банка России смогут работать в посольствах, консульствах и торгпредствах за счет средств регулятора.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25043"
+        }
+      ],
+      "published_at": "2026-12-08T15:25:00+03:00"
+    },
+    {
+      "id": "freedom-holding-nvidia-chips",
+      "headline": "Freedom Holding заказал у Nvidia чипы стоимостью более 400 млн долларов для ИИ-хаба",
+      "context": "Оборудование предназначено для строительства инфраструктурного объекта стоимостью 2 млрд долларов в Казахстане.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
           "url": "https://t.me/frank_media/25045"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320329"
         }
       ],
       "published_at": "2026-12-08T17:02:00+03:00"
     },
     {
-      "id": "ingosstrakh-ozon-sellers-payout",
-      "headline": "Страховая компания Ингосстрах выплатила продавцам маркетплейса Ozon 11 млрд рублей",
-      "context": "Основной объем страхового возмещения направлен на покрытие убытков продавцов площадки.",
+      "id": "ingosstrakh-ozon-payout",
+      "headline": "Ингосстрах выплатил продавцам маркетплейса Ozon 11 млрд рублей страхового возмещения",
+      "context": "Страховая компания заявила об исполнении основного объема обязательств перед продавцами.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
@@ -310,58 +331,13 @@
         }
       ],
       "published_at": "2026-12-08T17:39:00+03:00"
-    },
-    {
-      "id": "cbr-foreign-offices-representatives",
-      "headline": "Госдума приняла закон о праве Банка России направлять сотрудников в зарубежные представительства",
-      "context": "Представители регулятора смогут работать в посольствах, консульствах и торгпредствах РФ за границей.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25043"
-        }
-      ],
-      "published_at": "2026-12-08T15:25:00+03:00"
-    },
-    {
-      "id": "t-bank-currency-exchange-atms",
-      "headline": "Т-Банк запустил обмен валюты в своих банкоматах для держателей карт любых банков",
-      "context": "Услуга доступна клиентам карт платежной системы Мир с ограничением в 200 купюр за операцию.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25039"
-        }
-      ],
-      "published_at": "2026-12-08T12:42:00+03:00"
-    },
-    {
-      "id": "vtb-mortgage-apartments",
-      "headline": "ВТБ запустил выдачу ипотеки на покупку инвестиционных апартаментов от 20,5% годовых",
-      "context": "Минимальный первоначальный взнос составляет 30,1%, а лимит кредита достигает 60 млн рублей.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25035"
-        }
-      ],
-      "published_at": "2026-12-08T10:48:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "premarket",
-    "title": "Сводка до открытия",
-    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "kind": "intraday",
+    "title": "Сводка к текущей сессии",
+    "context": "уже во время основной сессии Мосбиржи",
     "last_trading_day": "2026-12-08"
   }
 }
