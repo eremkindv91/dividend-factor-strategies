@@ -1,211 +1,238 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:37:07+03:00",
+  "generated_at": "2026-12-11T21:39:41+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские и азиатские фондовые индексы, а также цены на нефть Brent и золото завершили торги снижением.",
+  "external_backdrop": "Американские и азиатские фондовые индексы закрылись преимущественным ростом, цены на нефть Brent снизились.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7046.57",
-      "change_pct": "-2.91%",
-      "as_of": "2026-12-10",
+      "value": "7106.73",
+      "change_pct": "+0.85%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "23334.34",
-      "change_pct": "-3.03%",
-      "as_of": "2026-12-10",
+      "value": "23668.43",
+      "change_pct": "+1.43%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "57564.61",
-      "change_pct": "-3.76%",
-      "as_of": "2026-12-11",
+      "value": "59814.04",
+      "change_pct": "+0.77%",
+      "as_of": "2026-12-10",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22221.44",
-      "change_pct": "-0.91%",
-      "as_of": "2026-12-11",
+      "value": "22424.43",
+      "change_pct": "-0.08%",
+      "as_of": "2026-12-10",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "86.92",
-      "change_pct": "-3.61%",
+      "value": "83.34",
+      "change_pct": "-7.58%",
       "as_of": "2026-12-11",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3700.10",
-      "change_pct": "-1.22%",
+      "value": "3743.90",
+      "change_pct": "-0.05%",
       "as_of": "2026-12-11",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2217.46",
-      "change_pct": "-1.17%",
-      "as_of": "2026-12-11 10:36:51",
+      "value": "2218.14",
+      "change_pct": "-1.14%",
+      "as_of": "2026-12-11 21:39:36",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "843.95",
-      "change_pct": "-1.17%",
-      "as_of": "2026-12-11 10:36:52",
+      "value": "843.99",
+      "change_pct": "-1.16%",
+      "as_of": "2026-12-11 21:39:38",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.11",
-      "change_pct": "-0.15%",
-      "as_of": "2026-12-11 10:36:53",
+      "value": "83.59",
+      "change_pct": "-0.04%",
+      "as_of": "2026-12-11 21:39:39",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.33",
-      "change_pct": "+0.01%",
-      "as_of": "2026-12-11 10:37:06",
+      "value": "12.38",
+      "change_pct": "+0.57%",
+      "as_of": "2026-12-11 19:15:01",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "bny-mellon-adr-sale",
-      "headline": "Депозитарий BNY Mellon заключил договоры о продаже акций 30 российских компаний",
-      "context": "Сделка затрагивает бумаги «Газпрома», ВТБ, «Норникеля» и «Полюса», лежащие в основе депозитарных расписок.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/320920"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9168645"
-        }
-      ],
-      "published_at": "2026-12-11T08:45:00+03:00"
-    },
-    {
-      "id": "samolet-debt-restructuring",
-      "headline": "Девелопер «Самолет» раскрыл параметры реструктуризации кредитов на 108,5 млрд рублей",
-      "context": "Банки объединят долг в синдикат со ставкой до КС+5% и комиссией 10 млрд рублей на срок до 15 лет.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/320865"
-        }
-      ],
-      "published_at": "2026-12-10T18:57:00+03:00"
-    },
-    {
-      "id": "kazatomprom-uranium-one-contract",
-      "headline": "Акционеры «Казатомпрома» одобрили сделку по поставке урана российской Uranium One",
-      "context": "Внеочередное собрание акционеров проголосовало за заключение контракта на поставку партии урана.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Интерфакс",
-          "url": "https://t.me/interfax_news/385747"
-        }
-      ],
-      "published_at": "2026-12-11T10:31:00+03:00"
-    },
-    {
-      "id": "novatek-china-lng-contracts",
-      "headline": "НОВАТЭК начальны переговоры с покупателями из КНР по долгосрочным контрактам на СПГ",
-      "context": "Компания обсуждает поставки с проекта «Ямал СПГ» с тремя китайскими структурами на фоне будущих ограничений ЕС.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87681"
-        }
-      ],
-      "published_at": "2026-12-11T09:41:00+03:00"
-    },
-    {
-      "id": "lukoil-sells-mexico-asset",
-      "headline": "LUKOIL закрыл сделку по продаже мексиканского актива Fieldwood Mexico за 600 млн долларов",
-      "context": "Покупателем 100% акций выступает конгломерат Grupo Carso миллиардера Карлоса Слима.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9168617"
-        }
-      ],
-      "published_at": "2026-12-11T08:47:00+03:00"
-    },
-    {
-      "id": "israel-pm-change",
-      "headline": "Кнессет утвердил Гади Айзенкота новым премьер-министром Израиля",
-      "context": "Биньямин Нетаньяху покинул пост главы правительства после более чем 19 лет пребывания у власти.",
+      "id": "putin-trump-phone-call-truce",
+      "headline": "Владимир Путин и Дональд Трамп провели телефонный разговор и обсудили вопросы перемирия",
+      "context": "Стороны обсудили временное праздничное прекращение огня и масштабный обмен пленными между Россией и Украиной.",
       "category": "geopolitics",
       "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "РИА Новости",
+          "url": ""
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1135110"
+        }
+      ],
+      "published_at": "2026-12-11T20:20:00+03:00"
+    },
+    {
+      "id": "samolet-rating-downgrade-restructuring",
+      "headline": "АКРА и НКР резко понизили кредитные рейтинги группы Самолет",
+      "context": "Рейтинговые агентства снизили оценки на фоне раскрытия параметров реструктуризации долга и санации компании.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321112"
+        },
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87704"
+        }
+      ],
+      "published_at": "2026-12-11T18:57:00+03:00"
+    },
+    {
+      "id": "eu-agrees-22nd-sanctions-package",
+      "headline": "Постпреды стран Евросоюза согласовали 22-й пакет санкций в отношении России",
+      "context": "Новый пакет содержит ограничения для банков, криптоплощадок, СМИ и расширение списка судов теневого флота.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87704"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321180"
+        }
+      ],
+      "published_at": "2026-12-11T18:37:00+03:00"
+    },
+    {
+      "id": "cherkizovo-acquires-ostankino",
+      "headline": "Группа Черкизово закрыла сделку по покупке производителя Останкино за 37,4 млрд рублей",
+      "context": "В состав сделки вошли четыре мясоперерабатывающих завода общей мощностью 350 тысяч тонн продукции в год.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "if_market_news",
-          "url": "https://t.me/if_market_news/87675"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87701"
         }
       ],
-      "published_at": "2026-12-10T23:39:00+03:00"
+      "published_at": "2026-12-11T17:15:00+03:00"
     },
     {
-      "id": "freedom-holding-rating-outlook",
-      "headline": "S&P ухудшило прогноз по рейтингам Freedom Holding на фоне иска SEC",
-      "context": "Агентство пересмотрело прогнозы по брокерскому и банковскому подразделениям группы в Казахстане.",
-      "category": "corporate",
+      "id": "ixcellerate-temporary-management-risk",
+      "headline": "Оператора дата-центров IXcellerate могут передать во временное управление",
+      "context": "Причиной называется невыполнение требований президентского указа о обязательной резервации 10% мощностей.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321168"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25098"
+        }
+      ],
+      "published_at": "2026-12-11T19:05:00+03:00"
+    },
+    {
+      "id": "cbr-extends-insurance-sanctions-support",
+      "headline": "Банк России продлил действие антисанкционных мер поддержки для страхового рынка",
+      "context": "Страховые компании сохранят право не раскрывать чувствительную информацию из-за риска введения санкций.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9182857"
+        }
+      ],
+      "published_at": "2026-12-11T21:29:00+03:00"
+    },
+    {
+      "id": "raiffeisenbank-fined-by-cbr",
+      "headline": "Центробанк оштрафовал Райффайзенбанк на 5 млн рублей за нарушение антисанкционного указа",
+      "context": "Регулятор выявил нарушения в депозитарной деятельности кредитной организации.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/320895"
+          "url": "https://frankmedia.ru/321132"
         }
       ],
-      "published_at": "2026-12-10T19:40:00+03:00"
+      "published_at": "2026-12-11T16:44:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "sberbank-profit-target",
-      "headline": "Сбербанк подтвердил плановый ориентир по чистой прибыли в 2 трлн рублей за 2026 год",
-      "context": "Банк также сообщил о намерении сохранить дивидендные выплаты в размере 50% от прибыли при увеличении надбавок ЦБ.",
-      "category": "banks",
+      "id": "yandex-restores-ebitda-guidance-2026",
+      "headline": "Яндекс восстановил прогноз по скорректированной EBITDA на 2026 год на уровне 350 млрд рублей",
+      "context": "Компания также подтвердила намерения выплатить дивиденды не ниже 110 рублей на акцию.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://t.me/interfax_news/385625"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25073"
         }
       ],
-      "published_at": "2026-12-10T18:41:00+03:00"
+      "published_at": "2026-12-10T10:29:00+03:00"
     },
     {
-      "id": "putin-supports-nabiullina",
-      "headline": "Путин поддержал переназначение Эльвиры Набиуллиной на новый срок во главе Банка России",
-      "context": "Президент РФ сообщил на прямой линии, что поддержит ее кандидатуру в случае вынесения данного вопроса.",
+      "id": "sberbank-reaffirms-2-trillion-ruble-profit-target",
+      "headline": "Сбербанк подтвердил план получить около 2 трлн рублей прибыли по итогам 2026 года",
+      "context": "Банк сохраняет ориентир по направлению 50% чистой прибыли на выплату дивидендов.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396788"
+        }
+      ],
+      "published_at": "2026-12-10T18:19:00+03:00"
+    },
+    {
+      "id": "putin-supports-nabiullina-reappointment",
+      "headline": "Владимир Путин выразил готовность поддержать переназначение Эльвиры Набиуллиной на пост главы ЦБ",
+      "context": "Президент заявил о высокой результативности и профессионализме текущей работы Банка России.",
       "category": "cb_policy",
       "investment_relevant": false,
       "importance": 5,
@@ -222,32 +249,51 @@
       "published_at": "2026-12-10T18:35:00+03:00"
     },
     {
-      "id": "merlion-mvideo-bankruptcy",
-      "headline": "Merlion подал заявление о признании банкротом операционной компании сети «М.Видео»",
-      "context": "Дистрибутор требует взыскать 57,4 млн рублей долга и неустойки, а ритейлер заявил о продолжающемся судебном споре.",
+      "id": "merlion-files-bankruptcy-against-mvideo-unit",
+      "headline": "Дистрибутор Merlion подал заявление о банкротстве операционной компании сети М.Видео",
+      "context": "Истец требует взыскать 50 млн рублей основного долга и 7,4 млн рублей неустойки.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
           "name": "Ведомости",
           "url": "https://www.vedomosti.ru/business/news/2026/12/10/1419826-merlion-potreboval"
         },
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386065.php"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87667"
         }
       ],
-      "published_at": "2026-12-10T18:05:00+03:00"
+      "published_at": "2026-12-10T18:21:00+03:00"
     },
     {
-      "id": "sovcombank-buyback-price",
-      "headline": "Совкомбанк установил минимальную цену выкупа акций у несогласных с реорганизацией в 10,47 рублей",
-      "context": "Точную стоимость выкупа обыкновенных акций определит наблюдательный совет кредитной организации.",
+      "id": "cbr-liquidity-deficit-forecast-2027",
+      "headline": "Банк России спрогнозировал рост структурного дефицита ликвидности банков до 8,1 трлн рублей",
+      "context": "Отток ликвидности из банковского сектора в 2027 году будет связан с ростом наличных денег в обращении.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320868"
+        }
+      ],
+      "published_at": "2026-12-10T18:23:00+03:00"
+    },
+    {
+      "id": "sovcombank-buyback-price-reorganization",
+      "headline": "Совкомбанк определил минимальную цену выкупа акций у несогласных с реорганизацией акционеров",
+      "context": "Цена выкупа обыкновенных акций банка составит не менее 10,47 рубля за бумагу.",
       "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396799"
+        },
         {
           "name": "Ведомости",
           "url": "https://www.vedomosti.ru/investments/news/2026/12/10/1419834-sovet-direktorov"
@@ -256,73 +302,9 @@
       "published_at": "2026-12-10T18:41:00+03:00"
     },
     {
-      "id": "mgkl-ceo-change",
-      "headline": "МГКЛ назначила нового генерального директора на фоне дефолтов по облигациям",
-      "context": "Константин Косякин сменил Алексея Лазутина во главе руководства компании.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/320877"
-        }
-      ],
-      "published_at": "2026-12-10T18:43:00+03:00"
-    },
-    {
-      "id": "magnit-rating-downgrade",
-      "headline": "«Эксперт РА» понизил кредитный рейтинг ритейлера ПАО «Магнит»",
-      "context": "Рейтинговое агентство объявило о снижении кредитного рейтинга торговой сети.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/10/1419842-reiting-magnit"
-        }
-      ],
-      "published_at": "2026-12-10T18:33:00+03:00"
-    },
-    {
-      "id": "cb-inflation-target-2028",
-      "headline": "Банк России вернется к оценке снижения цели по инфляции в 2028 году",
-      "context": "Регулятор проведет анализ изменений в структуре российской экономики перед принятием решения.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386080.php"
-        }
-      ],
-      "published_at": "2026-12-10T18:30:00+03:00"
-    },
-    {
-      "id": "cb-liquidity-deficit-forecast",
-      "headline": "ЦБ РФ спрогнозировал рост дефицита ликвидности банков до 8,1 трлн рублей в 2027 году",
-      "context": "Увеличение структурного дефицита с 4,0–5,2 трлн рублей связывается с ожидаемым ростом объема наличных денег в обращении.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/320868"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386072.php"
-        }
-      ],
-      "published_at": "2026-12-10T18:23:00+03:00"
-    },
-    {
-      "id": "sberbank-mortgage-forecast",
-      "headline": "Сбербанк понизил прогноз объема выдачи ипотеки на 2026 год до 4,7 трлн рублей",
-      "context": "Пересмотр оценки на 16% вызван высокой ключевой ставкой и смещением спроса по «Семейной ипотеке».",
+      "id": "sberbank-cuts-mortgage-issue-forecast",
+      "headline": "Сбербанк понизил прогноз выдачи ипотечных кредитов на 2026 год до 4,7 трлн рублей",
+      "context": "Объем выдач сокращен на 16% из-за высокой ключевой ставки и перераспределения спроса.",
       "category": "banks",
       "investment_relevant": true,
       "importance": 4,
@@ -330,46 +312,69 @@
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/320758"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25079"
         }
       ],
-      "published_at": "2026-12-10T14:20:00+03:00"
+      "published_at": "2026-12-10T14:31:00+03:00"
     },
     {
-      "id": "poluboyarinov-case-closed",
-      "headline": "Суд прекратил уголовное дело в отношении бывшего зампреда ВЭБ.РФ Михаила Полубояринова",
-      "context": "Производство прекращено в связи с истечением срока давности, экс-руководитель освобожден из-под стражи.",
-      "category": "corporate",
+      "id": "novak-reaffirms-russia-opec-plus-commitment",
+      "headline": "Александр Новак подтвердил намерение России продолжать участие в соглашении ОПЕК+",
+      "context": "Вице-премьер отметил возрастающее значение альянса для обеспечения мирового спроса на нефть.",
+      "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9168365"
+          "url": "https://www.kommersant.ru/doc/9168328"
         }
       ],
-      "published_at": "2026-12-10T18:33:00+03:00"
+      "published_at": "2026-12-10T17:56:00+03:00"
     },
     {
-      "id": "astra-bond-program",
-      "headline": "Совет директоров «Группы Астра» рассмотрит программу облигаций для финансирования ИИ-проектов",
-      "context": "Привлеченные средства планируется выправить на развитие направления «Астра ИИ» и закупку оборудования.",
-      "category": "tech",
+      "id": "astra-group-debut-bond-issue",
+      "headline": "Группа Астра анонсировала планы по размещению дебютного выпуска облигаций",
+      "context": "Разработчик операционной системы Astra Linux готовит свой первый выходил на рынок публичного долга.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386073.php"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/10/1419824-gruppa"
         }
       ],
-      "published_at": "2026-12-10T18:14:00+03:00"
+      "published_at": "2026-12-10T18:03:00+03:00"
+    },
+    {
+      "id": "sberbank-lowers-commercial-mortgage-rates",
+      "headline": "Сбербанк снизил ставки по рыночным ипотечным программам на 0,4–2 процентных пункта",
+      "context": "Минимальная ставка по кредитам на вторичное жилье опустилась до 15,1% годовых.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/320721"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25075"
+        }
+      ],
+      "published_at": "2026-12-10T12:19:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
+    "kind": "evening",
+    "title": "Итоги торгового дня",
+    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
     "last_trading_day": "2026-12-10"
   }
 }
