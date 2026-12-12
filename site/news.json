@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:29:51+03:00",
+  "generated_at": "2026-12-12T10:39:26+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы закрылись ростом (S&P 500 +0.28%, Nasdaq +1.09%), Brent снизился на 8.14%, а золото показало рост на 0.07%.",
+  "external_backdrop": "Американские индексы S&P 500 и Nasdaq закрылись ростом, азиатские рынки снизились, цены на нефть Brent и золото упали.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,44 +20,44 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "59814.04",
-      "change_pct": "+0.77%",
-      "as_of": "2026-12-10",
+      "value": "57564.61",
+      "change_pct": "-3.76%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22424.43",
-      "change_pct": "-0.08%",
-      "as_of": "2026-12-10",
+      "value": "22227.41",
+      "change_pct": "-0.88%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "82.84",
-      "change_pct": "-8.14%",
+      "value": "84.77",
+      "change_pct": "-6.00%",
       "as_of": "2026-12-11",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3748.60",
-      "change_pct": "+0.07%",
+      "value": "3743.70",
+      "change_pct": "-0.06%",
       "as_of": "2026-12-11",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2219.72",
-      "change_pct": "-1.07%",
-      "as_of": "2026-12-11 23:50:03",
+      "value": "2217.36",
+      "change_pct": "+0.64%",
+      "as_of": "2026-12-12 10:39:24",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "844.58",
-      "change_pct": "-1.09%",
-      "as_of": "2026-12-11 23:50:02",
+      "value": "843.68",
+      "change_pct": "+0.64%",
+      "as_of": "2026-12-12 10:39:25",
       "group": "ru_equity"
     },
     {
@@ -77,136 +77,86 @@
   ],
   "overnight": [
     {
-      "id": "putin-trump-zelensky-ceasefire-talks",
-      "headline": "Путин и Зеленский поддержали предложение Трампа о новогоднем и рождественском перемирии",
-      "context": "Стороны также обсудили проведение масштабного обмена пленными по 1702 человека с каждой стороны в середине декабря.",
+      "id": "putin-trump-truce-talks",
+      "headline": "Президенты России и США обсудили инициативу праздничного перемирия и масштабный обмен пленными",
+      "context": "Стороны согласовали предложение прекращения огня в новогодние и рождественские дни.",
       "category": "geopolitics",
       "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386664.php"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183014"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396968"
         }
       ],
       "published_at": "2026-12-11T23:30:00+03:00"
     },
     {
-      "id": "gas-price-indexation-2027",
-      "headline": "Правительство РФ поручило ФАС проиндексировать оптовые цены на газ на 10,4 процента с июля 2027 года",
-      "context": "Соответствующее постановление правительства было официально опубликовано на портале правовой информации.",
-      "category": "macro",
+      "id": "gazprom-gas-price-indexation-2027",
+      "headline": "Правительство РФ поручило проиндексировать оптовые цены на газ на 10,4% с июля 2027 года",
+      "context": "ФАС установит новые оптовые тарифы на природный газ на территории России в соответствии с постановлением.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183000"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386648.php"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396958"
         }
       ],
-      "published_at": "2026-12-11T22:11:00+03:00"
+      "published_at": "2026-12-11T21:47:00+03:00"
     },
     {
-      "id": "ixcellerate-temporary-management-denial",
-      "headline": "IXcellerate опровергла сообщения о возможной передаче оператора ЦОДов во временное управление",
-      "context": "Компания заявила, что исполняет требования указа о резервировании мощностей и взаимодействует с профильными ведомствами.",
+      "id": "ixcellerate-temporary-management",
+      "headline": "Оператора дата-центров IXcellerate могут передать во временное управление Сбербанку",
+      "context": "Мера рассматривается из-за неисполнения требований по резервированию мощностей для критической инфраструктуры.",
       "category": "tech",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183011"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321168"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1386660.php"
         }
       ],
-      "published_at": "2026-12-11T23:28:00+03:00"
+      "published_at": "2026-12-11T22:36:00+03:00"
     },
     {
-      "id": "gazprom-gas-exports-uzbekistan",
-      "headline": "Газпром планирует увеличить поставки газа в Узбекистан через Казахстан до 11 млрд кубометров в год",
-      "context": "Расширение экспортных мощностей на данном направлении планируется завершить к концу 2027 года.",
-      "category": "corporate",
-      "investment_relevant": true,
+      "id": "eu-22nd-sanctions-package-agreed",
+      "headline": "Постпреды стран Евросоюза согласовали 22-й пакет санкций и продление ограничений против РФ на три года",
+      "context": "Из итогового документа исключен запрет на выдачу туристических виз российским гражданам.",
+      "category": "geopolitics",
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386596.php"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25100"
         }
       ],
-      "published_at": "2026-12-11T19:24:00+03:00"
+      "published_at": "2026-12-11T20:30:00+03:00"
     },
     {
-      "id": "ofac-prolonged-nis-license",
-      "headline": "Минфин США продлил операционную лицензию сербской компании NIS до 15 января",
-      "context": "Управление по контролю за иностранными активами Минфина США продлило действие разрешения, истекавшего 11 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183010"
-        }
-      ],
-      "published_at": "2026-12-11T23:50:00+03:00"
-    },
-    {
-      "id": "eu-sanctions-tourist-visas-excluded",
-      "headline": "Евросоюз исключил запрет туристических виз для россиян из 22-го пакета санкций",
-      "context": "Обсуждение ограничений на выдачу туристических виз гражданам РФ отложили на 2027 год.",
-      "category": "geopolitics",
+      "id": "openai-gpt6-3-astra-announced",
+      "headline": "Компания OpenAI представила новую флагманскую модель искусственного интеллекта GPT-6.3 Astra",
+      "context": "При разработке обновленной версии учитывались отзывы пользователей о предыдущем поколении модели.",
+      "category": "tech",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9182995"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321180"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396960"
         }
       ],
-      "published_at": "2026-12-11T22:22:00+03:00"
+      "published_at": "2026-12-11T22:02:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "eu-agrees-22nd-sanctions-package",
-      "headline": "Постпреды стран Евросоюза согласовали 22-й пакет санкций против России",
-      "context": "Ограничения включают запреты для банков и криптоплощадок, расширение списков теневого флота и продление санкций до 2030 года.",
-      "category": "geopolitics",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87704"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9182878"
-        }
-      ],
-      "published_at": "2026-12-11T18:37:00+03:00"
-    },
-    {
-      "id": "cherkizovo-acquires-ostankino",
-      "headline": "Группа Черкизово закрыла сделку по покупке 100 процентов акций Останкино за 37,4 миллиарда рублей",
-      "context": "Компания приобрела четыре мясоперерабатывающих завода общей мощностью 350 тысяч тонн продукции в год без долговой нагрузки.",
+      "id": "cherkizovo-ostankino-deal-closed",
+      "headline": "Группа Черкизово закрыла сделку по покупке компании Останкино за 37,4 миллиарда рублей",
+      "context": "Приобретение профинансировано за счет собственных средств и кредитных линий при отсутствии долга у покупаемого актива.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -214,26 +164,18 @@
         {
           "name": "SmartLab",
           "url": "https://smart-lab.ru/blog/1386583.php"
-        },
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87701"
         }
       ],
       "published_at": "2026-12-11T18:32:00+03:00"
     },
     {
-      "id": "samolet-rating-downgrade-nkr-acra",
-      "headline": "Рейтинговое агентство НКР понизило кредитный рейтинг ГК Самолет до уровня CCC",
-      "context": "Рейтинг застройщика снижен с уровня BBB с сохранением прогноза на пересмотре с возможностью понижения.",
+      "id": "samolet-rating-downgraded",
+      "headline": "Рейтинговые агентства АКРА и НКР резко снизили кредитные рейтинги ГК Самолет",
+      "context": "Снижение рейтингов отражает переход компании к процедуре комплексной санации и риски реструктуризации долгов.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87702"
-        },
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/321112"
@@ -242,47 +184,24 @@
       "published_at": "2026-12-11T17:31:00+03:00"
     },
     {
-      "id": "sovcombank-stock-buyback-price",
-      "headline": "Совкомбанк определил цену выкупа обыкновенных акций при реорганизации на уровне 10,47 рубля",
-      "context": "Решение об установлении цены выкупа бумаг принялось советом директоров банка.",
-      "category": "corporate",
+      "id": "sovcombank-buyout-price-set",
+      "headline": "Совкомбанк установил цену выкупа обыкновенных акций при реорганизации на уровне 10,47 рубля",
+      "context": "Решение об определении цены выкупа бумаг принял совет директоров финансовой организации.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "SmartLab",
           "url": "https://smart-lab.ru/blog/1386580.php"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9182883"
         }
       ],
-      "published_at": "2026-12-11T18:25:00+03:00"
+      "published_at": "2026-12-11T18:26:00+03:00"
     },
     {
-      "id": "siluanov-tax-control-transfers-2027",
-      "headline": "Минфин и ЦБ организуют передачу данных в ФНС о систематических переводах между физлицами с 2027 года",
-      "context": "Силуанов уточнил, что проверки затронут регулярные поступления от многих отправителей и оборот свыше 2,4 млн рублей в год.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87694"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321054"
-        }
-      ],
-      "published_at": "2026-12-11T14:54:00+03:00"
-    },
-    {
-      "id": "cb-pronin-bond-limit-order-loopholes",
-      "headline": "Банк России выявил недобросовестные схемы заработка на лимитных заявках на рынке облигаций",
-      "context": "Регулятор заявил о закрытии лазейки, при которой дисконт в выставленных лимитных заявках доходил до 20%.",
+      "id": "cb-bond-market-limit-order-schemes",
+      "headline": "Банк России выявил и пресек схемы заработка на рынке облигаций с помощью лимитных заявок",
+      "context": "Регулятор зафиксировал случаи выкупа бондов с нерыночным дисконтом до 20% за счет неопытных инвесторов.",
       "category": "cb_policy",
       "investment_relevant": true,
       "importance": 4,
@@ -295,9 +214,39 @@
       "published_at": "2026-12-11T13:51:00+03:00"
     },
     {
-      "id": "bny-mellon-sells-russian-stocks",
-      "headline": "Депозитарий BNY готовится к продаже ценных бумаг Газпрома ВТБ и Норникеля",
-      "context": "Продажа бумаг может пройти с существенным дисконтом к текущей стоимости на Московской бирже.",
+      "id": "siluanov-budget-and-p2p-tax-control",
+      "headline": "Минфин сообщил о переходе к сдержанному бюджетному импульсу и уточнил правила контроля P2P-переводов",
+      "context": "Передача данных от ЦБ к ФНС по систематическим переводам физлиц начнется с 1 января 2027 года.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87694"
+        }
+      ],
+      "published_at": "2026-12-11T14:54:00+03:00"
+    },
+    {
+      "id": "business-pre-bankruptcy-sanatsiya-law",
+      "headline": "Госдума доработала законопроект о старте добанкротной санации бизнеса с января 2027 года",
+      "context": "Законопроект предусматривает варианты адресной и комплексной санации должников до введения процедуры банкротства.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87695"
+        }
+      ],
+      "published_at": "2026-12-11T15:24:00+03:00"
+    },
+    {
+      "id": "bny-mellon-to-sell-russian-adr-shares",
+      "headline": "Депозитарий BNY готовится к продаже акций Газпрома ВТБ и Норникеля",
+      "context": "Участники рынка ожидают реализации бумаг с существенным дисконтом к ценам Московской биржи.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 4,
@@ -310,57 +259,49 @@
       "published_at": "2026-12-11T08:45:00+03:00"
     },
     {
-      "id": "cb-official-fx-rates-dec-12",
-      "headline": "Банк России установил официальный курс доллара на уровне 82,79 рубля",
-      "context": "Официальный курс евро на 12 декабря составил 89,87 рубля, юаня — 12,36 рубля.",
-      "category": "macro",
+      "id": "gazprom-neft-exploration-investment-plan",
+      "headline": "Газпром нефть оценила потребность в инвестициях в геологоразведку до 500 миллиардов рублей в год",
+      "context": "Объем финансирования рассчитан на 10-летний период для освоения новых нефтяных провинций.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386552.php"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321163"
+          "url": "https://smart-lab.ru/blog/1386575.php"
         }
       ],
-      "published_at": "2026-12-11T17:31:00+03:00"
+      "published_at": "2026-12-11T18:11:00+03:00"
     },
     {
-      "id": "cb-fines-raiffeisenbank",
+      "id": "raiffeisenbank-fined-by-cbr",
       "headline": "Банк России оштрафовал Райффайзенбанк на 5 миллионов рублей за нарушения в депозитарной деятельности",
-      "context": "Регулятор применил взыскание в связи с выявление нарушений антисанкционного указа.",
+      "context": "Санкция наложена из-за выявленных нарушений требований антисанкционных указов президента.",
       "category": "banks",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/321132"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386538.php"
         }
       ],
       "published_at": "2026-12-11T16:44:00+03:00"
     },
     {
-      "id": "pre-bankruptcy-sanction-law-2027",
-      "headline": "Комитет Госдумы одобрил перенос старта механизма добанкротной санации бизнеса на 1 января 2027 года",
-      "context": "Поправки к законопроекту о реструктуризации долгов до банкротства прошли подготовку ко второму чтению.",
-      "category": "macro",
-      "investment_relevant": true,
+      "id": "cb-extends-insurance-market-anti-crisis-measures",
+      "headline": "Банк России продлил ряд антикризисных мер для страхового рынка на 2027 год",
+      "context": "Решение касается регуляторных послаблений, срок действия которых истекал в конце 2026 года.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87695"
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/385870"
         }
       ],
-      "published_at": "2026-12-11T15:24:00+03:00"
+      "published_at": "2026-12-11T17:50:00+03:00"
     }
   ],
   "today_agenda": [],
