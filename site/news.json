@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T10:39:26+03:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T02:13:34+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы S&P 500 и Nasdaq закрылись ростом, азиатские рынки снизились, цены на нефть Brent и золото упали.",
+  "external_backdrop": "Американские индексы закрылись ростом, азиатские площадки и нефть Brent снизились, рубль ослаб к доллару и юаню.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -48,16 +48,16 @@
     },
     {
       "name": "IMOEX",
-      "value": "2217.36",
-      "change_pct": "+0.64%",
-      "as_of": "2026-12-12 10:39:24",
+      "value": "2212.07",
+      "change_pct": "+0.40%",
+      "as_of": "2026-12-12 19:00:03",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "843.68",
-      "change_pct": "+0.64%",
-      "as_of": "2026-12-12 10:39:25",
+      "value": "841.67",
+      "change_pct": "+0.40%",
+      "as_of": "2026-12-12 19:00:01",
       "group": "ru_equity"
     },
     {
@@ -77,238 +77,121 @@
   ],
   "overnight": [
     {
-      "id": "putin-trump-truce-talks",
-      "headline": "Президенты России и США обсудили инициативу праздничного перемирия и масштабный обмен пленными",
-      "context": "Стороны согласовали предложение прекращения огня в новогодние и рождественские дни.",
-      "category": "geopolitics",
+      "id": "us-government-funding-bill",
+      "headline": "Дональд Трамп подписал закон о временном финансировании правительства США до марта 2027 года",
+      "context": "Принятый документ позволил избежать приостановки работы федеральных ведомств США.",
+      "category": "macro",
       "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/396968"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9183559"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/politics/10/12/2026/6b1ac6c0a514fed618db2ae9"
         }
       ],
-      "published_at": "2026-12-11T23:30:00+03:00"
+      "published_at": "2026-12-12T23:59:00+03:00"
     },
     {
-      "id": "gazprom-gas-price-indexation-2027",
-      "headline": "Правительство РФ поручило проиндексировать оптовые цены на газ на 10,4% с июля 2027 года",
-      "context": "ФАС установит новые оптовые тарифы на природный газ на территории России в соответствии с постановлением.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/396958"
-        }
-      ],
-      "published_at": "2026-12-11T21:47:00+03:00"
-    },
-    {
-      "id": "ixcellerate-temporary-management",
-      "headline": "Оператора дата-центров IXcellerate могут передать во временное управление Сбербанку",
-      "context": "Мера рассматривается из-за неисполнения требований по резервированию мощностей для критической инфраструктуры.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386660.php"
-        }
-      ],
-      "published_at": "2026-12-11T22:36:00+03:00"
-    },
-    {
-      "id": "eu-22nd-sanctions-package-agreed",
-      "headline": "Постпреды стран Евросоюза согласовали 22-й пакет санкций и продление ограничений против РФ на три года",
-      "context": "Из итогового документа исключен запрет на выдачу туристических виз российским гражданам.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25100"
-        }
-      ],
-      "published_at": "2026-12-11T20:30:00+03:00"
-    },
-    {
-      "id": "openai-gpt6-3-astra-announced",
-      "headline": "Компания OpenAI представила новую флагманскую модель искусственного интеллекта GPT-6.3 Astra",
-      "context": "При разработке обновленной версии учитывались отзывы пользователей о предыдущем поколении модели.",
-      "category": "tech",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/396960"
-        }
-      ],
-      "published_at": "2026-12-11T22:02:00+03:00"
-    }
-  ],
-  "yesterday": [
-    {
-      "id": "cherkizovo-ostankino-deal-closed",
-      "headline": "Группа Черкизово закрыла сделку по покупке компании Останкино за 37,4 миллиарда рублей",
-      "context": "Приобретение профинансировано за счет собственных средств и кредитных линий при отсутствии долга у покупаемого актива.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386583.php"
-        }
-      ],
-      "published_at": "2026-12-11T18:32:00+03:00"
-    },
-    {
-      "id": "samolet-rating-downgraded",
-      "headline": "Рейтинговые агентства АКРА и НКР резко снизили кредитные рейтинги ГК Самолет",
-      "context": "Снижение рейтингов отражает переход компании к процедуре комплексной санации и риски реструктуризации долгов.",
+      "id": "samolet-debt-restructuring",
+      "headline": "ГК Самолет согласует синдицированный кредит на 110 миллиардов рублей на фоне понижения рейтингов",
+      "context": "Банки-кредиторы планируют объединить займы девелопера в кредит до 110 млрд рублей сроком до 15 лет, а рейтинговые агентства АКРА и НКР понизили рейтинги компании.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/321112"
+          "url": "https://frankmedia.ru/320940"
         }
       ],
-      "published_at": "2026-12-11T17:31:00+03:00"
+      "published_at": "2026-12-12T11:36:00+03:00"
     },
     {
-      "id": "sovcombank-buyout-price-set",
-      "headline": "Совкомбанк установил цену выкупа обыкновенных акций при реорганизации на уровне 10,47 рубля",
-      "context": "Решение об определении цены выкупа бумаг принял совет директоров финансовой организации.",
-      "category": "banks",
+      "id": "openai-ipo-plans-2027",
+      "headline": "Компания OpenAI рассчитывает провести первичное публичное предложение акций в начале 2027 года",
+      "context": "При этом разработчик искусственного интеллекта сталкивается с отставанием от целевых показателей по выручке за четвертый квартал.",
+      "category": "tech",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386580.php"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/396974"
         }
       ],
-      "published_at": "2026-12-11T18:26:00+03:00"
+      "published_at": "2026-12-12T11:39:00+03:00"
     },
     {
-      "id": "cb-bond-market-limit-order-schemes",
-      "headline": "Банк России выявил и пресек схемы заработка на рынке облигаций с помощью лимитных заявок",
-      "context": "Регулятор зафиксировал случаи выкупа бондов с нерыночным дисконтом до 20% за счет неопытных инвесторов.",
-      "category": "cb_policy",
+      "id": "ag-kristall-tax-transfer",
+      "headline": "АГ Кристалл передает налоговой службе 50 процентов доли в заводе для погашения задолженности",
+      "context": "Общая сумма начисленных налогов и штрафов предприятию КЛВЗ Кристалл составляет 981,8 млн рублей.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87690"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25102"
         }
       ],
-      "published_at": "2026-12-11T13:51:00+03:00"
+      "published_at": "2026-12-12T11:36:00+03:00"
     },
     {
-      "id": "siluanov-budget-and-p2p-tax-control",
-      "headline": "Минфин сообщил о переходе к сдержанному бюджетному импульсу и уточнил правила контроля P2P-переводов",
-      "context": "Передача данных от ЦБ к ФНС по систематическим переводам физлиц начнется с 1 января 2027 года.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87694"
-        }
-      ],
-      "published_at": "2026-12-11T14:54:00+03:00"
-    },
-    {
-      "id": "business-pre-bankruptcy-sanatsiya-law",
-      "headline": "Госдума доработала законопроект о старте добанкротной санации бизнеса с января 2027 года",
-      "context": "Законопроект предусматривает варианты адресной и комплексной санации должников до введения процедуры банкротства.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87695"
-        }
-      ],
-      "published_at": "2026-12-11T15:24:00+03:00"
-    },
-    {
-      "id": "bny-mellon-to-sell-russian-adr-shares",
-      "headline": "Депозитарий BNY готовится к продаже акций Газпрома ВТБ и Норникеля",
-      "context": "Участники рынка ожидают реализации бумаг с существенным дисконтом к ценам Московской биржи.",
+      "id": "rub-bond-defaults-weekly",
+      "headline": "На российском рынке облигаций зафиксировано 44 дефолта за последнюю неделю",
+      "context": "По данным исследователей, новые эмитенты в списке нарушителей не появились, а большинство случаев составили усугубившиеся технические дефолты.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/320920"
+          "url": "https://frankmedia.ru/320940"
         }
       ],
-      "published_at": "2026-12-11T08:45:00+03:00"
+      "published_at": "2026-12-12T11:36:00+03:00"
     },
     {
-      "id": "gazprom-neft-exploration-investment-plan",
-      "headline": "Газпром нефть оценила потребность в инвестициях в геологоразведку до 500 миллиардов рублей в год",
-      "context": "Объем финансирования рассчитан на 10-летний период для освоения новых нефтяных провинций.",
+      "id": "apollo-refinery-funding-azerbaijan",
+      "headline": "Американская инвесткомпания Apollo профинансирует строительство нефтеперерабатывающего завода в Азербайджане",
+      "context": "Руководство Apollo Capital Management обсудило детали участия в проекте на встрече в Майами.",
       "category": "corporate",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9183573"
+        }
+      ],
+      "published_at": "2026-12-12T23:38:00+03:00"
+    },
+    {
+      "id": "indrive-ipo-us-plans",
+      "headline": "Сервис заказа такси inDrive рассматривает возможность проведения IPO в Нью-Йорке в 2027 году",
+      "context": "Компания планирует привлечь средства для развития бизнеса и создания собственного сервиса роботакси.",
+      "category": "tech",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386575.php"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/quote/11/12/2026/6b1b1bc9dcb62d33bc417cac"
         }
       ],
-      "published_at": "2026-12-11T18:11:00+03:00"
-    },
-    {
-      "id": "raiffeisenbank-fined-by-cbr",
-      "headline": "Банк России оштрафовал Райффайзенбанк на 5 миллионов рублей за нарушения в депозитарной деятельности",
-      "context": "Санкция наложена из-за выявленных нарушений требований антисанкционных указов президента.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321132"
-        }
-      ],
-      "published_at": "2026-12-11T16:44:00+03:00"
-    },
-    {
-      "id": "cb-extends-insurance-market-anti-crisis-measures",
-      "headline": "Банк России продлил ряд антикризисных мер для страхового рынка на 2027 год",
-      "context": "Решение касается регуляторных послаблений, срок действия которых истекал в конце 2026 года.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/385870"
-        }
-      ],
-      "published_at": "2026-12-11T17:50:00+03:00"
+      "published_at": "2026-12-12T19:29:00+03:00"
     }
   ],
+  "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "weekend",
-    "title": "Обзор недели",
-    "context": "в выходной день, когда биржа закрыта",
+    "kind": "week_ahead",
+    "title": "К новой неделе",
+    "context": "в воскресенье, накануне открытия недели",
     "last_trading_day": "2026-12-11"
   }
 }
