@@ -1,214 +1,344 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T08:10:31+03:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:42:57+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Азиатские фондовые индексы и американские рынки выросли, котировки нефти Brent и золота снизились.",
+  "external_backdrop": "Американские фондовые индексы и котировки золота завершили прошлую сессию снижением, Цены на нефть Brent изменились незначительно.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7066.17",
-      "change_pct": "+0.28%",
-      "as_of": "2026-12-11",
+      "value": "6984.58",
+      "change_pct": "-1.15%",
+      "as_of": "2026-12-14",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "23587.96",
-      "change_pct": "+1.09%",
-      "as_of": "2026-12-11",
+      "value": "23308.75",
+      "change_pct": "-1.18%",
+      "as_of": "2026-12-14",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "58651.86",
-      "change_pct": "+1.89%",
-      "as_of": "2026-12-14",
+      "value": "57564.61",
+      "change_pct": "-3.76%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22265.56",
-      "change_pct": "+0.17%",
-      "as_of": "2026-12-14",
+      "value": "22227.41",
+      "change_pct": "-0.88%",
+      "as_of": "2026-12-11",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "83.93",
-      "change_pct": "-0.99%",
+      "value": "84.70",
+      "change_pct": "-0.08%",
       "as_of": "2026-12-14",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3723.90",
-      "change_pct": "-0.53%",
+      "value": "3683.40",
+      "change_pct": "-1.61%",
       "as_of": "2026-12-14",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2223.10",
-      "change_pct": "+0.90%",
-      "as_of": "2026-12-14 08:10:29",
+      "value": "2225.45",
+      "change_pct": "+1.01%",
+      "as_of": "2026-12-14 23:50:03",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "845.87",
-      "change_pct": "+0.90%",
-      "as_of": "2026-12-14 08:10:29",
+      "value": "839.78",
+      "change_pct": "+0.17%",
+      "as_of": "2026-12-14 23:50:02",
       "group": "ru_equity"
+    },
+    {
+      "name": "USD/RUB",
+      "value": "83.77",
+      "change_pct": "+0.22%",
+      "as_of": "2026-12-14 23:54:58",
+      "group": "fx"
+    },
+    {
+      "name": "CNY/RUB",
+      "value": "12.38",
+      "change_pct": "+0.01%",
+      "as_of": "2026-12-14 23:50:02",
+      "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "cb-key-rate-consensus-december-2026",
-      "headline": "Аналитики ожидают сохранения ключевой ставки ЦБ на уровне 14% на заседании 18 декабря",
-      "context": "Консенсус-прогноз подтверждает ожидание сохранения текущих параметров монетарной политики регулятора.",
-      "category": "cb_policy",
+      "id": "magnet-sale-treasury-shares",
+      "headline": "Магнит объявил о продаже дочерней компании с пакетом 29,7% собственных акций",
+      "context": "Соглашение заключено с АО «Статус капитал», сумма первого платежа составит 47,7 млрд рублей.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/320946"
-        },
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/finances/01/12/2026/6b0e7d680509cf11bee09048"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87747"
         }
       ],
-      "published_at": "2026-12-14T08:00:00+03:00"
+      "published_at": "2026-12-14T19:03:00+03:00"
     },
     {
-      "id": "cb-dividend-payout-rules-nonresidents",
-      "headline": "ЦБ признал неправомерным дробление выплат дивидендов иностранным акционерам на транши по 10 млн рублей",
-      "context": "Банк России разъяснил порядок выплат дивидендов лицам из недружественных юрисдикций.",
+      "id": "minfin-usdt-vat-exemption-tax",
+      "headline": "Минфин предложил освободить операции с USDT от НДС и облагать НДФЛ покупку ниже рыночной цены",
+      "context": "Криптообменники предлагается сделать налоговыми агентами по НДФЛ для доходов граждан от цифровых валют.",
       "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/quote/11/12/2026/6b1a684287166a4b4e3e5aed"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/finance/news/2026/12/14/1420483-tsb-razyasnil"
-        }
-      ],
-      "published_at": "2026-12-14T07:55:00+03:00"
-    },
-    {
-      "id": "moex-physical-gold-delivery-2027",
-      "headline": "Мосбиржа планирует начать выдачу физического золота частным инвесторам в 2027 году",
-      "context": "Выдача слитков от 50 грамм будет производиться из аккредитованных хранилищ через брокеров.",
-      "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/321225"
-        },
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/business/20/11/2026/6afec9d9411f1ad39e9ca9ac"
+          "url": "https://frankmedia.ru/321447"
         }
       ],
-      "published_at": "2026-12-14T07:48:00+03:00"
+      "published_at": "2026-12-14T21:22:00+03:00"
     },
     {
-      "id": "mintsifra-foreign-traffic-limit-proposal",
-      "headline": "Минцифры рассматривает возможность ограничения зарубежного мобильного интернет-трафика до 50 Гб",
-      "context": "Ведомство предлагает наделить себя полномочиями вводить лимиты международного трафика с платой за их превышение.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183875"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321226"
-        }
-      ],
-      "published_at": "2026-12-14T07:47:00+03:00"
-    },
-    {
-      "id": "putin-g20-online-speech-economy",
-      "headline": "Владимир Путин выступит в онлайн-формате на экономической сессии саммита G20",
-      "context": "Выступление президента России запланировано на 14 декабря в рамках саммита в Майами.",
+      "id": "iran-ormuz-tankers-blockade",
+      "headline": "В Иране сообщили о подрыве танкеров в Ормузском проливе и приказе прорвать морскую блокаду США",
+      "context": "Иранские вооруженные силы получили указ наносить удары по приближающимся американским военным кораблям.",
       "category": "geopolitics",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/14/1420479-putin-14-dekabrya-vistupit"
-        },
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/politics/12/12/2026/6b1d53042e0ab8d5385ba914"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/397190"
         }
       ],
-      "published_at": "2026-12-14T06:11:00+03:00"
+      "published_at": "2026-12-14T23:54:00+03:00"
     },
     {
-      "id": "eu-22nd-sanctions-package-approval",
-      "headline": "Главы МИД стран Евросоюза обсудят утверждение 22-го пакета санкций против России",
-      "context": "Заседание Совета ЕС по иностранным делам открывается в Брюсселе 14 декабря.",
+      "id": "g20-summit-ukraine-statements",
+      "headline": "На саммите G20 обсудили перспективы урегулирования конфликта на Украине и вопросы энергетической безопасности",
+      "context": "Дональд Трамп анонсировал дополнительные дни перемирия, а Владимир Путин заявил о высоком запасе прочности российской экономики.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387482.php"
+        }
+      ],
+      "published_at": "2026-12-14T19:51:00+03:00"
+    },
+    {
+      "id": "ofac-janaf-nis-oil-license",
+      "headline": "OFAC продлило лицензию хорватской компании JANAF на транспортировку нефти для NIS до 15 января 2027 года",
+      "context": "Разрешение Минфина США касается выполнения договорных обязательств по поставкам нефти в Сербию.",
+      "category": "markets",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9185035"
+        }
+      ],
+      "published_at": "2026-12-14T22:48:00+03:00"
+    },
+    {
+      "id": "butorina-appointed-deputy-finance-minister",
+      "headline": "Оксана Буторина назначена заместителем министра финансов России",
+      "context": "Соответствующее распоряжение подписал председатель правительства Михаил Мишустин.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321453"
+        }
+      ],
+      "published_at": "2026-12-14T21:15:00+03:00"
+    },
+    {
+      "id": "platon-system-regional-roads",
+      "headline": "Комиссия Госсовета по транспорту одобрила платную систему для грузовиков на региональных трассах",
+      "context": "Инициатива предусматривает расширение действия системы «Платон» с федеральных на региональные и местные дороги.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9185043"
+        }
+      ],
+      "published_at": "2026-12-15T00:07:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "eu-agrees-22nd-sanctions-package",
+      "headline": "Главы МИД стран Евросоюза согласовали 22-й пакет санкций против России",
+      "context": "Срок действия ограничений ЕС планируется увеличить с шести месяцев до трех лет.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/14/1420706-22-i-paket-sanktsii"
+        }
+      ],
+      "published_at": "2026-12-14T18:47:00+03:00"
+    },
+    {
+      "id": "ofac-sakhalin2-nuclear-license-extension",
+      "headline": "Минфин США продлил разрешения на транзакции в сфере атомной энергетики и проекта Сахалин-2",
+      "context": "Лицензия 55G продлевает разрешения для подсанкционных российских банков до 18 июня 2027 года.",
       "category": "geopolitics",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/world/1135382"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387430.php"
         }
       ],
-      "published_at": "2026-12-14T03:09:00+03:00"
+      "published_at": "2026-12-14T18:32:00+03:00"
     },
     {
-      "id": "gazprom-power-of-siberia-capacity-expansion",
-      "headline": "Правительство одобрило расширение проектной мощности Силы Сибири до 44 млрд кубометров",
-      "context": "Мощность поставки газа в Китай будет увеличена с текущих 38 млрд кубических метров в год.",
+      "id": "klvz-kristall-tech-default",
+      "headline": "Алкогольный комбинат Кристалл допустил технический дефолт по еще одному выпуску облигаций",
+      "context": "Предприятие не исполнило обязательства по выплате купонного дохода.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386881.php"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/14/1420700-kristall-tehdefolt"
         }
       ],
-      "published_at": "2026-12-13T14:30:00+03:00"
+      "published_at": "2026-12-14T18:13:00+03:00"
     },
     {
-      "id": "moex-investor-securities-inflow-2026",
-      "headline": "Вложения россиян в ценные бумаги на Мосбирже превысили прирост банковских депозитов",
-      "context": "Инвесторы вложили в ценные бумаги 2,5 трлн рублей за 10 месяцев 2026 года.",
+      "id": "cbr-official-exchange-rates-dec-15",
+      "headline": "Банк России поднял официальный курс доллара США выше 83 рублей",
+      "context": "Официальный курс доллара на 15 декабря равен 83,4818 рубля, юаня — 12,3961 рубля.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/14/1420695-kurs-dollara"
+        }
+      ],
+      "published_at": "2026-12-14T17:49:00+03:00"
+    },
+    {
+      "id": "nornickel-copper-production-forecast-2026",
+      "headline": "Норникель спрогнозировал рост производства медного концентрата в России на 19% в 2026 году",
+      "context": "Выпуск рафинированной меди, по оценке компании, увеличится на 5,6% и достигнет 1,06 млн тонн.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9184834"
+        }
+      ],
+      "published_at": "2026-12-14T17:44:00+03:00"
+    },
+    {
+      "id": "uk-pervaya-euroclear-court-appeal",
+      "headline": "Суд отложил на февраль рассмотрение кассации УК Первая к Euroclear на 130 миллиардов рублей",
+      "context": "Иск касается взыскания убытков за заблокированные из-за санкций ценные бумаги.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1386992.php"
+          "url": "https://smart-lab.ru/blog/1387415.php"
         }
       ],
-      "published_at": "2026-12-14T07:35:00+03:00"
+      "published_at": "2026-12-14T18:08:00+03:00"
+    },
+    {
+      "id": "aeroflot-traffic-11m-2026",
+      "headline": "Пассажиропоток группы Аэрофлот за 11 месяцев сократился на 1,2%",
+      "context": "На международных линиях перевозки выросли на 10,9%, а на внутренних упали на 5%.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87744"
+        }
+      ],
+      "published_at": "2026-12-14T17:42:00+03:00"
+    },
+    {
+      "id": "retail-investors-bond-inflows-moex",
+      "headline": "Вложения частных инвесторов в облигации на Московской бирже превысили 2 триллиона рублей за 11 месяцев",
+      "context": "Об этом сообщил председатель правления биржевой площадки Виктор Жидков.",
+      "category": "markets",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387402.php"
+        }
+      ],
+      "published_at": "2026-12-14T17:41:00+03:00"
+    },
+    {
+      "id": "russian-telcos-samsung-5g",
+      "headline": "Крупнейшие российские операторы связи договорились с Samsung об открытии доступа к 5G",
+      "context": "Доступ к сетям пятого поколения получат владельцы поддерживаемых моделей смартфонов линеек Galaxy.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25111"
+        }
+      ],
+      "published_at": "2026-12-14T12:44:00+03:00"
+    },
+    {
+      "id": "fas-advertising-ban-telegram-youtube",
+      "headline": "ФАС подтвердила запрет на размещение рекламы в Telegram и YouTube с 1 января 2027 года",
+      "context": "Переходный период не будет продлеваться, реклама на заблокированных и ограниченных ресурсах признается незаконной.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25108"
+        }
+      ],
+      "published_at": "2026-12-14T10:17:00+03:00"
     }
   ],
-  "yesterday": [],
   "today_agenda": [],
   "briefing": {
     "kind": "premarket",
     "title": "Сводка до открытия",
     "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
-    "last_trading_day": "2026-12-11"
+    "last_trading_day": "2026-12-14"
   }
 }
