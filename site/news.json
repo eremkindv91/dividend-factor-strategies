@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T02:13:34+03:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:10:31+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы закрылись ростом, азиатские площадки и нефть Brent снизились, рубль ослаб к доллару и юаню.",
+  "external_backdrop": "Азиатские фондовые индексы и американские рынки выросли, котировки нефти Brent и золота снизились.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,178 +20,195 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "57564.61",
-      "change_pct": "-3.76%",
-      "as_of": "2026-12-11",
+      "value": "58651.86",
+      "change_pct": "+1.89%",
+      "as_of": "2026-12-14",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22227.41",
-      "change_pct": "-0.88%",
-      "as_of": "2026-12-11",
+      "value": "22265.56",
+      "change_pct": "+0.17%",
+      "as_of": "2026-12-14",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "84.77",
-      "change_pct": "-6.00%",
-      "as_of": "2026-12-11",
+      "value": "83.93",
+      "change_pct": "-0.99%",
+      "as_of": "2026-12-14",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3743.70",
-      "change_pct": "-0.06%",
-      "as_of": "2026-12-11",
+      "value": "3723.90",
+      "change_pct": "-0.53%",
+      "as_of": "2026-12-14",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2212.07",
-      "change_pct": "+0.40%",
-      "as_of": "2026-12-12 19:00:03",
+      "value": "2223.10",
+      "change_pct": "+0.90%",
+      "as_of": "2026-12-14 08:10:29",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "841.67",
-      "change_pct": "+0.40%",
-      "as_of": "2026-12-12 19:00:01",
+      "value": "845.87",
+      "change_pct": "+0.90%",
+      "as_of": "2026-12-14 08:10:29",
       "group": "ru_equity"
-    },
-    {
-      "name": "USD/RUB",
-      "value": "83.59",
-      "change_pct": "+0.65%",
-      "as_of": "2026-12-11 23:55:00",
-      "group": "fx"
-    },
-    {
-      "name": "CNY/RUB",
-      "value": "12.38",
-      "change_pct": "+0.57%",
-      "as_of": "2026-12-11 23:50:02",
-      "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "us-government-funding-bill",
-      "headline": "Дональд Трамп подписал закон о временном финансировании правительства США до марта 2027 года",
-      "context": "Принятый документ позволил избежать приостановки работы федеральных ведомств США.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183559"
-        },
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/politics/10/12/2026/6b1ac6c0a514fed618db2ae9"
-        }
-      ],
-      "published_at": "2026-12-12T23:59:00+03:00"
-    },
-    {
-      "id": "samolet-debt-restructuring",
-      "headline": "ГК Самолет согласует синдицированный кредит на 110 миллиардов рублей на фоне понижения рейтингов",
-      "context": "Банки-кредиторы планируют объединить займы девелопера в кредит до 110 млрд рублей сроком до 15 лет, а рейтинговые агентства АКРА и НКР понизили рейтинги компании.",
-      "category": "corporate",
+      "id": "cb-key-rate-consensus-december-2026",
+      "headline": "Аналитики ожидают сохранения ключевой ставки ЦБ на уровне 14% на заседании 18 декабря",
+      "context": "Консенсус-прогноз подтверждает ожидание сохранения текущих параметров монетарной политики регулятора.",
+      "category": "cb_policy",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/320940"
+          "url": "https://frankmedia.ru/320946"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/finances/01/12/2026/6b0e7d680509cf11bee09048"
         }
       ],
-      "published_at": "2026-12-12T11:36:00+03:00"
+      "published_at": "2026-12-14T08:00:00+03:00"
     },
     {
-      "id": "openai-ipo-plans-2027",
-      "headline": "Компания OpenAI рассчитывает провести первичное публичное предложение акций в начале 2027 года",
-      "context": "При этом разработчик искусственного интеллекта сталкивается с отставанием от целевых показателей по выручке за четвертый квартал.",
-      "category": "tech",
+      "id": "cb-dividend-payout-rules-nonresidents",
+      "headline": "ЦБ признал неправомерным дробление выплат дивидендов иностранным акционерам на транши по 10 млн рублей",
+      "context": "Банк России разъяснил порядок выплат дивидендов лицам из недружественных юрисдикций.",
+      "category": "cb_policy",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/396974"
-        }
-      ],
-      "published_at": "2026-12-12T11:39:00+03:00"
-    },
-    {
-      "id": "ag-kristall-tax-transfer",
-      "headline": "АГ Кристалл передает налоговой службе 50 процентов доли в заводе для погашения задолженности",
-      "context": "Общая сумма начисленных налогов и штрафов предприятию КЛВЗ Кристалл составляет 981,8 млн рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
+          "name": "РБК",
+          "url": "https://www.rbc.ru/quote/11/12/2026/6b1a684287166a4b4e3e5aed"
+        },
         {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25102"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/14/1420483-tsb-razyasnil"
         }
       ],
-      "published_at": "2026-12-12T11:36:00+03:00"
+      "published_at": "2026-12-14T07:55:00+03:00"
     },
     {
-      "id": "rub-bond-defaults-weekly",
-      "headline": "На российском рынке облигаций зафиксировано 44 дефолта за последнюю неделю",
-      "context": "По данным исследователей, новые эмитенты в списке нарушителей не появились, а большинство случаев составили усугубившиеся технические дефолты.",
+      "id": "moex-physical-gold-delivery-2027",
+      "headline": "Мосбиржа планирует начать выдачу физического золота частным инвесторам в 2027 году",
+      "context": "Выдача слитков от 50 грамм будет производиться из аккредитованных хранилищ через брокеров.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/320940"
+          "url": "https://frankmedia.ru/321225"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/business/20/11/2026/6afec9d9411f1ad39e9ca9ac"
         }
       ],
-      "published_at": "2026-12-12T11:36:00+03:00"
+      "published_at": "2026-12-14T07:48:00+03:00"
     },
     {
-      "id": "apollo-refinery-funding-azerbaijan",
-      "headline": "Американская инвесткомпания Apollo профинансирует строительство нефтеперерабатывающего завода в Азербайджане",
-      "context": "Руководство Apollo Capital Management обсудило детали участия в проекте на встрече в Майами.",
-      "category": "corporate",
-      "investment_relevant": false,
-      "importance": 3,
+      "id": "mintsifra-foreign-traffic-limit-proposal",
+      "headline": "Минцифры рассматривает возможность ограничения зарубежного мобильного интернет-трафика до 50 Гб",
+      "context": "Ведомство предлагает наделить себя полномочиями вводить лимиты международного трафика с платой за их превышение.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9183573"
+          "url": "https://www.kommersant.ru/doc/9183875"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321226"
         }
       ],
-      "published_at": "2026-12-12T23:38:00+03:00"
+      "published_at": "2026-12-14T07:47:00+03:00"
     },
     {
-      "id": "indrive-ipo-us-plans",
-      "headline": "Сервис заказа такси inDrive рассматривает возможность проведения IPO в Нью-Йорке в 2027 году",
-      "context": "Компания планирует привлечь средства для развития бизнеса и создания собственного сервиса роботакси.",
-      "category": "tech",
+      "id": "putin-g20-online-speech-economy",
+      "headline": "Владимир Путин выступит в онлайн-формате на экономической сессии саммита G20",
+      "context": "Выступление президента России запланировано на 14 декабря в рамках саммита в Майами.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/14/1420479-putin-14-dekabrya-vistupit"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/politics/12/12/2026/6b1d53042e0ab8d5385ba914"
+        }
+      ],
+      "published_at": "2026-12-14T06:11:00+03:00"
+    },
+    {
+      "id": "eu-22nd-sanctions-package-approval",
+      "headline": "Главы МИД стран Евросоюза обсудят утверждение 22-го пакета санкций против России",
+      "context": "Заседание Совета ЕС по иностранным делам открывается в Брюсселе 14 декабря.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/world/1135382"
+        }
+      ],
+      "published_at": "2026-12-14T03:09:00+03:00"
+    },
+    {
+      "id": "gazprom-power-of-siberia-capacity-expansion",
+      "headline": "Правительство одобрило расширение проектной мощности Силы Сибири до 44 млрд кубометров",
+      "context": "Мощность поставки газа в Китай будет увеличена с текущих 38 млрд кубических метров в год.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1386881.php"
+        }
+      ],
+      "published_at": "2026-12-13T14:30:00+03:00"
+    },
+    {
+      "id": "moex-investor-securities-inflow-2026",
+      "headline": "Вложения россиян в ценные бумаги на Мосбирже превысили прирост банковских депозитов",
+      "context": "Инвесторы вложили в ценные бумаги 2,5 трлн рублей за 10 месяцев 2026 года.",
+      "category": "markets",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/quote/11/12/2026/6b1b1bc9dcb62d33bc417cac"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1386992.php"
         }
       ],
-      "published_at": "2026-12-12T19:29:00+03:00"
+      "published_at": "2026-12-14T07:35:00+03:00"
     }
   ],
   "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "week_ahead",
-    "title": "К новой неделе",
-    "context": "в воскресенье, накануне открытия недели",
+    "kind": "premarket",
+    "title": "Сводка до открытия",
+    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
     "last_trading_day": "2026-12-11"
   }
 }
