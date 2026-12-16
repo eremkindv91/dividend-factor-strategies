@@ -1,88 +1,107 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:06:25+03:00",
+  "generated_at": "2026-12-16T03:47:22+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы и цены на нефть Brent снизились, цены на золото выросли.",
+  "external_backdrop": "Американские и японский фондовые индексы, а также котировки нефти Brent снизились, тогда как Hang Seng и золото показали рост.",
   "market_snapshot": [
     {
       "name": "S&P 500",
       "value": "6893.46",
       "change_pct": "-1.30%",
-      "as_of": "закрытие 15.12",
+      "as_of": "2026-12-15",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
       "value": "23106.43",
       "change_pct": "-0.87%",
-      "as_of": "закрытие 15.12",
+      "as_of": "2026-12-15",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "58683.56",
-      "change_pct": "+1.94%",
-      "as_of": "закрытие 14.12",
+      "value": "57074.04",
+      "change_pct": "-2.74%",
+      "as_of": "2026-12-16",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
       "value": "22332.37",
       "change_pct": "+0.47%",
-      "as_of": "закрытие 14.12",
+      "as_of": "2026-12-14",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "81.96",
-      "change_pct": "-3.33%",
-      "as_of": "закрытие 15.12",
+      "value": "81.75",
+      "change_pct": "-3.57%",
+      "as_of": "2026-12-16",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3724.90",
-      "change_pct": "+0.96%",
-      "as_of": "закрытие 15.12",
+      "value": "3716.80",
+      "change_pct": "+0.74%",
+      "as_of": "2026-12-16",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
       "value": "2220.17",
       "change_pct": "-0.93%",
-      "as_of": "23:50 MSK",
+      "as_of": "2026-12-15 23:50:03",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
       "value": "839.01",
       "change_pct": "-0.79%",
-      "as_of": "23:50 MSK",
+      "as_of": "2026-12-15 23:50:02",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
       "value": "83.88",
       "change_pct": "+0.13%",
-      "as_of": "23:54 MSK",
+      "as_of": "2026-12-15 23:54:59",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
       "value": "12.39",
       "change_pct": "+0.04%",
-      "as_of": "23:50 MSK",
+      "as_of": "2026-12-15 23:50:02",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "segezha-listing-level-downgrade",
-      "headline": "Московская биржа переведет акции Сегежи во второй уровень листинга с 17 декабря",
-      "context": "Решение торговой площадки касается ценных бумаг лесопромышленного холдинга.",
+      "id": "evrotrans-bankruptcy-claims",
+      "headline": "Кредиторы потребовали признать банкротами совладельцев компании ЕвроТранс",
+      "context": "Суд принял к производству заявления о банкротстве братьев Алексеенковых, генеральному директору Олегу Алексеенкову предъявлено требование почти на 116 млн рублей.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1388002.php"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321671"
+        }
+      ],
+      "published_at": "2026-12-15T20:23:00+03:00"
+    },
+    {
+      "id": "segezha-listing-demotion",
+      "headline": "Московская биржа переведёт акции Сегежи во второй уровень листинга",
+      "context": "Перевод акций компании из первого уровня листинга во второй состоится с 17 декабря.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
       "sources": [
         {
           "name": "SmartLab",
@@ -92,29 +111,10 @@
       "published_at": "2026-12-15T19:19:00+03:00"
     },
     {
-      "id": "evrotrans-owners-bankruptcy-claims",
-      "headline": "Кредиторы потребовали через суд признать банкротами совладельцев компании ЕвроТранс",
-      "context": "Генеральному директору компании Олегу Алексеенкову предъявлено требование на сумму 116 млн рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321671"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388002.php"
-        }
-      ],
-      "published_at": "2026-12-15T20:23:00+03:00"
-    },
-    {
-      "id": "gref-sber-strategy-execution",
-      "headline": "Герман Греф сообщил о выполнении трехлетней стратегии Сбера по итогам 2026 года",
-      "context": "Глава банка навал текущий год успешным для финансового института с финансовой точки зрения.",
-      "category": "corporate",
+      "id": "sber-strategy-fulfilled",
+      "headline": "Герман Греф сообщил о выполнении трёхлетней стратегии Сбербанка",
+      "context": "Глава банка назвал 2026 год успешным для кредитной организации с финансовой точки зрения.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
@@ -126,90 +126,94 @@
       "published_at": "2026-12-15T19:57:00+03:00"
     },
     {
-      "id": "putin-business-meeting-planned",
-      "headline": "Президент России проведет встречу с представителями бизнеса до конца года",
-      "context": "Пресс-секретарь президента Дмитрий Песков подтвердил подготовку мероприятия.",
+      "id": "us-diesel-tankers-rejection",
+      "headline": "США отказались принимать танкеры с российским дизельным топливом",
+      "context": "Власти штатов на восточном побережье США отказались от приёма судов из-за применения закона, принятого при Джо Байдене.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1388039.php"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/15/1421138-ssha-otkazalis"
+        }
+      ],
+      "published_at": "2026-12-15T22:41:00+03:00"
+    },
+    {
+      "id": "putin-business-meeting",
+      "headline": "Владимир Путин проведёт встречу с представителями бизнеса до конца года",
+      "context": "О планируемой встрече президента РФ с предпринимателями сообщил пресс-секретарь Дмитрий Песков.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1135867"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1388056.php"
         },
         {
           "name": "Коммерсантъ",
           "url": "https://www.kommersant.ru/doc/9185971"
         }
       ],
-      "published_at": "2026-12-16T00:06:00+03:00"
+      "published_at": "2026-12-16T00:13:00+03:00"
     },
     {
-      "id": "moex-target-date-indices-launch",
-      "headline": "Московская биржа начнет публикацию индексов с целевыми датами с 18 декабря",
-      "context": "Биржа запустит расчет новой группы индикаторов с временными горизонтами в 5, 10, 15 и 20 лет.",
-      "category": "markets",
-      "investment_relevant": false,
+      "id": "oez-investment-law",
+      "headline": "Госдума приняла закон для повышения эффективности инвестиций в ОЭЗ",
+      "context": "Документ направлен на улучшение условий работы площадок и управления особыми экономическими зонами.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388051.php"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9185931"
         }
       ],
-      "published_at": "2026-12-15T23:01:00+03:00"
+      "published_at": "2026-12-16T02:06:00+03:00"
     },
     {
-      "id": "us-nasdaq-bank-bear-market",
-      "headline": "Банковский индекс Nasdaq Bank упал на 22% от максимумов в США",
-      "context": "Снижение оценки сектора происходит на фоне сохранения высоких ставок ФРС и рисков кибератак.",
+      "id": "us-banks-bear-market",
+      "headline": "Американский банковский индекс Nasdaq Bank упал на 22% от максимумов",
+      "context": "Снижение оценки вызвано рисками долгого периода высоких ставок ФРС США, замедлением сферы ИИ и ростом затрат на кибербезопасность.",
       "category": "markets",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "IF Market News",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87789"
         }
       ],
       "published_at": "2026-12-15T21:50:00+03:00"
-    },
-    {
-      "id": "api-us-crude-inventories-drop",
-      "headline": "Запасы сырой нефти в США снизились на 1.432 млн баррелей за неделю",
-      "context": "Американский институт нефти опубликует официальные данные по недельной динамике запасов сырья.",
-      "category": "markets",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397344"
-        }
-      ],
-      "published_at": "2026-12-16T00:40:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "cbr-rate-expectation-hold",
-      "headline": "Участники торгов закладывают сохранение ключевой ставки ЦБ на уровне 14%",
-      "context": "Ожидания участников рынка относятся к заседанию Банка России по денежно-кредитной политике 18 декабря.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "mgkl-default",
+      "headline": "МГКЛ допустил дефолт по облигациям серии 001Р-07",
+      "context": "Эмитент не выполнил обязательства по выплате по облигационному выпуску.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387971.php"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/15/1421048-mgkl-defolt"
         }
       ],
-      "published_at": "2026-12-15T18:25:00+03:00"
+      "published_at": "2026-12-15T17:49:00+03:00"
     },
     {
-      "id": "magnit-alliance-shares-sale-deal",
-      "headline": "Магнит договорился о продаже доли в 29.7% собственных акций за 79.9 млрд рублей",
-      "context": "Сделка по продаже компании Магнит Альянс рассчитана по цене 2643 рубля за одну бумагу.",
+      "id": "magnit-alliance-sale",
+      "headline": "Магнит договорился о продаже доли в 29,7% собственных акций за 79,9 млрд рублей",
+      "context": "Сумма сделки по продаже компании «Магнит Альянс» составляет 2643 рубля в пересчёте на одну акцию.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -222,15 +226,15 @@
       "published_at": "2026-12-15T08:35:00+03:00"
     },
     {
-      "id": "alfa-bank-samolet-project-funding",
-      "headline": "Альфа-банк выделяет девелоперу Самолет 9.1 млрд рублей на достройку объектов",
-      "context": "Финансирование предназначено для завершения строительства шести жилых комплексов в Москве и Подмосковье.",
+      "id": "samolet-alfa-funding",
+      "headline": "Альфа-банк выделит девелоперу Самолёт 9,1 млрд рублей на достройку объектов",
+      "context": "Проектное финансирование выделено на постройку шести проектов многоквартирных домов в Москве и Московской области.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
+          "name": "@frank_media",
           "url": "https://t.me/frank_media/25133"
         },
         {
@@ -238,27 +242,12 @@
           "url": "https://t.me/markettwits/397307"
         }
       ],
-      "published_at": "2026-12-15T11:52:00+03:00"
+      "published_at": "2026-12-15T18:02:00+03:00"
     },
     {
-      "id": "mgkl-bond-default-event",
-      "headline": "Компания МГКЛ допустила дефолт по выпуску облигаций серии 001Р-07",
-      "context": "Эмитент ценных бумаг не выполнил обязательства перед владельцами облигаций.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/15/1421048-mgkl-defolt"
-        }
-      ],
-      "published_at": "2026-12-15T17:49:00+03:00"
-    },
-    {
-      "id": "cherkizovo-ostankino-acquisition-done",
-      "headline": "Группа Черкизово закрыла сделку по покупке производителя мясопродуктов Останкино",
-      "context": "В состав холдинга вошли производственные активы и бренды Папа может и Останкино.",
+      "id": "cherkizovo-ostankino",
+      "headline": "Группа Черкизово завершила сделку по покупке производителя продукции Останкино",
+      "context": "Компания приобрела АО УК ОМПК, выпускающую товары под брендами Папа может и Останкино.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
@@ -271,69 +260,39 @@
       "published_at": "2026-12-15T11:19:00+03:00"
     },
     {
-      "id": "cbr-official-fx-rates-dec16",
-      "headline": "Банк России понизил официальный курс доллара США на 16 декабря",
-      "context": "Регулятор установил новые официальные курсы иностранных валют по итогам торгового дня.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "sanction-sanatio-law",
+      "headline": "Госдума приняла закон о старте добанкротной санации бизнеса с января 2027 года",
+      "context": "Документ вводит режим добровольного соглашения должника с кредиторами о реструктуризации долгов для крупных компаний.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321617"
-        }
-      ],
-      "published_at": "2026-12-15T17:17:00+03:00"
-    },
-    {
-      "id": "pre-bankruptcy-sanitation-law-passed",
-      "headline": "Госдума приняла закон об ускорении старта добанкротной санации бизнеса с 2027 года",
-      "context": "Документ вводит режим добровольной реструктуризации долгов перед кредиторами до подачи иска в суд.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
+          "name": "@frank_media",
           "url": "https://t.me/frank_media/25138"
         }
       ],
       "published_at": "2026-12-15T16:16:00+03:00"
     },
     {
-      "id": "rosneft-sd-strategy-meeting",
-      "headline": "Совет директоров Роснефти 18 декабря рассмотрит обновленную программу развития",
-      "context": "На заседании совета директоров также запланировано утверждение сделок компании.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
+      "id": "cbr-rate-expectations",
+      "headline": "Трейдеры Мосбиржи закладывают сохранение ключевой ставки ЦБ на уровне 14%",
+      "context": "Участники рынка рассчитывают на сохранение параметров денежно-кредитной политики на заседании 18 декабря.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 4,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387936.php"
+          "url": "https://smart-lab.ru/blog/1387971.php"
         }
       ],
-      "published_at": "2026-12-15T17:25:00+03:00"
+      "published_at": "2026-12-15T18:25:00+03:00"
     },
     {
-      "id": "sovcomflot-sd-strategy-2030",
-      "headline": "Совет директоров Совкомфлота рассмотрит обновленную стратегию развития до 2030 года",
-      "context": "Заседание руководящего органа судоходной компании запланировано на 16 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387951.php"
-        }
-      ],
-      "published_at": "2026-12-15T17:46:00+03:00"
-    },
-    {
-      "id": "dom-rf-record-mortgage-securitization",
-      "headline": "Банк ДОМ.РФ секьюритизировал ипотечные кредиты на рекордные 200.5 млрд рублей",
-      "context": "Объем выданных ипотечных бумаг в четыре раза превысил показатель предыдущего рекорда 2022 года.",
+      "id": "domrf-securitization",
+      "headline": "Банк Дом.РФ секьюритизировал ипотечные кредиты на рекордные 200,5 млрд рублей",
+      "context": "Объём секьюритизации ипотеки в 2026 году почти в четыре раза превысил предыдущий рекорд 2022 года.",
       "category": "banks",
       "investment_relevant": true,
       "importance": 3,
@@ -347,12 +306,27 @@
           "url": "https://www.vedomosti.ru/investments/news/2026/12/15/1421079-bank-domrf"
         }
       ],
-      "published_at": "2026-12-15T17:47:00+03:00"
+      "published_at": "2026-12-15T18:32:00+03:00"
     },
     {
-      "id": "lukoil-dks-pyakyahinskoe-field-start",
-      "headline": "ЛУКОЙЛ ввел в эксплуатацию дожимную компрессорную станцию в ЯНАО",
-      "context": "Мощность объекта на Пякяхинском месторождении составляет 9.6 млн кубометров газа в сутки.",
+      "id": "steel-exports-drop",
+      "headline": "Экспорт чёрных металлов из России по железной дороге снизился на 19%",
+      "context": "Объём отгрузок в ноябре составил 1,48 млн тонн, наибольшее падение зафиксировано по чугуну и стальной заготовке.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387963.php"
+        }
+      ],
+      "published_at": "2026-12-15T18:15:00+03:00"
+    },
+    {
+      "id": "lukoil-yamal-station",
+      "headline": "ЛУКОЙЛ ввёл в эксплуатацию дожимную компрессорную станцию в ЯНАО",
+      "context": "Мощность объекта на Пякяхинском месторождении составляет 9,6 млн кубических метров газа в сутки.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
@@ -363,6 +337,36 @@
         }
       ],
       "published_at": "2026-12-15T17:21:00+03:00"
+    },
+    {
+      "id": "rosneft-board-meeting",
+      "headline": "Совет директоров Роснефти рассмотрит программу развития 18 декабря",
+      "context": "На заседании планируется утвердить актуализированную долгосрочную программу развития и сделки компании.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387936.php"
+        }
+      ],
+      "published_at": "2026-12-15T17:25:00+03:00"
+    },
+    {
+      "id": "sovcomflot-strategy",
+      "headline": "Совет директоров Совкомфлота 16 декабря обсудит стратегию до 2030 года",
+      "context": "На повестке дня стоит вопрос актуализации стратегического плана развития компании.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1387951.php"
+        }
+      ],
+      "published_at": "2026-12-15T17:46:00+03:00"
     }
   ],
   "today_agenda": [],
