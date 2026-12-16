@@ -1,227 +1,192 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:29:43+03:00",
+  "generated_at": "2026-12-16T16:44:21+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Азиатские и американский фондовые индексы, а также котировки нефти Brent и золота снижаются.",
+  "external_backdrop": "Американские и азиатские фондовые индексы снизились, котировки нефти Brent выросли, цены на золото упали.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "6984.58",
-      "change_pct": "-1.15%",
-      "as_of": "2026-12-14",
+      "value": "6893.46",
+      "change_pct": "-1.30%",
+      "as_of": "2026-12-15",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "23308.75",
-      "change_pct": "-1.18%",
-      "as_of": "2026-12-14",
+      "value": "23106.43",
+      "change_pct": "-0.87%",
+      "as_of": "2026-12-15",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
       "value": "58033.11",
-      "change_pct": "-1.11%",
+      "change_pct": "-0.28%",
       "as_of": "2026-12-16",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "21957.06",
-      "change_pct": "-1.68%",
+      "value": "21956.81",
+      "change_pct": "-0.77%",
       "as_of": "2026-12-16",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "82.31",
-      "change_pct": "-1.03%",
+      "value": "83.86",
+      "change_pct": "+0.83%",
       "as_of": "2026-12-16",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3697.40",
-      "change_pct": "-1.09%",
+      "value": "3652.20",
+      "change_pct": "-2.30%",
       "as_of": "2026-12-16",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2234.18",
-      "change_pct": "+0.84%",
-      "as_of": "2026-12-16 10:29:39",
+      "value": "2219.49",
+      "change_pct": "+0.17%",
+      "as_of": "2026-12-16 16:44:15",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "844.32",
-      "change_pct": "+0.84%",
-      "as_of": "2026-12-16 10:29:41",
+      "value": "838.75",
+      "change_pct": "+0.17%",
+      "as_of": "2026-12-16 16:44:18",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.95",
-      "change_pct": "-0.03%",
-      "as_of": "2026-12-16 10:29:41",
+      "value": "84.27",
+      "change_pct": "+0.02%",
+      "as_of": "2026-12-16 16:44:17",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.39",
-      "change_pct": "+0.0040%",
-      "as_of": "2026-12-16 10:29:42",
+      "value": "12.42",
+      "change_pct": "+0.28%",
+      "as_of": "2026-12-16 16:44:20",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "bank-spb-ras-11m-2026",
-      "headline": "Чистая прибыль Банка Санкт-Петербург по РСБУ за 11 месяцев сократилась на 19,7%",
-      "context": "Прибыль банка за ноябрь составила 4,1 млрд рублей против 1,18 млрд рублей годом ранее.",
-      "category": "banks",
+      "id": "inflyacionnye-ozhidaniya-naseleniya-rosli-13-8",
+      "headline": "Инфляционные ожидания населения России в декабре выросли до 13,8%",
+      "context": "Наблюдаемая гражданами инфляция при этом снизилась с 15% до 14,4%.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25152"
+        }
+      ],
+      "published_at": "2026-12-16T15:38:00+03:00"
+    },
+    {
+      "id": "avo-zaprosila-proverku-sdelki-magnita",
+      "headline": "Ассоциация владельцев облигаций попросила Банк России оценить необходимость оферты миноритариям Магнита",
+      "context": "Обращение связано с анонсированной продажей 100% долей компании Магнит Альянс.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388132.php"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/finance/news/2026/12/16/1421200-pribil-banka"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321742"
         }
       ],
-      "published_at": "2026-12-16T09:17:00+03:00"
+      "published_at": "2026-12-16T13:53:00+03:00"
     },
     {
-      "id": "magnit-avo-tender-offer-cb",
-      "headline": "АВО попросила ЦБ проверить необходимость оферты миноритариям Магнита",
-      "context": "Запрос направлен в связи со сделкой по продаже 100% долей в Магнит Альянсе за 79,9 млрд рублей.",
+      "id": "prodlena-prodazha-doli-exxon-v-sakhaline-1",
+      "headline": "Президент продлил на год срок продажи невостребованной доли Exxon в Сахалине-1",
+      "context": "Указ регламентирует оценку и продажу доли американской компании в нефтегазовом проекте.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87792"
-        }
-      ],
-      "published_at": "2026-12-16T09:59:00+03:00"
-    },
-    {
-      "id": "delimobil-ceo-change",
-      "headline": "В компании Делимобиль сменился генеральный директор",
-      "context": "Генеральным директором назначен Леонид Марков, а основатель компании Винченцо Трани возглавит совет директоров.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397384"
-        },
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9186137"
+          "url": "https://www.kommersant.ru/doc/9186632"
         }
       ],
-      "published_at": "2026-12-16T09:49:00+03:00"
+      "published_at": "2026-12-16T16:29:00+03:00"
     },
     {
-      "id": "promomed-obesity-drugs-sales",
-      "headline": "Продажи препаратов Промомеда и Герофарма от ожирения выросли втрие",
-      "context": "За 10 месяцев 2026 года продажи семаглутида и тирзепатида в аптеках достигли 93,5 млрд рублей.",
+      "id": "prodlena-otmena-golosov-nedruzhestvennyh-akcionerov",
+      "headline": "В России продлили разрешение не учитывать голоса акционеров из недружественных стран",
+      "context": "Решение позволяет российским компаниям продолжать корпоративную деятельность при блокировке решения иностранными владельцами.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397382"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388162.php"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/16/1421367-golosa-aktsionerov-nedruzhestvennih"
         }
       ],
-      "published_at": "2026-12-16T09:40:00+03:00"
+      "published_at": "2026-12-16T15:53:00+03:00"
     },
     {
-      "id": "coal-industry-losses-2026",
-      "headline": "Убытки российской угольной отрасли в 2026 году достигнут 300 миллиардов рублей",
-      "context": "По оценке агентства НКР, ключевым фактором убыточности сектора остаются логистические издержки.",
+      "id": "mincifry-predlozhilo-sohranit-it-ipoteku-za-schet-regionov",
+      "headline": "Минцифры предложило сохранить льготную IT-ипотеку за счет региональных бюджетов",
+      "context": "Федеральное финансирование программы льготного кредитования прекратится с 1 января 2027 года.",
       "category": "macro",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397374"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388140.php"
-        }
-      ],
-      "published_at": "2026-12-16T09:16:00+03:00"
-    },
-    {
-      "id": "eurotrans-bankruptcy-claims",
-      "headline": "Кредиторы потребовали признать банкротами совладельцев компании Евротранс",
-      "context": "Требование на сумму почти 116 млн рублей предъявлено генеральному директору компании Олегу Алексеенкову.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321671"
-        }
-      ],
-      "published_at": "2026-12-15T20:23:00+03:00"
-    },
-    {
-      "id": "it-mortgage-regions-funding",
-      "headline": "Минцифры предложило региону сохранить программу IT-ипотеки за счет собственных бюджетов",
-      "context": "Федеральное финансирование льготной ипотечной программы для IT-специалистов прекратится с 1 января 2027 года.",
-      "category": "tech",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321690"
-        },
-        {
           "name": "@frank_media",
           "url": "https://t.me/frank_media/25148"
         }
       ],
-      "published_at": "2026-12-16T09:36:00+03:00"
+      "published_at": "2026-12-16T09:44:00+03:00"
+    },
+    {
+      "id": "delimobil-smenil-generalnogo-direktora",
+      "headline": "Пост генерального директора компании Делимобиль займет бывший топ-менеджер Аэрофлота",
+      "context": "Сервис каршеринга объявил о кадровых изменениях в высшем руководстве.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321731"
+        }
+      ],
+      "published_at": "2026-12-16T11:42:00+03:00"
+    },
+    {
+      "id": "t-bank-zapustil-qr-oplatu-v-semi-stranah",
+      "headline": "Т-банк запустил оплату товаров по QR-коду в семи зарубежных странах",
+      "context": "Сервис начал работать без комиссии в Китае, Индии, Таиланде и ряде других государств.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25150"
+        }
+      ],
+      "published_at": "2026-12-16T11:21:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "moex-traders-key-rate-expectation",
-      "headline": "Участники торгов на Мосбирже закладывают сохранение ключевой ставки ЦБ на уровне 14%",
-      "context": "Оценка спроса формируется накануне заседания Совета директоров Банка России 18 декабря.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387971.php"
-        }
-      ],
-      "published_at": "2026-12-15T18:25:00+03:00"
-    },
-    {
-      "id": "mgkl-default-bonds",
-      "headline": "Компания МГКЛ допустила дефолт по облигационным выплатам серии 001Р-07",
-      "context": "Эмитент не исполнил обязательства по погашению выпуска облигаций перед инвесторами.",
+      "id": "mgkl-dopustil-defolt-po-obligaciyam",
+      "headline": "Компания МГКЛ допустила дефолт по купонным выплатам облигаций серии 001Р-07",
+      "context": "Эмитент не исполнил обязательства по выплате дохода по выпуску ценных бумаг.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -234,61 +199,12 @@
       "published_at": "2026-12-15T17:49:00+03:00"
     },
     {
-      "id": "samolet-alfa-bank-funding",
-      "headline": "Альфа-Банк выделяет группе Самолет 9,1 миллиарда рублей на завершение объектов",
-      "context": "Финансирование предназначено для достройки шести проектов многоквартирных домов в Московском регионе.",
+      "id": "cherkizovo-kupila-ostankino",
+      "headline": "Группа Черкизово закрыла сделку по покупке производителя мясной продукции Останкино",
+      "context": "В состав активов компании вошли бренды Папа может и Останкино.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25133"
-        },
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397307"
-        }
-      ],
-      "published_at": "2026-12-15T11:52:00+03:00"
-    },
-    {
-      "id": "rosneft-board-development-program",
-      "headline": "Совет директоров Роснефти рассмотрит актуализированную программу развития 18 декабря",
-      "context": "В повестку дня заседания совета директоров компании также внесен вопрос о совершении сделок.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387936.php"
-        }
-      ],
-      "published_at": "2026-12-15T17:25:00+03:00"
-    },
-    {
-      "id": "lukoil-dks-pyakyakhinskoye",
-      "headline": "ЛУКОЙЛ ввел компрессорную станцию на 9,6 млн кубометров газа на Пякяхинском месторождении",
-      "context": "Ввод объекта в эксплуатацию позволит компании выдерживать плановые показатели по добыче газа.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387935.php"
-        }
-      ],
-      "published_at": "2026-12-15T17:21:00+03:00"
-    },
-    {
-      "id": "cherkizovo-buys-ostankino",
-      "headline": "Группа Черкизово закрыла сделку по приобретению производителя продукции Останкино",
-      "context": "В состав приобретаемых активов АО УК ОМПК вошли бренды Останкино и Папа может.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
       "sources": [
         {
           "name": "@mozgovikresearch",
@@ -298,26 +214,56 @@
       "published_at": "2026-12-15T11:19:00+03:00"
     },
     {
-      "id": "sovcomflot-strategy-2030",
-      "headline": "Совет директоров Совкомфлота рассмотрит обновленную стратегию развития до 2030 года",
-      "context": "Заседание совета директоров судовладельческой компании было назначено на 16 декабря.",
+      "id": "alfa-bank-выделит-финансирование-samoletu",
+      "headline": "Альфа-банк предоставит группе Самолет 9,1 млрд рублей на завершение строительства объектов",
+      "context": "Кредитные средства направят на достройку шести проектов многоквартирных домов.",
       "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/397307"
+        }
+      ],
+      "published_at": "2026-12-15T18:02:00+03:00"
+    },
+    {
+      "id": "bank-dom-rf-sekyuritiziroval-ipoteku",
+      "headline": "Банк Дом.РФ секьюритизировал портфель ипотечных кредитов на 200 млрд рублей",
+      "context": "Финансовая организация провела размещение ипотечных облигаций.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387951.php"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/15/1421079-bank-domrf"
         }
       ],
-      "published_at": "2026-12-15T17:46:00+03:00"
+      "published_at": "2026-12-15T18:32:00+03:00"
     },
     {
-      "id": "prebankruptcy-sanction-law",
-      "headline": "Госдума приняла закон о запуске добанкротной санации бизнеса с января 2027 года",
-      "context": "Законопроект переносит срок вступления в силу специального правового режима реструктуризации с июля на январь.",
+      "id": "cb-ponizil-kurs-dollara",
+      "headline": "Банк России установил официальный курс доллара США на 16 декабря на уровне 83,36 рубля",
+      "context": "Регулятор понизил официальную котировку американской валюты.",
       "category": "macro",
       "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/15/1421052-kurs-dollara"
+        }
+      ],
+      "published_at": "2026-12-15T17:30:00+03:00"
+    },
+    {
+      "id": "gosduma-uskorila-dobankrotnuyu-sanaciyu",
+      "headline": "Госдума приняла закон о переносе запуска добанкротной санации бизнеса на январь 2027 года",
+      "context": "Документ вводит режим добровольной реструктуризации долгов до начала процедуры банкротства.",
+      "category": "cb_policy",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
@@ -328,28 +274,24 @@
       "published_at": "2026-12-15T16:16:00+03:00"
     },
     {
-      "id": "bank-dom-rf-securitization-2026",
-      "headline": "Банк ДОМ.РФ секьюритизировал ипотечные кредиты на 200,5 миллиарда рублей за год",
-      "context": "Показатель 2026 года почти в четыре раза превысил прежний рекорд банка, зафиксированный в 2022 году.",
-      "category": "banks",
-      "investment_relevant": true,
+      "id": "gokompanii-budut-depremirovat-za-dolg-msp",
+      "headline": "Топ-менеджеров госкомпаний будут лишать 10% премии за просрочку платежей перед МСП",
+      "context": "Депремирование включено в методические рекомендации по оценке KPI руководителей.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1387952.php"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/15/1421079-bank-domrf"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25123"
         }
       ],
-      "published_at": "2026-12-15T17:47:00+03:00"
+      "published_at": "2026-12-15T10:02:00+03:00"
     },
     {
-      "id": "frank-rg-investments-share",
-      "headline": "Доля инвестиций в структуре сбережений россиян достигла 24,4 процента",
-      "context": "Объем инвестиционного портфеля населения по оценке Frank RG составил 29,1 триллиона рублей.",
+      "id": "dolya-investiciy-v-sberezheniyah-rosla",
+      "headline": "Доля инвестиций в структуре сбережений граждан России достигла 24,4%",
+      "context": "Объем инвестиционного портфеля населения вырос до 29,1 трлн рублей в первом полугодии 2026 года.",
       "category": "markets",
       "investment_relevant": false,
       "importance": 3,
