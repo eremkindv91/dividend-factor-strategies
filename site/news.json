@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:51:03+03:00",
+  "generated_at": "2026-12-17T14:17:08+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские и японский фондовые индексы закрылись ростом, цены на золото поднялись, а нефть марки Brent показала незначительное снижение.",
+  "external_backdrop": "Американские индексы S&P 500 и Nikkei 225 выросли, золото подорожало, а Hang Seng и нефть Brent снизились.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -34,69 +34,133 @@
     },
     {
       "name": "Brent",
-      "value": "86.08",
-      "change_pct": "-0.12%",
+      "value": "86.05",
+      "change_pct": "-0.15%",
       "as_of": "2026-12-17",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3694.60",
-      "change_pct": "+1.53%",
+      "value": "3697.70",
+      "change_pct": "+1.62%",
       "as_of": "2026-12-17",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2226.84",
-      "change_pct": "-0.16%",
-      "as_of": "2026-12-17 11:50:59",
+      "value": "2228.29",
+      "change_pct": "-0.09%",
+      "as_of": "2026-12-17 14:17:05",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "837.87",
-      "change_pct": "-0.16%",
-      "as_of": "2026-12-17 11:51:00",
+      "value": "838.42",
+      "change_pct": "-0.09%",
+      "as_of": "2026-12-17 14:17:06",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "84.08",
-      "change_pct": "-0.03%",
-      "as_of": "2026-12-17 11:51:01",
+      "value": "84.17",
+      "change_pct": "+0.01%",
+      "as_of": "2026-12-17 14:17:05",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
       "value": "12.40",
-      "change_pct": "-0.19%",
-      "as_of": "2026-12-17 11:51:02",
+      "change_pct": "-0.22%",
+      "as_of": "2026-12-17 14:17:08",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "inflation-weekly-acceleration",
-      "headline": "Годовая инфляция в РФ ускорилась до 7,74% на неделе с 8 по 14 декабря",
-      "context": "По данным Минэкономразвития и Росстата, недельный рост цен составил 0,25% против 0,31% неделей ранее.",
+      "id": "eu-approves-22nd-sanctions-package-against-russia",
+      "headline": "Евросоюз утвердил 22-й пакет санкций против России с ограничениями для 63 банков и металлургов",
+      "context": "Совет ЕС включил в санкционные списки 163 физических и юридических лица, а также запретил операции с 63 российскими банками, Северсталью и ММК.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25168"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9187369"
+        }
+      ],
+      "published_at": "2026-12-17T13:41:00+03:00"
+    },
+    {
+      "id": "discount-on-urals-crude-reached-maximum-since-2023",
+      "headline": "Дисконт на российскую нефть Urals в портах Балтики и Черного моря достиг максимума с марта 2023 года",
+      "context": "В декабре скидка на сорт Urals в Приморске к North Sea Dated увеличилась до 31,57 доллара за баррель, а в Новороссийске превысила 35 долларов.",
       "category": "macro",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25154"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87819"
         }
       ],
-      "published_at": "2026-12-16T19:29:00+03:00"
+      "published_at": "2026-12-17T10:03:00+03:00"
     },
     {
-      "id": "prosecutor-joint-tax-liability-beneficiaries",
-      "headline": "Генпрокуратура предложила ввести солидарную ответственность бенефициаров по налоговым долгам компаний",
-      "context": "Норма призвана заблокировать прекращение налоговых выплат в случаях изъятия активов в пользу государства.",
-      "category": "macro",
+      "id": "khusnullin-warned-about-developer-bankruptcy-risks",
+      "headline": "Марат Хуснуллин предупредил о риске банкротства некоторых застройщиков из-за падения спроса на новостройки",
+      "context": "Падение спроса в ряде регионов составило от 20% до 80%, а при стоимости рыночного финансирования выше доходности в 15% проекты становятся нерентабельными.",
+      "category": "corporate",
       "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87828"
+        }
+      ],
+      "published_at": "2026-12-17T14:15:00+03:00"
+    },
+    {
+      "id": "severstal-completed-investment-project-in-kolpino",
+      "headline": "Северсталь завершила инвестиционный проект в Колпино стоимостью 14 миллиардов рублей",
+      "context": "Компания рассчитывает, что после модернизации агрегатов выпуск толстого листа превысит 1 миллион тонн в год.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87827"
+        }
+      ],
+      "published_at": "2026-12-17T14:01:00+03:00"
+    },
+    {
+      "id": "saratov-water-supply-concessions-technical-default",
+      "headline": "Компания Концессии водоснабжения-Саратов допустила технический дефолт по погашению части номинала облигаций",
+      "context": "Технический дефолт зафиксирован по выплате части номинальной стоимости облигаций серии БО-01.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1388801.php"
+        }
+      ],
+      "published_at": "2026-12-17T13:26:00+03:00"
+    },
+    {
+      "id": "genproc-proposes-joint-tax-liability-for-beneficiaries",
+      "headline": "Генпрокуратура предложила ввести солидарную ответственность бенефициаров за налоговые долги компаний",
+      "context": "Законопроект доработан совместно с ФНС и распространяется на контролирующих лиц, включая бывших и действующих бенефициаров.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
@@ -107,124 +171,63 @@
       "published_at": "2026-12-17T11:17:00+03:00"
     },
     {
-      "id": "moex-corporate-bond-index-futures",
-      "headline": "Московская биржа запустит торги фьючерсом на индекс корпоративных облигаций 22 декабря",
-      "context": "Расчетный контракт с кодом RCBI станет доступен инвесторам на срочном рынке площадки.",
+      "id": "iis-inflows-reached-record-in-november",
+      "headline": "Приток средств на индивидуальные инвестиционные счета в ноябре достиг рекордных 70 миллиардов рублей",
+      "context": "Объем поступивших средств за один месяц показал исторический максимума за время наблюдения.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388705.php"
-        },
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397554"
-        }
-      ],
-      "published_at": "2026-12-17T11:06:00+03:00"
-    },
-    {
-      "id": "moex-record-iis-inflows-november",
-      "headline": "Приток средств частных инвесторов на ИИС в ноябре достиг рекордных 70 млрд рублей",
-      "context": "По данным Московской биржи, за месяц граждане открыли свыше 113,5 тысячи индивидуальных инвестиционных счетов.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388693.php"
-        },
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/321907"
         }
       ],
-      "published_at": "2026-12-17T10:46:00+03:00"
+      "published_at": "2026-12-17T11:12:00+03:00"
     },
     {
-      "id": "argus-urals-discount-widens",
-      "headline": "Дисконт на российскую нефть Urals в портах Балтики и Черного моря вырос до максимума",
-      "context": "Скидка на Urals в Приморске составила $31,57 за баррель, а при поставках в Индию расширилась до $6,36 за баррель.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87819"
-        }
-      ],
-      "published_at": "2026-12-17T10:03:00+03:00"
-    },
-    {
-      "id": "duma-rejects-stricter-borrower-income-verification",
-      "headline": "Комитет Госдумы отклонил требование о проверке доходов заемщиков исключительно через государственные системы",
-      "context": "Депутаты указали на риск удорожания кредитов для клиентов и предложили сохранить возможность использования документов от заемщиков.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321871"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25162"
-        }
-      ],
-      "published_at": "2026-12-17T08:53:00+03:00"
-    },
-    {
-      "id": "rnpk-aviation-reinsurance-rules",
-      "headline": "РНПК планирует ужесточить условия перестрахования рисков атак БПЛА для авиакомпаний",
-      "context": "Перестраховщик объясняет инициативу кратным ростом убытков и предлагает стандартизированные договоры с тарифом 1% от страховой суммы.",
+      "id": "frii-postpones-dividend-fund-ipo",
+      "headline": "ФРИИ отложил первичное публичное размещение активов дивидендного фонда из-за высокой ключевой ставки",
+      "context": "Глава фонда сообщил, что возвращение к идее листинга возможно при снижении ключевой ставки Банка России до 12%.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/321853"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25161"
+          "url": "https://frankmedia.ru/321892"
         }
       ],
-      "published_at": "2026-12-17T08:08:00+03:00"
+      "published_at": "2026-12-17T09:46:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "cb-inflation-expectations-december",
-      "headline": "Инфляционные ожидания населения России в декабре выросли до 13,8%",
-      "context": "По данным Банка России и опроса «инФОМ», оценка наблюдаемой гражданами инфляции при этом снизилась до 14,4%.",
+      "id": "cbr-inflation-expectations-increased-in-december",
+      "headline": "Инфляционные ожидания населения России на год выросли в декабре до 13,8%",
+      "context": "По данным опроса «инФОМ», годовые инфляционные ожидания граждан увеличились с 13,5% в ноябре до 13,8% в декабре.",
       "category": "cb_policy",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321771"
-        },
-        {
           "name": "@frank_media",
           "url": "https://t.me/frank_media/25152"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321771"
         }
       ],
-      "published_at": "2026-12-16T15:33:00+03:00"
+      "published_at": "2026-12-16T15:38:00+03:00"
     },
     {
-      "id": "avo-magnit-tender-offer-request",
+      "id": "avo-requests-cbr-review-magnit-tender-offer",
       "headline": "Ассоциация владельцев облигаций попросила ЦБ проверить необходимость оферты миноритариям Магнита",
-      "context": "Обращение связано со сделкой по продаже 100% долей компании «Магнит Альянс», владеющей 29,7% акций ритейлера.",
+      "context": "Обращение связано с объявленной сделкой по продаже 100% долей в «Магнит Альянс», владеющей 29,7% акций ритейлера.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
@@ -234,27 +237,87 @@
       "published_at": "2026-12-16T13:53:00+03:00"
     },
     {
-      "id": "rzd-freight-loading-decline-2026",
-      "headline": "РЖД прогнозируют падение объема погрузки по итогам декабря и всего 2026 года",
-      "context": "Снижение показателей в компании объясняют ограничением доступных экспортных направлений Северо-Западом и Востоком.",
+      "id": "t-technologies-plan-share-buyback-in-2027",
+      "headline": "Т-Технологии планируют выкупить до 5 процентов собственных акций в 2027 году",
+      "context": "Компания выйдет с программой выкупа собственных бумаг на открытый рынок в течение следующего года.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/386854"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25144"
         }
       ],
-      "published_at": "2026-12-16T18:00:00+03:00"
+      "published_at": "2026-12-16T07:04:00+03:00"
     },
     {
-      "id": "russia-zero-grain-export-duties-extension",
-      "headline": "Правительство планирует продлить нулевые пошлины на экспорт зерновых на первый квартал 2027 года",
-      "context": "Льготный режим экспорта пшеницы, ячменя и кукурузы изначально действовал до 31 декабря 2026 года.",
-      "category": "macro",
+      "id": "moex-downgrades-segezha-listing-level",
+      "headline": "Московская биржа понизит уровень листинга акций компании Сегежа с 17 декабря",
+      "context": "Ценные бумаги лесопромышленного холдинга будут переведены на более низкий уровень списка ценных бумаг.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25144"
+        }
+      ],
+      "published_at": "2026-12-16T07:04:00+03:00"
+    },
+    {
+      "id": "creditors-filed-bankruptcy-against-evrotrans-owners",
+      "headline": "Кредиторы потребовали признать банкротами совладельцев компании Евротранс",
+      "context": "В суд поступили исковые заявления о признании несостоятельными участников владения топливного оператора.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25144"
+        }
+      ],
+      "published_at": "2026-12-16T07:04:00+03:00"
+    },
+    {
+      "id": "us-crude-oil-inventories-decreased-unexpectedly",
+      "headline": "Коммерческие запасы нефти в США снизились на 2,07 миллиона баррелей за неделю",
+      "context": "Управление энергетической информации Минэнерго США зафиксировало снижение запасов сырья вопреки прогнозу роста.",
+      "category": "markets",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/386864"
+        }
+      ],
+      "published_at": "2026-12-16T18:50:00+03:00"
+    },
+    {
+      "id": "cbr-set-official-currency-exchange-rates",
+      "headline": "Банк России повысил официальный курс доллара США на 17 декабря",
+      "context": "Регулятор опубликует обновленные значения курсов иностранных валют к российскому рублю.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321789"
+        }
+      ],
+      "published_at": "2026-12-16T18:08:00+03:00"
+    },
+    {
+      "id": "russia-plans-to-extend-zero-grain-export-duties",
+      "headline": "Нулевые пошлины на экспорт зерна из России планируют продлить на первый квартал 2027 года",
+      "context": "Меры по освобождению от пошлин экспорта пшеницы, ячменя и кукурузы планируется распространить на начало следующего года.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 3,
       "sources": [
         {
           "name": "@interfax_news",
@@ -264,55 +327,13 @@
       "published_at": "2026-12-16T18:00:00+03:00"
     },
     {
-      "id": "t-bank-qr-payment-seven-countries",
-      "headline": "Т-банк запустил сервис оплаты по QR-кодам в семи иностранных государствах",
-      "context": "Транзакции доступны пользователям приложения банка без комиссии с автоматической конвертацией рублей в местную валюту.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321703"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25150"
-        }
-      ],
-      "published_at": "2026-12-16T11:21:00+03:00"
-    },
-    {
-      "id": "marketplaces-foreign-goods-labeling",
-      "headline": "Маркетплейсы обяжут маркировать ввозимые из-за рубежа товары в системе Честный знак",
-      "context": "Требования распространятся на ввоз через таможенные склады с 2028 года и на индивидуальные зарубежные посылки с 2029 года.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321693"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25149"
-        }
-      ],
-      "published_at": "2026-12-16T09:51:00+03:00"
-    },
-    {
-      "id": "mintsifry-it-mortgage-regional-funding",
-      "headline": "Минцифры предложило перевести финансирование IT-ипотеки на региональные бюджеты с 2027 года",
-      "context": "Инициатива направлена регионам после решения о досрочном прекращении федерального финансирования льготной программы.",
+      "id": "digital-ministry-proposes-regional-it-mortgage-support",
+      "headline": "Минцифры предложило регионам сохранить IT-ипотеку после прекращения федерального финансирования",
+      "context": "Федеральное субсидирование программы завершается с 1 января 2027 года.",
       "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
+      "investment_relevant": false,
+      "importance": 3,
       "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321690"
-        },
         {
           "name": "@frank_media",
           "url": "https://t.me/frank_media/25148"
@@ -321,12 +342,12 @@
       "published_at": "2026-12-16T09:44:00+03:00"
     },
     {
-      "id": "arb-tax-service-data-exchange-delay",
-      "headline": "Ассоциация российских банков попросила Минфин отложить переход на новую систему обмена с ФНС",
-      "context": "Кредитные организации предупредили о рисках повторного списания налоговых долгов и ошибочной блокировки счетов.",
+      "id": "banks-warn-of-tax-double-deduction-risks",
+      "headline": "Ассоциация российских банков предупредила о рисках повторного списания налогов при переходе на новую систему ФНС",
+      "context": "Из-за задержек внедрения нового ПО в небольших банках АРБ попросила Минфин отложить переход на шесть месяцев.",
       "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
+      "investment_relevant": false,
+      "importance": 3,
       "sources": [
         {
           "name": "@frank_media",
@@ -334,55 +355,6 @@
         }
       ],
       "published_at": "2026-12-16T09:02:00+03:00"
-    },
-    {
-      "id": "cb-official-exchange-rates-dec-17",
-      "headline": "Банк России повысил официальный курс доллара США на 17 декабря",
-      "context": "Согласно данным регулятора, официальные курсы трех основных иностранных валют продемонстрировали умеренный рост.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321789"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/finance/news/2026/12/16/1421439-kurs-valyut"
-        }
-      ],
-      "published_at": "2026-12-16T18:08:00+03:00"
-    },
-    {
-      "id": "cb-ai-financial-product-memos",
-      "headline": "Банк России рекомендовал финансовым организациям внедрить ИИ-сервис стандартизированных памяток",
-      "context": "Регулятор предложил использовать систему формирования описаний продуктов по единой методологии с января 2027 года.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/386861"
-        }
-      ],
-      "published_at": "2026-12-16T18:31:00+03:00"
-    },
-    {
-      "id": "nspk-fines-banks-sbp-fraud",
-      "headline": "НСПК введет штрафы для банков за высокий уровень мошеннических операций в СБП",
-      "context": "Правило вступит в силу с января 2027 года, а размер взысканий составит от 50 до 500 тысяч рублей за обслуживаемую торговую точку.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25145"
-        }
-      ],
-      "published_at": "2026-12-16T08:08:00+03:00"
     }
   ],
   "today_agenda": [],
