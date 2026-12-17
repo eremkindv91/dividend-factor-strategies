@@ -1,219 +1,200 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:17:08+03:00",
+  "generated_at": "2026-12-17T22:42:02+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы S&P 500 и Nikkei 225 выросли, золото подорожало, а Hang Seng и нефть Brent снизились.",
+  "external_backdrop": "Американские фондовые индексы, золото и нефть марки Brent выросли, азиатские рынки и российские рублевые индикаторы снизились.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "6974.08",
-      "change_pct": "+1.17%",
-      "as_of": "2026-12-16",
+      "value": "7177.29",
+      "change_pct": "+2.91%",
+      "as_of": "2026-12-17",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "23448.50",
-      "change_pct": "+1.48%",
-      "as_of": "2026-12-16",
+      "value": "24366.31",
+      "change_pct": "+3.91%",
+      "as_of": "2026-12-17",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "59765.96",
-      "change_pct": "+2.99%",
-      "as_of": "2026-12-17",
+      "value": "58033.11",
+      "change_pct": "-0.28%",
+      "as_of": "2026-12-16",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "21872.67",
-      "change_pct": "-0.38%",
-      "as_of": "2026-12-17",
+      "value": "21956.81",
+      "change_pct": "-0.77%",
+      "as_of": "2026-12-16",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "86.05",
-      "change_pct": "-0.15%",
+      "value": "87.51",
+      "change_pct": "+1.54%",
       "as_of": "2026-12-17",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3697.70",
-      "change_pct": "+1.62%",
+      "value": "3726.40",
+      "change_pct": "+2.41%",
       "as_of": "2026-12-17",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2228.29",
-      "change_pct": "-0.09%",
-      "as_of": "2026-12-17 14:17:05",
+      "value": "2198.37",
+      "change_pct": "-1.43%",
+      "as_of": "2026-12-17 22:41:59",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "838.42",
-      "change_pct": "-0.09%",
-      "as_of": "2026-12-17 14:17:06",
+      "value": "831.52",
+      "change_pct": "-0.91%",
+      "as_of": "2026-12-17 22:42:00",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "84.17",
-      "change_pct": "+0.01%",
-      "as_of": "2026-12-17 14:17:05",
+      "value": "84.05",
+      "change_pct": "-0.31%",
+      "as_of": "2026-12-17 22:42:01",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.40",
-      "change_pct": "-0.22%",
-      "as_of": "2026-12-17 14:17:08",
+      "value": "12.39",
+      "change_pct": "-0.29%",
+      "as_of": "2026-12-17 19:15:01",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "eu-approves-22nd-sanctions-package-against-russia",
-      "headline": "Евросоюз утвердил 22-й пакет санкций против России с ограничениями для 63 банков и металлургов",
-      "context": "Совет ЕС включил в санкционные списки 163 физических и юридических лица, а также запретил операции с 63 российскими банками, Северсталью и ММК.",
+      "id": "eu-22nd-sanctions-package",
+      "headline": "Евросоюз утвердил 22-й пакет санкций против России с ограничениями для финансовых организаций",
+      "context": "Ограничения затронули 163 позиции, а также финансовый, энергетический и промышленный секторы.",
       "category": "geopolitics",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25168"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9187966"
         },
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9187369"
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1136345"
         }
       ],
-      "published_at": "2026-12-17T13:41:00+03:00"
+      "published_at": "2026-12-17T22:00:00+03:00"
     },
     {
-      "id": "discount-on-urals-crude-reached-maximum-since-2023",
-      "headline": "Дисконт на российскую нефть Urals в портах Балтики и Черного моря достиг максимума с марта 2023 года",
-      "context": "В декабре скидка на сорт Urals в Приморске к North Sea Dated увеличилась до 31,57 доллара за баррель, а в Новороссийске превысила 35 долларов.",
-      "category": "macro",
+      "id": "raiffeisen-sale-softened",
+      "headline": "Российские власти смягчили позицию по продаже местного бизнеса группы Raiffeisen Bank International",
+      "context": "Решение связано со снижением зависимости российской экономики от расчетов в долларах и евро.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87819"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25172"
         }
       ],
-      "published_at": "2026-12-17T10:03:00+03:00"
+      "published_at": "2026-12-17T14:39:00+03:00"
     },
     {
-      "id": "khusnullin-warned-about-developer-bankruptcy-risks",
-      "headline": "Марат Хуснуллин предупредил о риске банкротства некоторых застройщиков из-за падения спроса на новостройки",
-      "context": "Падение спроса в ряде регионов составило от 20% до 80%, а при стоимости рыночного финансирования выше доходности в 15% проекты становятся нерентабельными.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87828"
-        }
-      ],
-      "published_at": "2026-12-17T14:15:00+03:00"
-    },
-    {
-      "id": "severstal-completed-investment-project-in-kolpino",
-      "headline": "Северсталь завершила инвестиционный проект в Колпино стоимостью 14 миллиардов рублей",
-      "context": "Компания рассчитывает, что после модернизации агрегатов выпуск толстого листа превысит 1 миллион тонн в год.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87827"
-        }
-      ],
-      "published_at": "2026-12-17T14:01:00+03:00"
-    },
-    {
-      "id": "saratov-water-supply-concessions-technical-default",
-      "headline": "Компания Концессии водоснабжения-Саратов допустила технический дефолт по погашению части номинала облигаций",
-      "context": "Технический дефолт зафиксирован по выплате части номинальной стоимости облигаций серии БО-01.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1388801.php"
-        }
-      ],
-      "published_at": "2026-12-17T13:26:00+03:00"
-    },
-    {
-      "id": "genproc-proposes-joint-tax-liability-for-beneficiaries",
-      "headline": "Генпрокуратура предложила ввести солидарную ответственность бенефициаров за налоговые долги компаний",
-      "context": "Законопроект доработан совместно с ФНС и распространяется на контролирующих лиц, включая бывших и действующих бенефициаров.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87823"
-        }
-      ],
-      "published_at": "2026-12-17T11:17:00+03:00"
-    },
-    {
-      "id": "iis-inflows-reached-record-in-november",
-      "headline": "Приток средств на индивидуальные инвестиционные счета в ноябре достиг рекордных 70 миллиардов рублей",
-      "context": "Объем поступивших средств за один месяц показал исторический максимума за время наблюдения.",
+      "id": "cbr-digital-rights-exchange",
+      "headline": "Банк России заявил о возможности допуска инвесторов к покупке цифровых прав на бирже",
+      "context": "Центробанк сообщил о формировании условий для торговли цифровыми правами на биржевых площадках.",
       "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321907"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1389020.php"
         }
       ],
-      "published_at": "2026-12-17T11:12:00+03:00"
+      "published_at": "2026-12-17T19:19:00+03:00"
     },
     {
-      "id": "frii-postpones-dividend-fund-ipo",
-      "headline": "ФРИИ отложил первичное публичное размещение активов дивидендного фонда из-за высокой ключевой ставки",
-      "context": "Глава фонда сообщил, что возвращение к идее листинга возможно при снижении ключевой ставки Банка России до 12%.",
+      "id": "banks-rates-before-cbr-meeting",
+      "headline": "Крупные российские банки скорректировали ставки по вкладам и ипотеке перед заседанием Банка России",
+      "context": "Финансовые организации повысили доходность депозитов и изменили параметры кредитных продуктов.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25179"
+        }
+      ],
+      "published_at": "2026-12-17T18:31:00+03:00"
+    },
+    {
+      "id": "bspb-rsbu-earnings-nov",
+      "headline": "Чистая прибыль Банка Санкт-Петербург по РСБУ за ноябрь составила 4,15 миллиарда рублей",
+      "context": "За 11 месяцев 2026 года чистая прибыль кредитной организации достигнла 29,75 миллиарда рублей.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@mozgovikresearch",
+          "url": "https://t.me/mozgovikresearch/4094"
+        }
+      ],
+      "published_at": "2026-12-17T15:41:00+03:00"
+    },
+    {
+      "id": "illegal-crypto-mining-penalty",
+      "headline": "Комитет Госдумы одобрил законопроект об уголовной ответственности за нелегальный майнинг криптовалют",
+      "context": "Уголовное наказание предлагается вводить при доходе или ущербе от незарегистрированной деятельности свыше 3,5 млн рублей.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25173"
+        }
+      ],
+      "published_at": "2026-12-17T14:59:00+03:00"
+    },
+    {
+      "id": "en-plus-ceo-extension",
+      "headline": "ЭН+ Групп продлила полномочия генерального директора Владимира Колмогорова до конца 2027 года",
+      "context": "Решение о продлении контракта действующего руководителя приняно советом директоров компании.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/321892"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1389018.php"
         }
       ],
-      "published_at": "2026-12-17T09:46:00+03:00"
+      "published_at": "2026-12-17T19:08:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "cbr-inflation-expectations-increased-in-december",
-      "headline": "Инфляционные ожидания населения России на год выросли в декабре до 13,8%",
-      "context": "По данным опроса «инФОМ», годовые инфляционные ожидания граждан увеличились с 13,5% в ноябре до 13,8% в декабре.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "cbr-inflation-expectations-dec",
+      "headline": "Инфляционные ожидания населения России на ближайший год выросли в декабре до 13,8%",
+      "context": "По данным опроса инФОМ для ЦБ, наблюдаемая гражданами инфляция при этом снизилась до 14,4%.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25152"
-        },
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/321771"
@@ -222,12 +203,12 @@
       "published_at": "2026-12-16T15:38:00+03:00"
     },
     {
-      "id": "avo-requests-cbr-review-magnit-tender-offer",
-      "headline": "Ассоциация владельцев облигаций попросила ЦБ проверить необходимость оферты миноритариям Магнита",
-      "context": "Обращение связано с объявленной сделкой по продаже 100% долей в «Магнит Альянс», владеющей 29,7% акций ритейлера.",
+      "id": "avo-magnit-tender-offer-request",
+      "headline": "Ассоциация владельцев облигаций просит ЦБ проверить необходимость оферты миноритариям Магнита",
+      "context": "Обращение связано с объявленной сделкой по купле-продаже 100% долей в компании Магнит Альянс.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
@@ -237,117 +218,42 @@
       "published_at": "2026-12-16T13:53:00+03:00"
     },
     {
-      "id": "t-technologies-plan-share-buyback-in-2027",
-      "headline": "Т-Технологии планируют выкупить до 5 процентов собственных акций в 2027 году",
-      "context": "Компания выйдет с программой выкупа собственных бумаг на открытый рынок в течение следующего года.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25144"
-        }
-      ],
-      "published_at": "2026-12-16T07:04:00+03:00"
-    },
-    {
-      "id": "moex-downgrades-segezha-listing-level",
-      "headline": "Московская биржа понизит уровень листинга акций компании Сегежа с 17 декабря",
-      "context": "Ценные бумаги лесопромышленного холдинга будут переведены на более низкий уровень списка ценных бумаг.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25144"
-        }
-      ],
-      "published_at": "2026-12-16T07:04:00+03:00"
-    },
-    {
-      "id": "creditors-filed-bankruptcy-against-evrotrans-owners",
-      "headline": "Кредиторы потребовали признать банкротами совладельцев компании Евротранс",
-      "context": "В суд поступили исковые заявления о признании несостоятельными участников владения топливного оператора.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25144"
-        }
-      ],
-      "published_at": "2026-12-16T07:04:00+03:00"
-    },
-    {
-      "id": "us-crude-oil-inventories-decreased-unexpectedly",
-      "headline": "Коммерческие запасы нефти в США снизились на 2,07 миллиона баррелей за неделю",
-      "context": "Управление энергетической информации Минэнерго США зафиксировало снижение запасов сырья вопреки прогнозу роста.",
-      "category": "markets",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/386864"
-        }
-      ],
-      "published_at": "2026-12-16T18:50:00+03:00"
-    },
-    {
-      "id": "cbr-set-official-currency-exchange-rates",
-      "headline": "Банк России повысил официальный курс доллара США на 17 декабря",
-      "context": "Регулятор опубликует обновленные значения курсов иностранных валют к российскому рублю.",
+      "id": "minenergo-hydro-power-investment",
+      "headline": "Минэнерго разработало трехэтапную модель возврата инвестиций в строительство гидроэлектростанций",
+      "context": "Предложение министерства нацелено на создание механизмов окупаемости новых проектов ГЭС.",
       "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2026/12/16/1421422-trehetapnuyu-model"
+        }
+      ],
+      "published_at": "2026-12-16T17:46:00+03:00"
+    },
+    {
+      "id": "delimobil-ceo-change",
+      "headline": "Винченцо Трани покинул пост генерального директора компании Каршеринг Руссия",
+      "context": "Трани перешел на должность председателя совета директоров, а новым гендиректором назначен Леонид Марков.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/321789"
+          "url": "https://frankmedia.ru/321731"
         }
       ],
-      "published_at": "2026-12-16T18:08:00+03:00"
+      "published_at": "2026-12-16T11:42:00+03:00"
     },
     {
-      "id": "russia-plans-to-extend-zero-grain-export-duties",
-      "headline": "Нулевые пошлины на экспорт зерна из России планируют продлить на первый квартал 2027 года",
-      "context": "Меры по освобождению от пошлин экспорта пшеницы, ячменя и кукурузы планируется распространить на начало следующего года.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/386853"
-        }
-      ],
-      "published_at": "2026-12-16T18:00:00+03:00"
-    },
-    {
-      "id": "digital-ministry-proposes-regional-it-mortgage-support",
-      "headline": "Минцифры предложило регионам сохранить IT-ипотеку после прекращения федерального финансирования",
-      "context": "Федеральное субсидирование программы завершается с 1 января 2027 года.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25148"
-        }
-      ],
-      "published_at": "2026-12-16T09:44:00+03:00"
-    },
-    {
-      "id": "banks-warn-of-tax-double-deduction-risks",
-      "headline": "Ассоциация российских банков предупредила о рисках повторного списания налогов при переходе на новую систему ФНС",
-      "context": "Из-за задержек внедрения нового ПО в небольших банках АРБ попросила Минфин отложить переход на шесть месяцев.",
+      "id": "arb-tax-deduction-risks",
+      "headline": "Банковская ассоциация предупредила Минфин о рисках сбоев при переходе на обмен данными с ФНС",
+      "context": "Кредитные организации попросили отсрочить на полгода переход на новую систему получения документов из реестра налоговой.",
       "category": "banks",
       "investment_relevant": false,
-      "importance": 3,
+      "importance": 4,
       "sources": [
         {
           "name": "@frank_media",
@@ -355,13 +261,88 @@
         }
       ],
       "published_at": "2026-12-16T09:02:00+03:00"
+    },
+    {
+      "id": "nspk-sbp-fraud-penalties",
+      "headline": "НСПК введет штрафы для банков за высокий уровень мошеннических операций в СБП",
+      "context": "Санкции в размере от 50 до 500 тысяч рублей начнет применять с 1 января 2027 года.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25145"
+        }
+      ],
+      "published_at": "2026-12-16T08:08:00+03:00"
+    },
+    {
+      "id": "eia-crude-inventories-drop",
+      "headline": "Коммерческие запасы нефти в США снизились за неделю на 2,074 миллиона баррелей",
+      "context": "Минэнерго США зафиксировало сокращение остатков сырья вопреки ожиданиям их роста.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/397477"
+        }
+      ],
+      "published_at": "2026-12-16T18:30:00+03:00"
+    },
+    {
+      "id": "t-bank-qr-international-payments",
+      "headline": "Т-Банк запустил сервис оплаты по QR-кодам в розничных сетях семи зарубежных стран",
+      "context": "Функция стала доступна клиентам в Китае, Индии, Таиланде, Бразилии, Аргентине, Индонезии, Малайзии и Филиппинах.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321703"
+        }
+      ],
+      "published_at": "2026-12-16T11:21:00+03:00"
+    },
+    {
+      "id": "retail-private-labels-limit-proposal",
+      "headline": "В Госдуме предложили ограничить долю собственных марок ритейлеров на уровне 20%",
+      "context": "Обращение о проверке конкуренции в розничной торговле направлено в ФАС и Минпромторг.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87794"
+        }
+      ],
+      "published_at": "2026-12-16T10:23:00+03:00"
+    },
+    {
+      "id": "digital-it-mortgage-regions",
+      "headline": "Минцифры предложило региону продолжить финансирование льготной IT-ипотеки из собственных средств",
+      "context": "Федеральная программа субсидирования ставок по льготным кредитам завершится 1 января 2027 года.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/321690"
+        }
+      ],
+      "published_at": "2026-12-16T09:44:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
+    "kind": "evening",
+    "title": "Итоги торгового дня",
+    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
     "last_trading_day": "2026-12-16"
   }
 }
