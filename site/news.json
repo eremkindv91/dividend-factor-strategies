@@ -1,198 +1,229 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T01:33:51+03:00",
+  "generated_at": "2026-12-22T23:55:08+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись ростом, цены на нефть Brent и золото снизились.",
+  "external_backdrop": "Американские фондовые индексы закрылись снижением, цены на нефть Brent выросли, а золото подешевело.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7349.16",
-      "change_pct": "+0.66%",
-      "as_of": "2026-12-21",
+      "value": "7312.13",
+      "change_pct": "-0.50%",
+      "as_of": "2026-12-22",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "25017.28",
-      "change_pct": "+0.52%",
-      "as_of": "2026-12-21",
+      "value": "24711.53",
+      "change_pct": "-1.22%",
+      "as_of": "2026-12-22",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "60482.35",
-      "change_pct": "+1.20%",
-      "as_of": "2026-12-18",
+      "value": "61438.76",
+      "change_pct": "+1.58%",
+      "as_of": "2026-12-21",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22006.64",
-      "change_pct": "+0.61%",
-      "as_of": "2026-12-18",
+      "value": "22214.80",
+      "change_pct": "+0.95%",
+      "as_of": "2026-12-21",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "88.73",
-      "change_pct": "-1.43%",
-      "as_of": "2026-12-21",
+      "value": "91.37",
+      "change_pct": "+0.84%",
+      "as_of": "2026-12-22",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3634.60",
-      "change_pct": "-1.18%",
-      "as_of": "2026-12-21",
+      "value": "3613.90",
+      "change_pct": "-0.61%",
+      "as_of": "2026-12-22",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2127.74",
-      "change_pct": "-2.23%",
-      "as_of": "2026-12-21 23:50:03",
+      "value": "2163.42",
+      "change_pct": "+1.32%",
+      "as_of": "2026-12-22 23:50:02",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "805.52",
-      "change_pct": "-1.96%",
-      "as_of": "2026-12-21 23:50:02",
+      "value": "823.47",
+      "change_pct": "+1.87%",
+      "as_of": "2026-12-22 23:50:02",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.68",
-      "change_pct": "-0.41%",
-      "as_of": "2026-12-21 23:55:01",
+      "value": "83.14",
+      "change_pct": "-0.13%",
+      "as_of": "2026-12-22 23:55:06",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.33",
-      "change_pct": "-0.51%",
-      "as_of": "2026-12-21 23:50:03",
+      "value": "12.22",
+      "change_pct": "-0.91%",
+      "as_of": "2026-12-22 19:15:02",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "zastroytschiki-otsrotchka-neustoyki-2029",
-      "headline": "Застройщикам предоставят отсрочку по выплате неустоек дольщикам до середины 2029 года",
-      "context": "Расчет санкций по договорам долевого участия ограничат ставкой 7,5% годовых.",
+      "id": "gazprom-ebitda-record-2026",
+      "headline": "Газпром спрогнозировал исторический максимум EBITDA на уровне 4 трлн рублей по итогам 2026 года",
+      "context": "Председатель совета директоров компании Виктор Зубков сообщил о росте поставок на российский рынок и в Китай.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1138019"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87947"
         },
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/322814"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1390999.php"
         }
       ],
-      "published_at": "2026-12-21T21:01:00+03:00"
+      "published_at": "2026-12-22T19:44:00+03:00"
     },
     {
-      "id": "cbr-inflation-november-2026",
-      "headline": "Годовая инфляция в России по итогам ноября ускорилась до 7,29 процента",
-      "context": "Банк России зафиксировал рост инфляционного давления в ноябрьской статистике.",
-      "category": "macro",
-      "investment_relevant": false,
+      "id": "chistyukhin-moex-board-candidate",
+      "headline": "Бывший первый зампред ЦБ Владимир Чистюхин может возглавить наблюдательный совет Московской биржи",
+      "context": "Чистюхин покидает Банк России 25 января 2027 года и планирует продолжить карьеру в периметре финансового рынка.",
+      "category": "markets",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1390411.php"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323130"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25242"
         }
       ],
-      "published_at": "2026-12-21T19:02:00+03:00"
+      "published_at": "2026-12-22T19:50:00+03:00"
     },
     {
-      "id": "cbr-business-climate-december",
-      "headline": "Индекс бизнес-климата Банка России в декабре снизился до 0,6 пункта",
-      "context": "Текущие оценки бизнес-условий упали до минус 7,8 пункта при сохранении нехватки собственных средств у предприятий.",
+      "id": "pension-conversion-pds-passed",
+      "headline": "Госдума одобрила автоматический перевод пенсионных накоплений граждан в программу долгосрочных сбережений с 2027 года",
+      "context": "Законопроект затронет средства под управлением ВЭБ.РФ и накопления клиентов негосударственных пенсионных фондов.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25237"
+        }
+      ],
+      "published_at": "2026-12-22T16:29:00+03:00"
+    },
+    {
+      "id": "cbr-developers-equity-risk",
+      "headline": "Банк России заявил о риске финансирования 40% проектов застройщиков практически без собственного капитала",
+      "context": "В Банке России указали, что высокая доля кредитных средств ограничивает возможности девелоперов снижать цены на жилье.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25235"
+        }
+      ],
+      "published_at": "2026-12-22T13:51:00+03:00"
+    },
+    {
+      "id": "duma-illegal-mining-crypto-penalties",
+      "headline": "Госдума приняла закон об уголовной ответственности и крупных штрафах за незаконный майнинг криптовалюты",
+      "context": "За особо крупный ущерб свыше 13 млн рублей предусмотрено наказание до пяти лет лишения свободы.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87915"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323006"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25236"
         }
       ],
-      "published_at": "2026-12-21T19:28:00+03:00"
+      "published_at": "2026-12-22T14:36:00+03:00"
     },
     {
-      "id": "futures-market-rate-hike-expectation",
-      "headline": "Рынок фьючерсов заложил повышение ключевой ставки ЦБ минимум на 25 базисных пунктов",
-      "context": "Участники срочного рынка рассчитывают на дальнейшее ужесточение денежно-кредитной политики.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "fas-rzhd-tariff-surcharge-proposal",
+      "headline": "ФАС предложила бессрочно зафиксировать надбавку 4% к грузовым тарифам РЖД с марта 2027 года",
+      "context": "Инициатива направлена на сохранение источников финансирования инвестиционной программы железнодорожного монополиста.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1391013.php"
+        }
+      ],
+      "published_at": "2026-12-22T22:02:00+03:00"
+    },
+    {
+      "id": "sp-downgrades-nvidia-rating",
+      "headline": "Рейтинговое агентство S&P снизило кредитный рейтинг компании Nvidia до уровня AA- с негативным прогнозом",
+      "context": "Агентство объяснило снижение рисками экспортного контроля и расследованиями при сохранении сильных финансовых показателей.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "@markettwits",
-          "url": "https://t.me/markettwits/397980"
-        }
-      ],
-      "published_at": "2026-12-21T23:28:00+03:00"
-    },
-    {
-      "id": "yandex-go-moldova-investor-change",
-      "headline": "Молдавия обязала структуру Яндекс Go сменить контролирующего инвестора за 90 дней",
-      "context": "Требование предъявлено компании Ridetech по результатам проверки Агентства государственных услуг Молдавии.",
-      "category": "tech",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
+          "url": "https://t.me/markettwits/398101"
+        },
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9205291"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87949"
         }
       ],
-      "published_at": "2026-12-22T00:18:00+03:00"
+      "published_at": "2026-12-22T21:13:00+03:00"
     },
     {
-      "id": "afk-sistema-budget-dividend-policy",
-      "headline": "Совет директоров АФК Система рассмотрел бюджет и дивидендную политику компании",
-      "context": "Заседание руководящего органа корпорации состоялось 18 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1390436.php"
-        }
-      ],
-      "published_at": "2026-12-21T19:56:00+03:00"
-    },
-    {
-      "id": "us-house-ai-chips-china-export",
-      "headline": "Палата представителей США одобрила законопроект об ограничении экспорта ИИ-чипов в Китай",
-      "context": "Документ направлен на подпись президенту после единогласного голосования в конгрессе.",
-      "category": "tech",
+      "id": "aksakov-leaves-abr-board-head",
+      "headline": "Анатолий Аксаков досрочно покидает пост председателя совета Ассоциации банков России",
+      "context": "Временным главой совета назначен председатель совета директоров Новикомбанка Андрей Кондратьев.",
+      "category": "banks",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9205309"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323019"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25240"
         }
       ],
-      "published_at": "2026-12-22T01:23:00+03:00"
+      "published_at": "2026-12-22T18:31:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "cbr-key-rate-effective-date-change",
-      "headline": "Банк России изменил график вступления в силу ключевой ставки с 2027 года",
-      "context": "Обновленная ключевая ставка будет начинать действовать со среды после пятничного заседания регулятора.",
+      "id": "cbr-key-rate-effective-date-shift",
+      "headline": "Банк России переносит вступление в силу решений по ключевой ставке на среду с 2027 года",
+      "context": "Регулятор также вводит плавающие ставки на аукционах репо для снижения волатильности ставок денежного рынка.",
       "category": "cb_policy",
-      "investment_relevant": false,
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
@@ -207,10 +238,10 @@
       "published_at": "2026-12-21T16:31:00+03:00"
     },
     {
-      "id": "t-technologies-tochka-bank-deal",
-      "headline": "Т-Технологии завершили консолидацию 100 процентов акций банка Точка за 84,8 миллиарда рублей",
-      "context": "Сделка оплачена комбинацией допэмиссии акций и привлечением заемного финансирования.",
-      "category": "banks",
+      "id": "t-tech-consolidates-tochka-bank",
+      "headline": "Т-Технологии завершили покупку 100% акций цифрового банка Точка за 84.8 млрд рублей",
+      "context": "Сделка была профинансирована за счет допэмиссии акций и привлечения заемных средств.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
@@ -222,65 +253,12 @@
       "published_at": "2026-12-21T10:52:00+03:00"
     },
     {
-      "id": "severstal-steel-demand-capex-cut",
-      "headline": "Северсталь сократила инвестпрограмму и заявила о снижении спроса на металлопрокат",
-      "context": "Потребление стали в России в 2026 году упало до 38 млн тонн, а инвестпрограмма компании урезана на 40 млрд рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9205099"
-        },
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87917"
-        }
-      ],
-      "published_at": "2026-12-21T18:24:00+03:00"
-    },
-    {
-      "id": "ofz-yields-exceed-18-percent",
-      "headline": "Доходности длинных выпусков ОФЗ превысили 18 процентов на фоне риторики регулятора",
-      "context": "Распродажи в госсекторе усилились после сигналов Банка России о возможном повышении ключевой ставки.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@mozgovikresearch",
-          "url": "https://t.me/mozgovikresearch/4100"
-        }
-      ],
-      "published_at": "2026-12-21T16:38:00+03:00"
-    },
-    {
-      "id": "gazprom-harasavey-field-launch",
-      "headline": "Газпром запустил добычу газа на Харасавэйском месторождении с запасами 2 триллиона кубометров",
-      "context": "Экспорт российского газа по итогам 2026 года ожидается с ростом на 2% до 155 млрд кубометров.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87912"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1390431.php"
-        }
-      ],
-      "published_at": "2026-12-21T17:11:00+03:00"
-    },
-    {
-      "id": "raiffeisen-strabag-shares-unfreeze",
-      "headline": "Австрийский регулятор разрешил Raiffeisen продать акции Strabag для возмещения убытков в России",
-      "context": "Речь идет о 28,5 млн акций компании Rasperia Trading Limited, заблокированных в рамках санкций ЕС.",
+      "id": "austria-fma-raiffeisen-strabag-shares",
+      "headline": "Регулятор Австрии разрешил Raiffeisen Bank продать 28.5 млн акций Strabag в счет компенсации убытков",
+      "context": "Продажа заблокированного пакета компании Rasperia позволит банку частично возместить присужденный судом ущерб.",
       "category": "banks",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
@@ -294,28 +272,43 @@
       "published_at": "2026-12-21T18:22:00+03:00"
     },
     {
-      "id": "transneft-board-meeting-budget-2027",
-      "headline": "Совет директоров Транснефти рассмотрит стратегию развития и бюджет на 2027 год",
-      "context": "Заседание руководящего органа компании назначено на 24 декабря.",
+      "id": "ofz-yields-surge-past-18-percent",
+      "headline": "Доходности длинных облигаций федерального займа превысили 18% годовых из-за риторики Центробанка",
+      "context": "Давление на госсосбязательства усилилось после заявлений ЦБ о возможности повышения ключевой ставки.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@mozgovikresearch",
+          "url": "https://t.me/mozgovikresearch/4100"
+        }
+      ],
+      "published_at": "2026-12-21T16:38:00+03:00"
+    },
+    {
+      "id": "kharasavey-gas-field-launch",
+      "headline": "Газпром начал добычу на Харасавэйском газоконденсатном месторождении с запасами 2 трлн кубометров на Ямале",
+      "context": "Вице-премьер Александр Новак отметил, что экспорт российского газа в 2026 году вырастет на 2%.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1390364.php"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87912"
         },
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/397961"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9205090"
         }
       ],
-      "published_at": "2026-12-21T17:35:00+03:00"
+      "published_at": "2026-12-21T17:11:00+03:00"
     },
     {
-      "id": "fns-paper-vat-declarations-cancelled",
-      "headline": "Налоговая служба аннулировала декларации тысяч компаний в рамках борьбы с бумажным НДС",
-      "context": "ФНС проводит масштабные проверки и формирует план выездных проверок до конца года.",
+      "id": "fns-annuls-tax-declarations-vat-scheme",
+      "headline": "Федеральная налоговая служба аннулировала декларации тысяч компаний из-за схем с бумажным НДС",
+      "context": "Налоговые органы активизировали работу по вывлечению подложных счетов-фактур перед формированием плана выездных проверок.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
@@ -328,41 +321,90 @@
       "published_at": "2026-12-21T13:15:00+03:00"
     },
     {
-      "id": "moex-digital-currency-schedule-2027",
-      "headline": "Московская биржа утвердила регламент торгов на рынке цифровых валют на 2027 год",
-      "context": "Торги будут проходить на инфраструктуре фондового рынка по его стандартному расписанию.",
-      "category": "markets",
-      "investment_relevant": false,
-      "importance": 3,
+      "id": "acra-downgrades-polyplast-default",
+      "headline": "Рейтинговое агентство АКРА понизило рейтинг Полипласта после наступления технического дефолта по облигациям",
+      "context": "Эмитент заявила, что неисполненные обязательства по оферте касаются одного институционального инвестора.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1390384.php"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/322517"
         }
       ],
-      "published_at": "2026-12-21T17:58:00+03:00"
+      "published_at": "2026-12-21T13:53:00+03:00"
     },
     {
-      "id": "duma-fns-claims-registry-postponed",
-      "headline": "Госдума намерена отложить переход банков на реестр требований ФНС до апреля 2027 года",
-      "context": "Правительство согласовало сдвиг сроков внедрения порядка блокировки и списания денег со счетов.",
-      "category": "banks",
+      "id": "cbr-digital-ruble-budget-payments-free",
+      "headline": "Банк России и Минцифры обнулят комиссии для банков при проведении платежей в бюджет цифровыми рублями",
+      "context": "Совместная инициатива ведомств призвана стимулировать использование цифрового рубля в государственных расчетах.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/21/1422685-platezhi-tsifrovimi-rublyami"
+        }
+      ],
+      "published_at": "2026-12-21T18:32:00+03:00"
+    },
+    {
+      "id": "severstal-steel-demand-forecast-2026",
+      "headline": "Генеральный директор Северстали Александр Шевелев спрогнозировал снижение спроса на сталь в России до 38 млн тонн",
+      "context": "Руководитель компании ожидает дальнейшего сокращения металлопотребления на внутреннем рынке в 2027 году.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9205099"
+        }
+      ],
+      "published_at": "2026-12-21T18:24:00+03:00"
+    },
+    {
+      "id": "supreme-court-spouses-credit-debt-ruling",
+      "headline": "Верховный суд признал личные кредиты супругов не подлежащими автоматическому разделу при разводе",
+      "context": "Обязательства становятся общими только при условии доказательства расходования полученных средств на семейные нужды.",
+      "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1138000"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/322661"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25217"
         }
       ],
-      "published_at": "2026-12-21T17:59:00+03:00"
+      "published_at": "2026-12-21T17:22:00+03:00"
+    },
+    {
+      "id": "transneft-board-strategy-meeting-24-dec",
+      "headline": "Совет директоров Транснефти назначил на 24 декабря рассмотрение стратегии развития и бюджета на 2027 год",
+      "context": "Заседание руководящего органа компании станет ключевым событием недели для акций оператора нефтепроводов.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/397961"
+        }
+      ],
+      "published_at": "2026-12-21T17:37:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "premarket",
-    "title": "Сводка до открытия",
-    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "kind": "evening",
+    "title": "Итоги торгового дня",
+    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
     "last_trading_day": "2026-12-21"
   }
 }
