@@ -1,192 +1,207 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:58:39+03:00",
+  "generated_at": "2026-12-24T23:41:05+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские и азиатские фондовые индексы закрылись ростом, цены на нефть Brent снижаются.",
+  "external_backdrop": "Американские фондовые индексы закрылись ростом, цены на нефть Brent снизились, а драгметаллы подорожали.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7378.44",
-      "change_pct": "+0.82%",
-      "as_of": "2026-12-23",
+      "value": "7430.93",
+      "change_pct": "+0.71%",
+      "as_of": "2026-12-24",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "25028.96",
-      "change_pct": "+1.14%",
-      "as_of": "2026-12-23",
+      "value": "25187.15",
+      "change_pct": "+0.63%",
+      "as_of": "2026-12-24",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "60615.39",
-      "change_pct": "+0.70%",
-      "as_of": "2026-12-24",
+      "value": "60196.63",
+      "change_pct": "-1.34%",
+      "as_of": "2026-12-23",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22697.41",
-      "change_pct": "+0.46%",
-      "as_of": "2026-12-24",
+      "value": "22593.49",
+      "change_pct": "+1.63%",
+      "as_of": "2026-12-23",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "88.40",
-      "change_pct": "-2.48%",
+      "value": "88.22",
+      "change_pct": "-2.68%",
       "as_of": "2026-12-24",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3660.30",
-      "change_pct": "+1.15%",
+      "value": "3646.70",
+      "change_pct": "+0.78%",
       "as_of": "2026-12-24",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2185.32",
-      "change_pct": "-0.17%",
-      "as_of": "2026-12-24 14:58:34",
+      "value": "2177.30",
+      "change_pct": "-0.54%",
+      "as_of": "2026-12-24 23:41:00",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "836.16",
-      "change_pct": "-0.17%",
-      "as_of": "2026-12-24 14:58:36",
+      "value": "835.99",
+      "change_pct": "-0.19%",
+      "as_of": "2026-12-24 23:41:00",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "82.82",
-      "change_pct": "-0.07%",
-      "as_of": "2026-12-24 14:58:32",
+      "value": "82.75",
+      "change_pct": "-0.06%",
+      "as_of": "2026-12-24 23:41:02",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.26",
-      "change_pct": "-0.08%",
-      "as_of": "2026-12-24 14:58:38",
+      "value": "12.27",
+      "change_pct": "+0.01%",
+      "as_of": "2026-12-24 19:15:00",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "cbr-banking-sector-profit-nov-2026",
-      "headline": "Чистая прибыль российских банков за ноябрь 2026 года выросла до 369 млрд рублей",
-      "context": "С начала 2026 года совокупный финансовый результат банковского сектора составил 4,3 трлн рублей.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323500"
-        }
-      ],
-      "published_at": "2026-12-24T14:39:00+03:00"
-    },
-    {
-      "id": "business-meeting-putin-rate-discussion",
-      "headline": "Крупный бизнес обсудил с Президентом РФ ключевую ставку ЦБ и курс рубля",
-      "context": "По словам главы РСПП Александра Шохина, на встрече также поднимался вопрос ущерба от атак беспилотников.",
-      "category": "macro",
+      "id": "vtb-reshetnikov-nabsovet",
+      "headline": "Министр экономического развития Максим Решетников возглавил наблюдательный совет ВТБ",
+      "context": "Прежний председатель набсовета Дмитрий Григоренко сложил полномочия в связи с уходом из правительства.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9208074"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323639"
         }
       ],
-      "published_at": "2026-12-24T14:34:00+03:00"
+      "published_at": "2026-12-24T19:41:00+03:00"
     },
     {
-      "id": "us-china-trade-truce-extended",
-      "headline": "США и Китай договорились продлить торговое перемирие на шесть месяцев до июля",
-      "context": "Соглашение ограничивает взаимные тарифы и поддерживает экспорт критически важных полезных ископаемых из КНР.",
+      "id": "gazprom-far-east-route-china",
+      "headline": "Газпром подготовил к запуску дальневосточный маршрут экспорта газа в Китай",
+      "context": "Глава компании сообщил о начале поставках по второму трубопроводному маршруту через месяц.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/88003"
+        }
+      ],
+      "published_at": "2026-12-24T19:48:00+03:00"
+    },
+    {
+      "id": "russian-diamonds-rerouted-china-uae",
+      "headline": "Санкции перенаправили экспорт российских алмазов из Европы в Китай и ОАЭ",
+      "context": "Поставки сырья из России в Европейский союз упали до нуля после введения ограничений.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25273"
+        }
+      ],
+      "published_at": "2026-12-24T20:09:00+03:00"
+    },
+    {
+      "id": "nrd-eurotrans-creditors-register",
+      "headline": "НРД подал заявление о включении в реестр требований кредиторов компании Евротранс",
+      "context": "Заявление Национального расчетного депозитария направлено в Арбитражный суд для включения в третью очередь.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1392080.php"
+        }
+      ],
+      "published_at": "2026-12-24T21:25:00+03:00"
+    },
+    {
+      "id": "trump-sign-ai-chip-china-restrictions",
+      "headline": "Дональд Трамп подтвердил намерение подписать закон об ограничении ИИ-чипов для Китая",
+      "context": "Посольство КНР предупредило о готовности ввести ответные контрмеры в случае принятия закона.",
       "category": "geopolitics",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://t.me/if_market_news/87991"
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/388571"
         }
       ],
-      "published_at": "2026-12-24T14:29:00+03:00"
+      "published_at": "2026-12-24T23:31:00+03:00"
     },
     {
-      "id": "sberbank-vtb-deposit-rates-increase",
-      "headline": "Сбербанк и ВТБ повысили ставки по вкладам для новых средств до 14% и 14,6%",
-      "context": "Повышенные процентные ставки действуют при условии размещения средств, которых не было на счетах банков в предыдущие месяцы.",
-      "category": "banks",
+      "id": "sber-equity-share-decline-2026",
+      "headline": "Доля акций в портфелях клиентов Сбербанка снизилась до 27 процентов",
+      "context": "Доля облигаций в портфелях розничных инвесторов составила 47%, а паевых фондов достиг 26%.",
+      "category": "markets",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323493"
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1392076.php"
         }
       ],
-      "published_at": "2026-12-24T14:08:00+03:00"
+      "published_at": "2026-12-24T21:11:00+03:00"
     },
     {
-      "id": "sber-launches-crypto-trading-android",
-      "headline": "Сбербанк запустил покупку и продажу криптовалют в приложении на Android",
-      "context": "Клиентам банк предоставил доступ к операциям с Bitcoin и Ethereum после прохождения обязательного тестирования.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25261"
-        }
-      ],
-      "published_at": "2026-12-24T10:00:00+03:00"
-    },
-    {
-      "id": "cbr-suspension-suspicious-bank-transfers",
-      "headline": "Банки с марта 2027 года смогут задерживать подозрительные переводы на шесть часов",
-      "context": "Банк России рассчитывает, что дополнительная пауза поможет уберечь средства граждан от мошенников.",
-      "category": "cb_policy",
+      "id": "minfin-self-employed-pensions-post-2028",
+      "headline": "Минфин планирует рассмотреть механизм формирования пенсионных прав самозанятых после 2028 года",
+      "context": "Экспериментальный налоговый режим для самозанятых граждан зафиксирован до конца 2028 года.",
+      "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "ТАСС",
-          "url": "https://t.me/if_market_news/87984"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25269"
         }
       ],
-      "published_at": "2026-12-24T11:30:00+03:00"
+      "published_at": "2026-12-24T15:39:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "tmk-debt-restructuring-negotiations",
-      "headline": "ТМК ведет переговоры с банками о реструктуризации долга и запросила господдержку",
-      "context": "В компании заявили о намерении в полном объеме исполнять обязательства перед держателями облигаций.",
+      "id": "tmk-bond-commitments-restructuring-negotiations",
+      "headline": "ТМК заявила о выполнении обязательств перед облигационерами и переговорах по кредитам",
+      "context": "Промышленная компания ведет диалог с банковскими структурами о реструктуризации задолженности.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/23/1423400-tmk-podtverdila"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87971"
         }
       ],
-      "published_at": "2026-12-23T18:43:00+03:00"
+      "published_at": "2026-12-23T18:20:00+03:00"
     },
     {
-      "id": "moex-samolet-third-listing-level",
-      "headline": "Московская биржа переведет акции ГК Самолет в третий уровень листинга с 25 декабря",
-      "context": "Решение о понижении уровня котировального списка было опубликовано площадкой в конце торговой сессии.",
+      "id": "samolet-shares-third-listing-level",
+      "headline": "Московская биржа переведет акции Самолета в третий уровень листинга с 25 декабря",
+      "context": "Биржевой оператор принял решение о понижении уровня котировального списка ценных бумаг девелопера.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -199,40 +214,25 @@
       "published_at": "2026-12-23T18:42:00+03:00"
     },
     {
-      "id": "cbr-inflation-return-target-2027",
-      "headline": "Банк России ожидает возвращения текущих темпов инфляции к 4% в первой половине 2027 года",
-      "context": "Годовая инфляция при этом должна вернуться к целевому уровню ближе к концу 2027 года.",
+      "id": "cbr-inflation-target-return-2027",
+      "headline": "Банк России прогнозирует возвращение темпов роста цен к 4 процентам в 2027 году",
+      "context": "Регулятор ожидает замедления текущей инфляции в первом полугодии и годовой к концу 2027 года.",
       "category": "cb_policy",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "Банк России",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87965"
         }
       ],
       "published_at": "2026-12-23T14:50:00+03:00"
     },
     {
-      "id": "cbr-inflation-expectations-december-growth",
-      "headline": "ЦБ зафиксировал небольшой рост инфляционных ожиданий населения и предприятий в декабре",
-      "context": "Ценовые ожидания бизнеса выросли практически во всех ключевых отраслях экономики.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/economics/news/2026/12/23/1423393-tsenovie-ozhidaniya"
-        }
-      ],
-      "published_at": "2026-12-23T18:22:00+03:00"
-    },
-    {
-      "id": "tbank-11m-rsbu-net-profit-doubled",
-      "headline": "Чистая прибыль Т-Банка по РСБУ за 11 месяцев 2026 года выросла в два раза",
-      "context": "Финансовый результат кредитной организации за указанный период достиг 173,5 млрд рублей.",
-      "category": "banks",
+      "id": "t-bank-profit-doubled-11-months",
+      "headline": "Т-Банк удвоил чистую прибыль по РСБУ за одиннадцать месяцев до 173,5 миллиарда рублей",
+      "context": "Финансовый результат кредитной организации рассчитывался за период с января по ноябрь 2026 года.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
@@ -244,86 +244,101 @@
       "published_at": "2026-12-23T17:43:00+03:00"
     },
     {
-      "id": "china-rare-earth-export-restrictions-plan",
-      "headline": "Китай рассматривает введение жестких ограничений на экспорт редкоземельных металлов",
-      "context": "Мера разрабатывается в ответ на принятие в США нового законодательства о технологических ограничениях.",
-      "category": "geopolitics",
-      "investment_relevant": true,
+      "id": "cbr-inflation-expectations-december-increase",
+      "headline": "Банк России зафиксировал рост инфляционных ожиданий населения и предприятий в декабре",
+      "context": "Ценовые ожидания бизнеса возросли практически во всех ключевых отраслях экономики.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Reuters",
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398198"
+        }
+      ],
+      "published_at": "2026-12-23T17:01:00+03:00"
+    },
+    {
+      "id": "china-rare-earths-export-ban-proposal",
+      "headline": "Китай рассматривает расширение ограничений на экспорт редкоземельных металлов",
+      "context": "Пекин обсуждает запрет на поставки сырья в качестве ответа на санкции США по полупроводникам.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87966"
         }
       ],
       "published_at": "2026-12-23T15:32:00+03:00"
     },
     {
-      "id": "novak-oil-export-gas-production-2026",
-      "headline": "Добыча газа в России в 2026 году вырастет на 3,5% до 686 млрд кубометров",
-      "context": "Вице-премьер Александр Новак отметил, что экспортные мощности по нефти задействованы на максимуме.",
+      "id": "novak-oil-gas-production-2026-forecast",
+      "headline": "Александр Новак озвучил прогноз добычи нефти в России в 494 миллиона тонн",
+      "context": "Добыча газа по итогам 2026 года составит 686 миллиардов кубометров со ростом на 3,5%.",
       "category": "macro",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
+          "name": "@if_market_news",
           "url": "https://t.me/if_market_news/87961"
         }
       ],
       "published_at": "2026-12-23T13:20:00+03:00"
     },
     {
-      "id": "us-eia-crude-oil-inventories-increase",
-      "headline": "Коммерческие запасы нефти в США за неделю выросли на 828 тысяч баррелей",
-      "context": "Общий объем запасов в американских хранилищах увеличился до 423,31 млн баррелей.",
-      "category": "macro",
+      "id": "magnit-shares-17-year-minimum",
+      "headline": "Акции сети Магнит упали до минимального значения за семнадцать лет",
+      "context": "Показатель чистого долга ритейлера без учета арендных обязательств вырос до 2,9x EBITDA.",
+      "category": "corporate",
       "investment_relevant": true,
-      "importance": 3,
+      "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1138548"
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/87958"
         }
       ],
-      "published_at": "2026-12-23T18:47:00+03:00"
+      "published_at": "2026-12-23T11:23:00+03:00"
     },
     {
-      "id": "cbr-sme-loan-restructuring-growth-1h2026",
-      "headline": "Объем реструктуризаций кредитов малого и среднего бизнеса вырос на 16% в первом полугодии",
-      "context": "Средний размер реструктурированного банками кредита МСП увеличился на 61% до 18,3 млн рублей.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://t.me/frank_media/25246"
-        }
-      ],
-      "published_at": "2026-12-23T09:38:00+03:00"
-    },
-    {
-      "id": "minfin-osago-payout-limit-amendment",
-      "headline": "Минфин рассчитывает в начале 2027 года ограничить выплаты по ОСАГО лимитом в 400 тысяч рублей",
-      "context": "Поправки исключат взыскание со страховщиков компенсаций сверх установленного законом лимита.",
+      "id": "cbr-usd-official-rate-dec-24",
+      "headline": "Банк России понизил официальный курс доллара на 24 декабря до 82,33 рубля",
+      "context": "Регулятор утвердил новые значения официальных курсов иностранных валют к рублю.",
       "category": "cb_policy",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Известия",
-          "url": "https://t.me/frank_media/25245"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/23/1423398-kurs-dollara"
         }
       ],
-      "published_at": "2026-12-23T08:49:00+03:00"
+      "published_at": "2026-12-23T18:14:00+03:00"
+    },
+    {
+      "id": "cbr-digital-ruble-theft-attempts",
+      "headline": "Банк России зафиксировал первые попытки мошеннических перечислений в цифровых рублях",
+      "context": "Зампред ЦБ сообщил об использовании злоумышленниками социальной инженерии для выманивания средств.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25250"
+        }
+      ],
+      "published_at": "2026-12-23T12:13:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
+    "kind": "evening",
+    "title": "Итоги торгового дня",
+    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
     "last_trading_day": "2026-12-23"
   }
 }
