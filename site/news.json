@@ -1,333 +1,426 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T23:37:16+03:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:18:50+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы завершили сессию разнонаправленно, а мировые цены на нефть Brent снизились.",
+  "external_backdrop": "Американские и азиатские фондовые индексы закрылись и торгуются в плюсе, котировки нефти Brent снизились, золото выросло в цене.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7364.53",
-      "change_pct": "+0.21%",
-      "as_of": "2026-12-23",
+      "value": "7378.44",
+      "change_pct": "+0.82%",
+      "as_of": "закрытие 23.12",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "24980.74",
-      "change_pct": "-0.15%",
-      "as_of": "2026-12-23",
+      "value": "25028.96",
+      "change_pct": "+1.14%",
+      "as_of": "закрытие 23.12",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
-      "value": "61438.76",
-      "change_pct": "+1.58%",
-      "as_of": "2026-12-21",
+      "value": "60615.39",
+      "change_pct": "+0.70%",
+      "as_of": "24.12",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22214.80",
-      "change_pct": "+0.95%",
-      "as_of": "2026-12-21",
+      "value": "22697.41",
+      "change_pct": "+0.46%",
+      "as_of": "24.12",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "88.56",
-      "change_pct": "-5.69%",
-      "as_of": "2026-12-23",
+      "value": "88.01",
+      "change_pct": "-2.91%",
+      "as_of": "24.12",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3629.40",
-      "change_pct": "+0.61%",
-      "as_of": "2026-12-23",
+      "value": "3675.50",
+      "change_pct": "+1.57%",
+      "as_of": "24.12",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2189.04",
-      "change_pct": "+1.48%",
-      "as_of": "2026-12-23 23:37:12",
+      "value": "2187.40",
+      "change_pct": "-0.08%",
+      "as_of": "24.12 12:18",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "837.58",
-      "change_pct": "+2.01%",
-      "as_of": "2026-12-23 23:37:12",
+      "value": "836.96",
+      "change_pct": "-0.08%",
+      "as_of": "24.12 12:18",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.24",
-      "change_pct": "+0.11%",
-      "as_of": "2026-12-23 23:37:15",
+      "value": "82.81",
+      "change_pct": "-0.52%",
+      "as_of": "24.12 12:18",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.27",
-      "change_pct": "+0.02%",
-      "as_of": "2026-12-23 19:15:04",
+      "value": "12.26",
+      "change_pct": "-0.09%",
+      "as_of": "24.12 12:18",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "putin-meeting-big-business",
-      "headline": "Президент РФ встретился с крупным бизнесом и поблагодарил за неформальную поддержку бюджета",
-      "context": "Глава государства заявил, что текущие экономические показатели дают основания рассчитывать на стабильность в 2027 году.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1138580"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/23/1423434-dvizhenie-ekonomiki"
-        }
-      ],
-      "published_at": "2026-12-23T22:15:00+03:00"
-    },
-    {
-      "id": "rosstat-weekly-inflation-acceleration",
-      "headline": "Недельная инфляция в России ускорилась до 0,26% с годовым показателем 7,82%",
-      "context": "По данным Росстата, с 15 по 21 декабря темпы роста цен незначительно выросли по сравнению с предыдущей неделей.",
-      "category": "macro",
+      "id": "sber-crypto-launch",
+      "headline": "Сбербанк запустил куплю и продажу криптовалют в мобильном приложении на Android",
+      "context": "Банк добавил операции с биткоином и Ethereum для клиентов в приложении и веб-версии «Сбербанк онлайн».",
+      "category": "tech",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323359"
+          "url": "https://frankmedia.ru/323411"
+        },
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25261"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9207774"
         }
       ],
-      "published_at": "2026-12-23T19:00:00+03:00"
+      "published_at": "2026-12-24T10:00:00+03:00"
     },
     {
-      "id": "tmk-bond-commitments-restructuring",
-      "headline": "ТМК подтвердила намерение исполнить обязательства по облигациям на фоне переговоров по кредитам",
-      "context": "Компания обратилась к правительству за поддержкой и ведет диалог с банковскими партнерами о реструктуризации кредитной задолженности.",
-      "category": "corporate",
-      "investment_relevant": true,
+      "id": "weekly-inflation-acceleration",
+      "headline": "Недельная инфляция в России ускорилась до 0,26% а годовая составила 7,82%",
+      "context": "С 15 по 22 декабря 2026 года рост цен ускорился с 0,25% неделей ранее, при этом плодоовощная продукция подорожала на 2,8%.",
+      "category": "macro",
+      "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87971"
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25256"
         }
       ],
-      "published_at": "2026-12-23T18:20:00+03:00"
+      "published_at": "2026-12-23T19:41:00+03:00"
     },
     {
-      "id": "turkish-stream-lawsuit-victory",
-      "headline": "Суд удовлетворил иск оператора Турецкого потока к компании Gasunie и Нафтогазу",
-      "context": "Арбитражный суд Московской области вынес решение по иску структуры South Stream Transport B.V.",
-      "category": "corporate",
+      "id": "sber-raises-deposit-rates",
+      "headline": "Сбербанк объявил о повышении ставок по вкладам и накопительным продуктам с 24 декабря",
+      "context": "Изменения условий по вкладам вступают в силу с 24 декабря 2026 года.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Интерфакс",
-          "url": "https://www.interfax.ru/russia/1138576"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/quote/12/12/2026/6b1a6096bda19483135d11c0"
         }
       ],
-      "published_at": "2026-12-23T21:34:00+03:00"
+      "published_at": "2026-12-24T12:10:00+03:00"
     },
     {
-      "id": "yandex-corporate-reorganization",
-      "headline": "Компания Яндекс выделила четыре новых юридических лица из своей дочерней структуры",
-      "context": "Реорганизация затронула ключевое операционное подразделение группы ООО Яндекс.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1391524.php"
-        }
-      ],
-      "published_at": "2026-12-23T19:40:00+03:00"
-    },
-    {
-      "id": "cbr-digital-ruble-fraud-attempts",
-      "headline": "Банк России зафиксировал первые мошеннические попытки хищения средств в цифровых рублях",
-      "context": "Регулятор заявил, что защитные антифрод-механизмы платформы пресекают несанкционированные операции на ранних этапах.",
+      "id": "cb-dropper-ranking-private",
+      "headline": "Банк России не будет публиковать в открытом доступе ренкинг банков по борьбе с дропперами",
+      "context": "Доступ к оценкам эффективности антифрод-систем кредитных организаций получит только банковский сектор.",
       "category": "cb_policy",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://t.me/frank_media/25250"
+          "url": "https://frankmedia.ru/323433"
+        },
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25263"
         }
       ],
-      "published_at": "2026-12-23T12:13:00+03:00"
+      "published_at": "2026-12-24T11:32:00+03:00"
     },
     {
-      "id": "softline-shares-rally",
-      "headline": "Акции Софтлайн выросли на 10% и обновили максимумы с начала августа",
-      "context": "Котировки компании показали опережающую динамику на торгах основной сессии.",
-      "category": "markets",
+      "id": "gov-developers-loan-relief",
+      "headline": "Правительство обсудит с ЦБ меры по снижению процентной нагрузки для застройщиков",
+      "context": "Вице-премьер Марат Хуснуллин заявил о планируемом обсуждении смягчения условий по кредитам для строительной отрасли.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398270"
+        }
+      ],
+      "published_at": "2026-12-24T10:54:00+03:00"
+    },
+    {
+      "id": "pension-accumulation-pds-transfer",
+      "headline": "Госдума одобрила законопроект об автоматическом переводе пенсионных накоплений в ПДС с апреля 2027 года",
+      "context": "Минфин предлагает автоматически переводить сформированные пенсионные накопления граждан в программу долгосрочных сбережений.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87982"
+        }
+      ],
+      "published_at": "2026-12-24T09:54:00+03:00"
+    },
+    {
+      "id": "fas-fine-pik-lovitel",
+      "headline": "ФАС оштрафовала структуры девелопера ПИК и оператора Ловител за ограничение доступа провайдеров",
+      "context": "Сумма оборотного штрафа оператора «Ловител» составила 58 млн рублей из-за нарушений на объектах застройщика.",
+      "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Market Twits",
-          "url": "https://t.me/markettwits/398220"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323431"
+        },
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25262"
         }
       ],
-      "published_at": "2026-12-23T23:36:00+03:00"
+      "published_at": "2026-12-24T11:12:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "chistyukhin-leaves-cbr",
-      "headline": "Первый зампред Банка России Владимир Чистюхин покинет Центробанк 25 января 2027 года",
-      "context": "Чистюхин проработал в структуре регулятора более 30 лет и курировал международные расчеты, развитие финрынка и инфраструктуру.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/304129"
-        }
-      ],
-      "published_at": "2026-12-22T13:01:00+03:00"
-    },
-    {
-      "id": "urals-discount-max",
-      "headline": "Скидка на российскую нефть Urals к сорту Brent достигла максимальных значений с 2023 года",
-      "context": "В западных портах РФ дисконт превысил 35 долларов за баррель на фоне роста поставок сырья с Ближнего Востока.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87940"
-        }
-      ],
-      "published_at": "2026-12-22T17:43:00+03:00"
-    },
-    {
-      "id": "developer-penalties-moratorium",
-      "headline": "Госдума продлила застройщикам мораторий на выплату штрафов дольщикам до лета 2029 года",
-      "context": "Норма касается судебных решений по ДДУ, вступивших в силу в 2023–2027 годах, и ограничивает размер пени.",
+      "id": "tmk-bonds-debt-restructuring",
+      "headline": "ТМК заявила о намерении исполнить обязательства по облигациям и обратилась за господдержкой",
+      "context": "Компания ведет переговоры с банковскими партнерами о реструктуризации кредитов на фоне долговой нагрузки.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "IF Market News",
-          "url": "https://t.me/if_market_news/87935"
-        }
-      ],
-      "published_at": "2026-12-22T15:32:00+03:00"
-    },
-    {
-      "id": "pds-pension-conversion",
-      "headline": "Госдума одобрила закон об автоматической конвертации пенсионных накоплений в программу ПДС",
-      "context": "Законопроект затронет средства граждан в ВЭБ.РФ и негосударственных пенсионных фондах с 1 апреля 2027 года.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/322996"
-        }
-      ],
-      "published_at": "2026-12-22T14:11:00+03:00"
-    },
-    {
-      "id": "cbr-real-estate-risk-warning",
-      "headline": "Центробанк указал на риски финансирования 40% строительных проектов без собственного капитала",
-      "context": "В регуляторе отметили, что высокая доля заемных средств банков ограничивает девелоперов в возможности снижать цены.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/322938"
-        }
-      ],
-      "published_at": "2026-12-22T13:41:00+03:00"
-    },
-    {
-      "id": "illegal-mining-criminal-law",
-      "headline": "Принят законопроект об уголовном наказании и крупных штрафах за незарегистрированный майнинг",
-      "context": "Максимальное наказание за добычу криптовалют с ущербом свыше 13 млн рублей составит до 5 лет лишения свободы.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323006"
-        }
-      ],
-      "published_at": "2026-12-22T14:23:00+03:00"
-    },
-    {
-      "id": "aksakov-leaves-abr",
-      "headline": "Анатолий Аксаков досрочно оставляет пост главы совета Ассоциации банков России",
-      "context": "Временным руководителем совета Ассоциации назначен глава совета директоров Новикомбанка Андрей Кондратьев.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323019"
-        }
-      ],
-      "published_at": "2026-12-22T18:23:00+03:00"
-    },
-    {
-      "id": "medsi-floater-placement",
-      "headline": "Группа Медси анонсировала выпуск облигаций с плавающей ставкой объемом 4 млрд рублей",
-      "context": "Компания планирует выходить на рынок с новым флоатером для привлечения долгового финансирования.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
+      "importance": 5,
       "sources": [
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/22/1423035-medsi-razmestit-floater"
+          "url": "https://www.vedomosti.ru/business/news/2026/12/23/1423400-tmk-podtverdila"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398201"
+        },
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87971"
         }
       ],
-      "published_at": "2026-12-22T18:17:00+03:00"
+      "published_at": "2026-12-23T18:43:00+03:00"
     },
     {
-      "id": "alfa-group-datacenter-investment",
-      "headline": "Альфа-групп намерена инвестировать до 65 млрд рублей в строительство ЦОДа в Московском регионе",
-      "context": "Проект мощностью до 50 МВт необходим для развития вычислений искусственного интеллекта и инфраструктуры банка.",
+      "id": "samolet-demoted-third-listing",
+      "headline": "Московская биржа переведет акции девелопера Самолет в третий котировальный список с 25 декабря",
+      "context": "Акции компании переводятся из первого уровня листинга в третий котировальный список.",
       "category": "corporate",
       "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423406-aktsii-samoleta"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398203"
+        }
+      ],
+      "published_at": "2026-12-23T18:42:00+03:00"
+    },
+    {
+      "id": "cb-inflation-expectations-december",
+      "headline": "Инфляционные и ценовые ожидания в России немного повысились в декабре",
+      "context": "По данным Банка России, ценовые ожидания выросли практически во всех крупных отраслях экономики.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/economics/news/2026/12/23/1423393-tsenovie-ozhidaniya"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398198"
+        }
+      ],
+      "published_at": "2026-12-23T18:22:00+03:00"
+    },
+    {
+      "id": "tbank-rsbu-profit-11m",
+      "headline": "Чистая прибыль Т-Банка по РСБУ за 11 месяцев 2026 года выросла в два раза до 173,5 млрд рублей",
+      "context": "Финансовый результат банка за январь-ноябрь 2026 года увеличился вдвое по сравнению с прошлым годом.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423383-pribil-t-banka"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398197"
+        }
+      ],
+      "published_at": "2026-12-23T17:43:00+03:00"
+    },
+    {
+      "id": "cbr-official-ruble-rates",
+      "headline": "Банк России снизил официальный курс доллара США на 24 декабря до 82,33 рубля",
+      "context": "Официальный курс нацвалюты установлен регулятором по итогам внебиржевых торгов.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/23/1423398-kurs-dollara"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323345"
+        }
+      ],
+      "published_at": "2026-12-23T18:21:00+03:00"
+    },
+    {
+      "id": "china-rare-earths-restrictions",
+      "headline": "Китай рассматривает возможность расширения ограничений на экспорт редкоземельных металлов",
+      "context": "Пекин обсуждает эти меры в ответ на новые ограничения США в сфере полупроводников и микрочипов.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87966"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398200"
+        }
+      ],
+      "published_at": "2026-12-23T15:32:00+03:00"
+    },
+    {
+      "id": "cb-inflation-target-2027",
+      "headline": "Банк России ожидает возврата инфляции к целевым 4% к концу 2027 года",
+      "context": "По прогнозу регулятора, текущие темпы роста цен вернутся к 4% в первом полугодии 2027 года.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87965"
+        }
+      ],
+      "published_at": "2026-12-23T14:50:00+03:00"
+    },
+    {
+      "id": "novak-oil-gas-forecast-2026",
+      "headline": "Александр Новак спрогнозировал добычу нефти в РФ по итогам 2026 года на уровне 494 млн тонн",
+      "context": "Добыча газа в РФ по итогам года составит 686 млрд кубометров, выросши на 3,5%.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Telegram @if_market_news",
+          "url": "https://t.me/if_market_news/87961"
+        }
+      ],
+      "published_at": "2026-12-23T13:20:00+03:00"
+    },
+    {
+      "id": "eia-us-crude-inventories-build",
+      "headline": "Коммерческие запасы нефти в США увеличились на 828 тысяч баррелей за неделю",
+      "context": "По данным EIA, коммерческие запасы сырой нефти в стране выросли до 423,31 млн баррелей.",
+      "category": "markets",
+      "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/322921"
+          "name": "Telegram @interfax_news",
+          "url": "https://t.me/interfax_news/388314"
+        },
+        {
+          "name": "Telegram @markettwits",
+          "url": "https://t.me/markettwits/398207"
         }
       ],
-      "published_at": "2026-12-22T12:05:00+03:00"
+      "published_at": "2026-12-23T18:47:00+03:00"
+    },
+    {
+      "id": "digital-ruble-fraud-attempts",
+      "headline": "Банк России зафиксировал первые попытки мошеннических хищений средств в цифровых рублях",
+      "context": "Зампред ЦБ Герман Зубарев заявил, что несанкционированные попытки переходов пресекаются антифрод-системами.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25250"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323210"
+        }
+      ],
+      "published_at": "2026-12-23T12:20:00+03:00"
+    },
+    {
+      "id": "msp-credit-restructuring-growth",
+      "headline": "Объем реструктуризаций кредитов МСП банками вырос на 16% до 754,6 млрд рублей",
+      "context": "Средний размер реструктурированного кредита МСП в первом полугодии 2026 года увеличился до 18,3 млн рублей.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25246"
+        }
+      ],
+      "published_at": "2026-12-23T09:38:00+03:00"
+    },
+    {
+      "id": "rnpk-reinsurance-tariffs-raise",
+      "headline": "РНПК повысила тарифы на перестрахование имущественных рисков для убыточных клиентов на 10-30%",
+      "context": "Повышение затронуло склады, заводы и строительно-монтажные риски, при этом для безубыточных клиентов предусмотрены скидки.",
+      "category": "corporate",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Telegram @frank_media",
+          "url": "https://t.me/frank_media/25244"
+        }
+      ],
+      "published_at": "2026-12-23T08:01:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "evening",
-    "title": "Итоги торгового дня",
-    "context": "после закрытия основной сессии Мосбиржи (18:50 МСК)",
-    "last_trading_day": "2026-12-22"
+    "kind": "intraday",
+    "title": "Сводка к текущей сессии",
+    "context": "уже во время основной сессии Мосбиржи",
+    "last_trading_day": "2026-12-23"
   }
 }
