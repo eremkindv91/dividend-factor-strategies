@@ -1,208 +1,177 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:18:50+03:00",
+  "generated_at": "2026-12-24T14:58:39+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские и азиатские фондовые индексы закрылись и торгуются в плюсе, котировки нефти Brent снизились, золото выросло в цене.",
+  "external_backdrop": "Американские и азиатские фондовые индексы закрылись ростом, цены на нефть Brent снижаются.",
   "market_snapshot": [
     {
       "name": "S&P 500",
       "value": "7378.44",
       "change_pct": "+0.82%",
-      "as_of": "закрытие 23.12",
+      "as_of": "2026-12-23",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
       "value": "25028.96",
       "change_pct": "+1.14%",
-      "as_of": "закрытие 23.12",
+      "as_of": "2026-12-23",
       "group": "global_equity"
     },
     {
       "name": "Nikkei 225",
       "value": "60615.39",
       "change_pct": "+0.70%",
-      "as_of": "24.12",
+      "as_of": "2026-12-24",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
       "value": "22697.41",
       "change_pct": "+0.46%",
-      "as_of": "24.12",
+      "as_of": "2026-12-24",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "88.01",
-      "change_pct": "-2.91%",
-      "as_of": "24.12",
+      "value": "88.40",
+      "change_pct": "-2.48%",
+      "as_of": "2026-12-24",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3675.50",
-      "change_pct": "+1.57%",
-      "as_of": "24.12",
+      "value": "3660.30",
+      "change_pct": "+1.15%",
+      "as_of": "2026-12-24",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2187.40",
-      "change_pct": "-0.08%",
-      "as_of": "24.12 12:18",
+      "value": "2185.32",
+      "change_pct": "-0.17%",
+      "as_of": "2026-12-24 14:58:34",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "836.96",
-      "change_pct": "-0.08%",
-      "as_of": "24.12 12:18",
+      "value": "836.16",
+      "change_pct": "-0.17%",
+      "as_of": "2026-12-24 14:58:36",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "82.81",
-      "change_pct": "-0.52%",
-      "as_of": "24.12 12:18",
+      "value": "82.82",
+      "change_pct": "-0.07%",
+      "as_of": "2026-12-24 14:58:32",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
       "value": "12.26",
-      "change_pct": "-0.09%",
-      "as_of": "24.12 12:18",
+      "change_pct": "-0.08%",
+      "as_of": "2026-12-24 14:58:38",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "sber-crypto-launch",
-      "headline": "Сбербанк запустил куплю и продажу криптовалют в мобильном приложении на Android",
-      "context": "Банк добавил операции с биткоином и Ethereum для клиентов в приложении и веб-версии «Сбербанк онлайн».",
-      "category": "tech",
+      "id": "cbr-banking-sector-profit-nov-2026",
+      "headline": "Чистая прибыль российских банков за ноябрь 2026 года выросла до 369 млрд рублей",
+      "context": "С начала 2026 года совокупный финансовый результат банковского сектора составил 4,3 трлн рублей.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323411"
-        },
-        {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25261"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9207774"
+          "url": "https://frankmedia.ru/323500"
         }
       ],
-      "published_at": "2026-12-24T10:00:00+03:00"
+      "published_at": "2026-12-24T14:39:00+03:00"
     },
     {
-      "id": "weekly-inflation-acceleration",
-      "headline": "Недельная инфляция в России ускорилась до 0,26% а годовая составила 7,82%",
-      "context": "С 15 по 22 декабря 2026 года рост цен ускорился с 0,25% неделей ранее, при этом плодоовощная продукция подорожала на 2,8%.",
+      "id": "business-meeting-putin-rate-discussion",
+      "headline": "Крупный бизнес обсудил с Президентом РФ ключевую ставку ЦБ и курс рубля",
+      "context": "По словам главы РСПП Александра Шохина, на встрече также поднимался вопрос ущерба от атак беспилотников.",
       "category": "macro",
-      "investment_relevant": false,
-      "importance": 5,
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25256"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9208074"
         }
       ],
-      "published_at": "2026-12-23T19:41:00+03:00"
+      "published_at": "2026-12-24T14:34:00+03:00"
     },
     {
-      "id": "sber-raises-deposit-rates",
-      "headline": "Сбербанк объявил о повышении ставок по вкладам и накопительным продуктам с 24 декабря",
-      "context": "Изменения условий по вкладам вступают в силу с 24 декабря 2026 года.",
+      "id": "us-china-trade-truce-extended",
+      "headline": "США и Китай договорились продлить торговое перемирие на шесть месяцев до июля",
+      "context": "Соглашение ограничивает взаимные тарифы и поддерживает экспорт критически важных полезных ископаемых из КНР.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://t.me/if_market_news/87991"
+        }
+      ],
+      "published_at": "2026-12-24T14:29:00+03:00"
+    },
+    {
+      "id": "sberbank-vtb-deposit-rates-increase",
+      "headline": "Сбербанк и ВТБ повысили ставки по вкладам для новых средств до 14% и 14,6%",
+      "context": "Повышенные процентные ставки действуют при условии размещения средств, которых не было на счетах банков в предыдущие месяцы.",
       "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/quote/12/12/2026/6b1a6096bda19483135d11c0"
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/323493"
         }
       ],
-      "published_at": "2026-12-24T12:10:00+03:00"
+      "published_at": "2026-12-24T14:08:00+03:00"
     },
     {
-      "id": "cb-dropper-ranking-private",
-      "headline": "Банк России не будет публиковать в открытом доступе ренкинг банков по борьбе с дропперами",
-      "context": "Доступ к оценкам эффективности антифрод-систем кредитных организаций получит только банковский сектор.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "sber-launches-crypto-trading-android",
+      "headline": "Сбербанк запустил покупку и продажу криптовалют в приложении на Android",
+      "context": "Клиентам банк предоставил доступ к операциям с Bitcoin и Ethereum после прохождения обязательного тестирования.",
+      "category": "banks",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323433"
-        },
-        {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25263"
+          "url": "https://t.me/frank_media/25261"
         }
       ],
-      "published_at": "2026-12-24T11:32:00+03:00"
+      "published_at": "2026-12-24T10:00:00+03:00"
     },
     {
-      "id": "gov-developers-loan-relief",
-      "headline": "Правительство обсудит с ЦБ меры по снижению процентной нагрузки для застройщиков",
-      "context": "Вице-премьер Марат Хуснуллин заявил о планируемом обсуждении смягчения условий по кредитам для строительной отрасли.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398270"
-        }
-      ],
-      "published_at": "2026-12-24T10:54:00+03:00"
-    },
-    {
-      "id": "pension-accumulation-pds-transfer",
-      "headline": "Госдума одобрила законопроект об автоматическом переводе пенсионных накоплений в ПДС с апреля 2027 года",
-      "context": "Минфин предлагает автоматически переводить сформированные пенсионные накопления граждан в программу долгосрочных сбережений.",
-      "category": "macro",
+      "id": "cbr-suspension-suspicious-bank-transfers",
+      "headline": "Банки с марта 2027 года смогут задерживать подозрительные переводы на шесть часов",
+      "context": "Банк России рассчитывает, что дополнительная пауза поможет уберечь средства граждан от мошенников.",
+      "category": "cb_policy",
       "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Telegram @if_market_news",
-          "url": "https://t.me/if_market_news/87982"
-        }
-      ],
-      "published_at": "2026-12-24T09:54:00+03:00"
-    },
-    {
-      "id": "fas-fine-pik-lovitel",
-      "headline": "ФАС оштрафовала структуры девелопера ПИК и оператора Ловител за ограничение доступа провайдеров",
-      "context": "Сумма оборотного штрафа оператора «Ловител» составила 58 млн рублей из-за нарушений на объектах застройщика.",
-      "category": "corporate",
-      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323431"
-        },
-        {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25262"
+          "name": "ТАСС",
+          "url": "https://t.me/if_market_news/87984"
         }
       ],
-      "published_at": "2026-12-24T11:12:00+03:00"
+      "published_at": "2026-12-24T11:30:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "tmk-bonds-debt-restructuring",
-      "headline": "ТМК заявила о намерении исполнить обязательства по облигациям и обратилась за господдержкой",
-      "context": "Компания ведет переговоры с банковскими партнерами о реструктуризации кредитов на фоне долговой нагрузки.",
+      "id": "tmk-debt-restructuring-negotiations",
+      "headline": "ТМК ведет переговоры с банками о реструктуризации долга и запросила господдержку",
+      "context": "В компании заявили о намерении в полном объеме исполнять обязательства перед держателями облигаций.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -210,22 +179,14 @@
         {
           "name": "Ведомости",
           "url": "https://www.vedomosti.ru/business/news/2026/12/23/1423400-tmk-podtverdila"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398201"
-        },
-        {
-          "name": "Telegram @if_market_news",
-          "url": "https://t.me/if_market_news/87971"
         }
       ],
       "published_at": "2026-12-23T18:43:00+03:00"
     },
     {
-      "id": "samolet-demoted-third-listing",
-      "headline": "Московская биржа переведет акции девелопера Самолет в третий котировальный список с 25 декабря",
-      "context": "Акции компании переводятся из первого уровня листинга в третий котировальный список.",
+      "id": "moex-samolet-third-listing-level",
+      "headline": "Московская биржа переведет акции ГК Самолет в третий уровень листинга с 25 декабря",
+      "context": "Решение о понижении уровня котировального списка было опубликовано площадкой в конце торговой сессии.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
@@ -233,187 +194,129 @@
         {
           "name": "Ведомости",
           "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423406-aktsii-samoleta"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398203"
         }
       ],
       "published_at": "2026-12-23T18:42:00+03:00"
     },
     {
-      "id": "cb-inflation-expectations-december",
-      "headline": "Инфляционные и ценовые ожидания в России немного повысились в декабре",
-      "context": "По данным Банка России, ценовые ожидания выросли практически во всех крупных отраслях экономики.",
+      "id": "cbr-inflation-return-target-2027",
+      "headline": "Банк России ожидает возвращения текущих темпов инфляции к 4% в первой половине 2027 года",
+      "context": "Годовая инфляция при этом должна вернуться к целевому уровню ближе к концу 2027 года.",
       "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/economics/news/2026/12/23/1423393-tsenovie-ozhidaniya"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398198"
-        }
-      ],
-      "published_at": "2026-12-23T18:22:00+03:00"
-    },
-    {
-      "id": "tbank-rsbu-profit-11m",
-      "headline": "Чистая прибыль Т-Банка по РСБУ за 11 месяцев 2026 года выросла в два раза до 173,5 млрд рублей",
-      "context": "Финансовый результат банка за январь-ноябрь 2026 года увеличился вдвое по сравнению с прошлым годом.",
-      "category": "banks",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423383-pribil-t-banka"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398197"
-        }
-      ],
-      "published_at": "2026-12-23T17:43:00+03:00"
-    },
-    {
-      "id": "cbr-official-ruble-rates",
-      "headline": "Банк России снизил официальный курс доллара США на 24 декабря до 82,33 рубля",
-      "context": "Официальный курс нацвалюты установлен регулятором по итогам внебиржевых торгов.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/finance/news/2026/12/23/1423398-kurs-dollara"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323345"
-        }
-      ],
-      "published_at": "2026-12-23T18:21:00+03:00"
-    },
-    {
-      "id": "china-rare-earths-restrictions",
-      "headline": "Китай рассматривает возможность расширения ограничений на экспорт редкоземельных металлов",
-      "context": "Пекин обсуждает эти меры в ответ на новые ограничения США в сфере полупроводников и микрочипов.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Telegram @if_market_news",
-          "url": "https://t.me/if_market_news/87966"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398200"
-        }
-      ],
-      "published_at": "2026-12-23T15:32:00+03:00"
-    },
-    {
-      "id": "cb-inflation-target-2027",
-      "headline": "Банк России ожидает возврата инфляции к целевым 4% к концу 2027 года",
-      "context": "По прогнозу регулятора, текущие темпы роста цен вернутся к 4% в первом полугодии 2027 года.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Telegram @if_market_news",
+          "name": "Банк России",
           "url": "https://t.me/if_market_news/87965"
         }
       ],
       "published_at": "2026-12-23T14:50:00+03:00"
     },
     {
-      "id": "novak-oil-gas-forecast-2026",
-      "headline": "Александр Новак спрогнозировал добычу нефти в РФ по итогам 2026 года на уровне 494 млн тонн",
-      "context": "Добыча газа в РФ по итогам года составит 686 млрд кубометров, выросши на 3,5%.",
-      "category": "macro",
-      "investment_relevant": false,
+      "id": "cbr-inflation-expectations-december-growth",
+      "headline": "ЦБ зафиксировал небольшой рост инфляционных ожиданий населения и предприятий в декабре",
+      "context": "Ценовые ожидания бизнеса выросли практически во всех ключевых отраслях экономики.",
+      "category": "cb_policy",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Telegram @if_market_news",
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/economics/news/2026/12/23/1423393-tsenovie-ozhidaniya"
+        }
+      ],
+      "published_at": "2026-12-23T18:22:00+03:00"
+    },
+    {
+      "id": "tbank-11m-rsbu-net-profit-doubled",
+      "headline": "Чистая прибыль Т-Банка по РСБУ за 11 месяцев 2026 года выросла в два раза",
+      "context": "Финансовый результат кредитной организации за указанный период достиг 173,5 млрд рублей.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423383-pribil-t-banka"
+        }
+      ],
+      "published_at": "2026-12-23T17:43:00+03:00"
+    },
+    {
+      "id": "china-rare-earth-export-restrictions-plan",
+      "headline": "Китай рассматривает введение жестких ограничений на экспорт редкоземельных металлов",
+      "context": "Мера разрабатывается в ответ на принятие в США нового законодательства о технологических ограничениях.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://t.me/if_market_news/87966"
+        }
+      ],
+      "published_at": "2026-12-23T15:32:00+03:00"
+    },
+    {
+      "id": "novak-oil-export-gas-production-2026",
+      "headline": "Добыча газа в России в 2026 году вырастет на 3,5% до 686 млрд кубометров",
+      "context": "Вице-премьер Александр Новак отметил, что экспортные мощности по нефти задействованы на максимуме.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Интерфакс",
           "url": "https://t.me/if_market_news/87961"
         }
       ],
       "published_at": "2026-12-23T13:20:00+03:00"
     },
     {
-      "id": "eia-us-crude-inventories-build",
-      "headline": "Коммерческие запасы нефти в США увеличились на 828 тысяч баррелей за неделю",
-      "context": "По данным EIA, коммерческие запасы сырой нефти в стране выросли до 423,31 млн баррелей.",
-      "category": "markets",
-      "investment_relevant": false,
+      "id": "us-eia-crude-oil-inventories-increase",
+      "headline": "Коммерческие запасы нефти в США за неделю выросли на 828 тысяч баррелей",
+      "context": "Общий объем запасов в американских хранилищах увеличился до 423,31 млн баррелей.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Telegram @interfax_news",
-          "url": "https://t.me/interfax_news/388314"
-        },
-        {
-          "name": "Telegram @markettwits",
-          "url": "https://t.me/markettwits/398207"
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1138548"
         }
       ],
       "published_at": "2026-12-23T18:47:00+03:00"
     },
     {
-      "id": "digital-ruble-fraud-attempts",
-      "headline": "Банк России зафиксировал первые попытки мошеннических хищений средств в цифровых рублях",
-      "context": "Зампред ЦБ Герман Зубарев заявил, что несанкционированные попытки переходов пресекаются антифрод-системами.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "cbr-sme-loan-restructuring-growth-1h2026",
+      "headline": "Объем реструктуризаций кредитов малого и среднего бизнеса вырос на 16% в первом полугодии",
+      "context": "Средний размер реструктурированного банками кредита МСП увеличился на 61% до 18,3 млн рублей.",
+      "category": "banks",
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
-        {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25250"
-        },
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323210"
-        }
-      ],
-      "published_at": "2026-12-23T12:20:00+03:00"
-    },
-    {
-      "id": "msp-credit-restructuring-growth",
-      "headline": "Объем реструктуризаций кредитов МСП банками вырос на 16% до 754,6 млрд рублей",
-      "context": "Средний размер реструктурированного кредита МСП в первом полугодии 2026 года увеличился до 18,3 млн рублей.",
-      "category": "banks",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Telegram @frank_media",
           "url": "https://t.me/frank_media/25246"
         }
       ],
       "published_at": "2026-12-23T09:38:00+03:00"
     },
     {
-      "id": "rnpk-reinsurance-tariffs-raise",
-      "headline": "РНПК повысила тарифы на перестрахование имущественных рисков для убыточных клиентов на 10-30%",
-      "context": "Повышение затронуло склады, заводы и строительно-монтажные риски, при этом для безубыточных клиентов предусмотрены скидки.",
-      "category": "corporate",
-      "investment_relevant": false,
+      "id": "minfin-osago-payout-limit-amendment",
+      "headline": "Минфин рассчитывает в начале 2027 года ограничить выплаты по ОСАГО лимитом в 400 тысяч рублей",
+      "context": "Поправки исключат взыскание со страховщиков компенсаций сверх установленного законом лимита.",
+      "category": "cb_policy",
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Telegram @frank_media",
-          "url": "https://t.me/frank_media/25244"
+          "name": "Известия",
+          "url": "https://t.me/frank_media/25245"
         }
       ],
-      "published_at": "2026-12-23T08:01:00+03:00"
+      "published_at": "2026-12-23T08:49:00+03:00"
     }
   ],
   "today_agenda": [],
