@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:29:16+03:00",
+  "generated_at": "2026-12-25T14:49:52+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись ростом, торги на азиатских площадках проходят разнонаправленно, цены на нефть Brent и золото демонстрируют положительную динамику.",
+  "external_backdrop": "Американские фондовые индексы и золото завершили прошлую сессию ростом, торги в Азии демонстрируют разнонаправленную динамику.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -48,77 +48,122 @@
     },
     {
       "name": "IMOEX",
-      "value": "2206.86",
-      "change_pct": "+1.15%",
-      "as_of": "2026-12-25 12:29:11",
+      "value": "2207.66",
+      "change_pct": "+1.19%",
+      "as_of": "2026-12-25 14:49:48",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "847.37",
-      "change_pct": "+1.15%",
-      "as_of": "2026-12-25 12:29:13",
+      "value": "847.61",
+      "change_pct": "+1.18%",
+      "as_of": "2026-12-25 14:49:50",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "82.75",
-      "change_pct": "+0.09%",
-      "as_of": "2026-12-25 12:29:11",
+      "value": "82.65",
+      "change_pct": "-0.12%",
+      "as_of": "2026-12-25 14:49:49",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.22",
-      "change_pct": "-0.35%",
-      "as_of": "2026-12-25 12:29:15",
+      "value": "12.24",
+      "change_pct": "-0.21%",
+      "as_of": "2026-12-25 14:49:51",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "uglk-mine-accident",
-      "headline": "На шахте «Восточная» компании ЮГК произошло обрушение и остановлены все подземные работы",
-      "context": "Двое горняков перестали выходить на связь после ЧП, в результате чего акции Южноуральского ГЗК перешли к снижению на бирже.",
+      "id": "samolet-restructuring-and-coupon",
+      "headline": "ГК Самолет не полностью выплатила купон по облигациям и согласовала условия реструктуризации долга с банками",
+      "context": "Девелопер перечислил 6,03 рубля на бумагу вместо 13,77 рубля и подписал договор о синдицированном кредите с банками-кредиторами.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1138872"
+          "url": "https://t.me/if_market_news/88021"
         },
         {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/quote/25/12/2026/6b2e32b0a5e82139c270604e"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1423970-banki-samolet-dogovor"
         }
       ],
-      "published_at": "2026-12-25T12:22:00+03:00"
+      "published_at": "2026-12-25T13:34:00+03:00"
     },
     {
-      "id": "bcs-vtb-takeover-refutal",
-      "headline": "Появилась информация о возможной продаже инвестиционной компании БКС банку ВТБ с последующим опровержением",
-      "context": "СМИ оценили потенциальную сделку в 70–150 млрд рублей, однако БКС заявил об отсутствии переговоров и планах самостоятельных покупок.",
+      "id": "ugk-vostotchnaya-mine-accident",
+      "headline": "Компания ЮГК остановила подземные работы на шахте Восточная из-за обрушения породы",
+      "context": "ЧП произошло в Челябинской области, после происшествия два человека не выходят на связь.",
       "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://t.me/if_market_news/88017"
+        }
+      ],
+      "published_at": "2026-12-25T12:45:00+03:00"
+    },
+    {
+      "id": "bcs-vtb-acquisition-talks",
+      "headline": "ВТБ рассматривает возможность покупки брокерской и финансовой группы БКС",
+      "context": "Стоимость потенциальной сделки оценивается источниками в диапазоне от 70 до 150 млрд рублей, при этом БКС факт переговоров опровергает.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323670"
+          "url": "https://t.me/frank_media/25276"
+        }
+      ],
+      "published_at": "2026-12-25T07:44:00+03:00"
+    },
+    {
+      "id": "sovfed-usdt-vat-exemption",
+      "headline": "Совет Федерации одобрил освобождение сделок со стейблкоином USDT и ИЦИ от НДС",
+      "context": "Норма распространяется на операции, совершенные с 1 сентября 2026 года.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://t.me/interfax_news/388692"
         },
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/25/1423894-bks-oprovergli"
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1424012-sovet-federatsii-odobril-zakon"
         }
       ],
-      "published_at": "2026-12-25T11:51:00+03:00"
+      "published_at": "2026-12-25T14:32:00+03:00"
+    },
+    {
+      "id": "sovfed-illegal-mining-penalties",
+      "headline": "Совет Федерации одобрил введение уголовной ответственности и крупной ответственности за незаконный майнинг",
+      "context": "Закон предусматривает наказание до пяти лет лишения свободы и штрафы до 10 млн рублей за нарушение правил майнинговой деятельности.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9224085"
+        }
+      ],
+      "published_at": "2026-12-25T14:15:00+03:00"
     },
     {
       "id": "bspb-strategy-2029",
-      "headline": "Банк «Санкт-Петербург» утвердил новую стратегию развития до 2029 года с ориентиром по ROE от 15%",
-      "context": "Совет директоров кредитной организации зафиксировал целевой показатель рентабельности капитала на уровне не менее 15% и соотношение расходов к доходам не выше 36%.",
-      "category": "corporate",
+      "headline": "Банк Санкт-Петербург утвердил новую стратегию развития до 2029 года",
+      "context": "Финансовая организация таргетирует рентабельность капитала ROE не менее 15% и соотношение расходов к доходам CIR не выше 36%.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
@@ -130,195 +175,104 @@
       "published_at": "2026-12-25T10:30:00+03:00"
     },
     {
-      "id": "jetlend-cb-restrictions",
-      "headline": "Банк России потребовал сменить руководство JetLend и ограничил проведение операций привлечения инвестиций",
-      "context": "Регулятор выставил предписание оператору инвестиционной платформы с требованием замены единоличного исполнительного органа.",
-      "category": "cb_policy",
-      "investment_relevant": true,
+      "id": "cash-in-circulation-record-growth",
+      "headline": "Прирост объема наличных денег в России за 11 месяцев вырос более чем на 3 триллиона рублей",
+      "context": "По итогам 2026 года общий объем наличных средств в обращении может достичь 23,4 трлн рублей.",
+      "category": "macro",
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323721"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1423918-smenit-rukovoditelya-jetlend"
+          "url": "https://t.me/frank_media/25278"
         }
       ],
-      "published_at": "2026-12-25T11:29:00+03:00"
+      "published_at": "2026-12-25T08:55:00+03:00"
     },
     {
-      "id": "dividends-forecast-2027",
-      "headline": "«Т-Банк Инвестиции» спрогнозировал рост суммарных дивидендных выплат российских эмитентов в 2027 году до 4,5 трлн рублей",
-      "context": "Ожидаемый объем выплат на 22% превышает показатели 2026 года, при этом на розничных инвесторов придет около 550–560 млрд рублей.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88009"
-        }
-      ],
-      "published_at": "2026-12-25T09:29:00+03:00"
-    },
-    {
-      "id": "deposit-tax-changes-2027",
-      "headline": "Минфин РФ подтвердил включение процентов по банковским вкладам в общую налоговую базу с 2027 года",
-      "context": "Согласно новым правилам, функции налоговых агентов по удержанию НДФЛ с процентных доходов будут возложены непосредственно на банки.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1392319.php"
-        }
-      ],
-      "published_at": "2026-12-25T12:07:00+03:00"
-    },
-    {
-      "id": "diamond-sanctions-rerouting",
-      "headline": "Санкции стран G7 перенаправили экспортные потоки российского алмазного сырья в Китай и ОАЭ",
-      "context": "Поставки российских алмазов в Евросоюз сократились до нуля, при этом в 2025 году Китай импортировал 13 млн каратов сырья на $0,98 млрд.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323635"
-        }
-      ],
-      "published_at": "2026-12-24T19:58:00+03:00"
-    },
-    {
-      "id": "bashinformsvyaz-dividends",
-      "headline": "Совет директоров «Башинформсвязи» рекомендовал выплатить дивиденды в размере 0,412 рубля на акцию",
-      "context": "Рекомендация по выплате дивидендных средств утверждена на заседании совета директоров компании 25 декабря.",
+      "id": "rusal-inert-anode-technology",
+      "headline": "Русал перешел к промышленному внедрению технологии инертных анодов на Красноярском алюмзаводе",
+      "context": "Компания произвела уже свыше 6,5 тыс. тонн алюминия по новой технологии.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1392328.php"
+          "url": "https://smart-lab.ru/blog/1392417.php"
         }
       ],
-      "published_at": "2026-12-25T12:19:00+03:00"
+      "published_at": "2026-12-25T14:35:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "bank-sector-profit-nov",
-      "headline": "Чистая прибыль российского банковского сектора в ноябре 2026 года выросла до 369 миллиардов рублей",
-      "context": "По данным Банка России, с начала года финансовый результат банков достиг 4,3 трлн рублей, увеличившись на 27% к аналогичному периоду прошлого года.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323500"
-        },
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/87992"
-        }
-      ],
-      "published_at": "2026-12-24T15:20:00+03:00"
-    },
-    {
-      "id": "sber-vtb-deposit-rates",
-      "headline": "Сбербанк и ВТБ повысили процентные ставки по сберегательным вкладам для привлечения новых средств клиентов",
-      "context": "Максимальная ставка в Сбербанке составила 14% на сроки от 3 до 9 месяцев, а в ВТБ достигла 14,6% для категории клиентов Private Banking.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323493"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25264"
-        }
-      ],
-      "published_at": "2026-12-24T14:08:00+03:00"
-    },
-    {
-      "id": "asv-insurance-rates-cut",
-      "headline": "АСВ утвердило снижение базовой ставки страховых взносов по долгосрочным рублевым вкладам до 0,05%",
-      "context": "Решение вступит в силу с 1 апреля 2027 года для вкладов от трех лет, тогда как ставка по валютным депозитам будет повышена до 0,3%.",
+      "id": "asv-deposit-insurance-rate-cut",
+      "headline": "АСВ снизит базовую ставку страховых взносов по долгосрочным рублевым вкладам до 0,05 процента",
+      "context": "Изменения вступят в силу с 1 апреля 2027 года, ставка по валютным вкладам вырастет до 0,3%.",
       "category": "cb_policy",
-      "investment_relevant": true,
+      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/323488"
-        },
-        {
-          "name": "@frank_media",
           "url": "https://t.me/frank_media/25265"
         }
       ],
       "published_at": "2026-12-24T14:22:00+03:00"
     },
     {
-      "id": "us-china-trade-truce",
-      "headline": "США и Китай согласовали продление действующего торгового перемирия сроком до 10 июля",
-      "context": "Соглашение ограничивает введение взаимных тарифов и обеспечивает сохранение поставок критически важных полезных ископаемых.",
-      "category": "geopolitics",
+      "id": "bank-sector-profit-november-2026",
+      "headline": "Чистая прибыль российских банков в ноябре 2026 года поднялась до 369 миллиардов рублей",
+      "context": "С начала года показатель достиг 4,3 трлн рублей, увеличившись на 27% в годовом выражении.",
+      "category": "banks",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25267"
+        }
+      ],
+      "published_at": "2026-12-24T14:39:00+03:00"
+    },
+    {
+      "id": "sber-vtb-deposit-rates-increase",
+      "headline": "Сбербанк и ВТБ повысили процентные ставки по вкладам для новых денежных средств",
+      "context": "Максимальные доходности по привлеченным ресурсам выросли до 14% в Сбербанке и до 14,6% в ВТБ.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25264"
+        }
+      ],
+      "published_at": "2026-12-24T14:08:00+03:00"
+    },
+    {
+      "id": "us-china-trade-truce-extension",
+      "headline": "США и Китай согласовали продление торгового соглашения до 10 июля",
+      "context": "Решение сохраняет ограничения на тарифы и поддерживает регулярные поставки критического минерального сырья.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Интерфакс",
           "url": "https://t.me/if_market_news/87991"
         }
       ],
       "published_at": "2026-12-24T14:29:00+03:00"
     },
     {
-      "id": "rusagro-lawsuit-moshkovich",
-      "headline": "Совокупная сумма требований по уголовному делу основателя «Русагро» Вадима Мошковича превысила 57 миллиардов рублей",
-      "context": "Точный размер предъявленных исковых требований в рамках судебного разбирательства составил 57 536 554 958 рублей.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9208354"
-        }
-      ],
-      "published_at": "2026-12-24T18:24:00+03:00"
-    },
-    {
-      "id": "steel-import-excise-discussion",
-      "headline": "Правительство Российской Федерации вернулось к обсуждению введения акциза на импортную стальную продукцию",
-      "context": "Возобновление дискуссии в правительстве произошло спустя месяц после заявления Минфина об отсутствии подобных планов.",
+      "id": "minfin-eurobond-coupon-payment",
+      "headline": "Минфин России выплатил купонный доход по еврооблигациям в объеме 13,1 миллиарда рублей",
+      "context": "Выплата произведена в соответствии с действующим порядком обслуживания государственного долга.",
       "category": "macro",
       "investment_relevant": true,
       "importance": 4,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398321"
-        }
-      ],
-      "published_at": "2026-12-24T17:58:00+03:00"
-    },
-    {
-      "id": "minfin-eurobond-coupon",
-      "headline": "Министерство финансов РФ выплатило купонный доход по государственным еврооблигациям на 13,1 миллиарда рублей",
-      "context": "Выплата купона по суверенным евробондам исполнена министерством в соответствии с установленным регламентом.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 3,
       "sources": [
         {
           "name": "Ведомости",
@@ -328,9 +282,24 @@
       "published_at": "2026-12-24T18:00:00+03:00"
     },
     {
-      "id": "glorax-share-buyback",
-      "headline": "Девелопер «Глоракс» завершил выкуп у акционеров 2,36% от общего количества ценных бумаг компании",
-      "context": "Компания осуществила приобретение акций в рамках ранее зафиксированного объема корпоративных процедур.",
+      "id": "steel-import-excise-tax-discussion",
+      "headline": "Правительство возобновило обсуждение вопроса о введении акциза на импортную сталь",
+      "context": "Тема вернулась в повестку кабмина спустя месяц после заявления Минфина об отсутствии подобных планов.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "MarketTwits",
+          "url": "https://t.me/markettwits/398321"
+        }
+      ],
+      "published_at": "2026-12-24T17:57:00+03:00"
+    },
+    {
+      "id": "glorax-buyback-completion",
+      "headline": "Девелопер Глоракс выкупил 2,36 процента собственных ценных бумаг у акционеров",
+      "context": "Сделка по приобретению доли от общего объема активов компании завершена.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
@@ -343,9 +312,24 @@
       "published_at": "2026-12-24T17:43:00+03:00"
     },
     {
-      "id": "ugkd-credit-collateral-approval",
-      "headline": "Совет директоров компании ЮГК одобрил передачу имущества в залог для обеспечения кредитной линии",
-      "context": "Решение органа управления золотоограничительной компании направлено на обеспечение обязательств по привлекаемому финансированию.",
+      "id": "rusagro-lawsuit-claims-growth",
+      "headline": "Сумма исковых требований в уголовном деле основателя Русагро превысила 57 миллиардов рублей",
+      "context": "Общий размер совокупных претензий по делу Вадима Мошковича составил 57,536 млрд рублей.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9208354"
+        }
+      ],
+      "published_at": "2026-12-24T18:24:00+03:00"
+    },
+    {
+      "id": "ugk-credit-line-pledge",
+      "headline": "Совет директоров ЮГК утвердил передачу имущества в залог для обеспечения кредитной линии",
+      "context": "Параметры и размер кредитных ресурсов компанией не раскрываются.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
@@ -356,6 +340,21 @@
         }
       ],
       "published_at": "2026-12-24T18:41:00+03:00"
+    },
+    {
+      "id": "self-employed-pension-rights-plan",
+      "headline": "Минфин планирует проработать порядок формирования пенсионных прав самозанятых гражданам после 2028 года",
+      "context": "Ведомство указывает на отсутствие отчислений в Социальный фонд в рамках действующего налогового режима.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25269"
+        }
+      ],
+      "published_at": "2026-12-24T15:39:00+03:00"
     }
   ],
   "today_agenda": [],
