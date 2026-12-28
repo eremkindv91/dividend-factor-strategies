@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T21:59:07+03:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T13:20:49+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы S&P 500 и Nasdaq закрылись ростом, цены на нефть Brent снизились на 2,99%.",
+  "external_backdrop": "Американские фондовые индексы закрылись ростом, в то время как азиатские площадки и котировки нефти Brent снижаются.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,315 +20,182 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "60245.04",
-      "change_pct": "-0.61%",
-      "as_of": "2026-12-25",
+      "value": "59947.27",
+      "change_pct": "-0.49%",
+      "as_of": "2026-12-28",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22697.41",
-      "change_pct": "+0.46%",
-      "as_of": "2026-12-24",
+      "value": "22383.55",
+      "change_pct": "-1.38%",
+      "as_of": "2026-12-28",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "87.94",
-      "change_pct": "-2.99%",
-      "as_of": "2026-12-24",
+      "value": "88.58",
+      "change_pct": "-2.44%",
+      "as_of": "2026-12-28",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3651.50",
-      "change_pct": "+0.91%",
-      "as_of": "2026-12-24",
+      "value": "3614.60",
+      "change_pct": "-0.88%",
+      "as_of": "2026-12-28",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2210.40",
-      "change_pct": "+0.25%",
-      "as_of": "2026-12-27 19:00:02",
+      "value": "2182.20",
+      "change_pct": "-1.03%",
+      "as_of": "2026-12-28 13:20:46",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "850.17",
-      "change_pct": "+0.25%",
-      "as_of": "2026-12-27 19:00:02",
+      "value": "839.33",
+      "change_pct": "-1.03%",
+      "as_of": "2026-12-28 13:20:47",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "82.70",
-      "change_pct": "-0.06%",
-      "as_of": "2026-12-25 23:55:00",
+      "value": "82.92",
+      "change_pct": "+0.01%",
+      "as_of": "2026-12-28 13:20:46",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.24",
-      "change_pct": "-0.19%",
-      "as_of": "2026-12-25 23:50:02",
+      "value": "12.26",
+      "change_pct": "+0.13%",
+      "as_of": "2026-12-28 13:20:49",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "promomed-ozempic-analog",
-      "headline": "Правительство разрешило Промомеду выпускать аналог Оземпика без согласия правообладателя",
-      "context": "Распоряжение подписано на основе статьи 1360 ГК РФ и действует до конца 2028 года.",
+      "id": "usa-strikes-cuba",
+      "headline": "США нанесли авиаудары по военным объектам на территории Кубы",
+      "context": "На фоне геополитической эскалации индекс Мосбиржи ускорил падение ниже уровня 2200 пунктов.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/politics/28/12/2026/6b32116e73fcd8f3f7f35d34"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9225588"
+        }
+      ],
+      "published_at": "2026-12-28T12:21:00+03:00"
+    },
+    {
+      "id": "totalenergies-yamal-lng",
+      "headline": "TotalEnergies перенаправит российский СПГ в третьи страны после вступления в силу эмбарго ЕС",
+      "context": "Французская компания владеет 20% в проекте Ямал СПГ и использует исключения из санкционного законодательства Евросоюза.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398579"
+        }
+      ],
+      "published_at": "2026-12-28T13:13:00+03:00"
+    },
+    {
+      "id": "transneft-lawsuits-slavneft",
+      "headline": "Транснефть подала судебные иски к Славнефти и Мессояханефтегазу на 2,7 млрд рублей",
+      "context": "Заявления зарегистрированы Арбитражным судом Москвы 25 декабря 2026 года.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "SmartLab",
+          "url": "https://smart-lab.ru/blog/1393141.php"
+        }
+      ],
+      "published_at": "2026-12-28T12:15:00+03:00"
+    },
+    {
+      "id": "russia-inflation-forecast-2027",
+      "headline": "Инфляция в России может замедлиться до 5,4% к концу 2027 года",
+      "context": "Согласно консенсус-прогнозу, по итогам 2026 года показатель зафиксируется на уровне 7,7%.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/88058"
+        }
+      ],
+      "published_at": "2026-12-28T09:58:00+03:00"
+    },
+    {
+      "id": "housing-market-decline-2027",
+      "headline": "Рынок новостроек в России может сократиться на 30–35% в 2027 году",
+      "context": "Сокращение связано с недоступностью рыночной ипотеки при текущей ключевой ставке и сворачиванием льготных программ.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/88057"
+        }
+      ],
+      "published_at": "2026-12-28T09:22:00+03:00"
+    },
+    {
+      "id": "it-mortgage-cancellation-regions",
+      "headline": "Российские регионы отказались самостоятельно финансировать IT-ипотеку с 2027 года",
+      "context": "Федеральное субсидирование программы прекращается в конце декабря 2026 года.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/324089"
+        },
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25290"
+        }
+      ],
+      "published_at": "2026-12-28T07:56:00+03:00"
+    },
+    {
+      "id": "promomed-ozempic-generic",
+      "headline": "Правительство разрешило Промомеду производить аналог Оземпика без согласия правообладателя",
+      "context": "Распоряжение подписано по статье 1360 ГК РФ и действует до конца 2028 года.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
           "name": "@if_market_news",
           "url": "https://t.me/if_market_news/88048"
-        },
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398489"
         }
       ],
-      "published_at": "2026-12-27T15:45:00+03:00"
-    },
-    {
-      "id": "frozen-assets-legal-action",
-      "headline": "Кремль пообещал судебное преследование за попытки изъятия или использования российских активов",
-      "context": "Дмитрий Песков прокомментировал заявления Лондона о планах выдать Украине кредит за счет доходов от активов РФ.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9225215"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/27/1424320-london-pitaetsya-podobratsya"
-        }
-      ],
-      "published_at": "2026-12-27T18:23:00+03:00"
-    },
-    {
-      "id": "houthis-attack-saudi-pipeline",
-      "headline": "Йеменские хуситы нанесли удар по нефтепроводу Восток-Запад в Саудовской Аравии",
-      "context": "Удар пришелся по насосной станции номер пять саудовского нефтепровода.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398503"
-        }
-      ],
-      "published_at": "2026-12-27T16:09:00+03:00"
-    },
-    {
-      "id": "tech-fee-enacted-russia",
-      "headline": "В России вступил в силу технологический сбор на смартфоны планшеты и ноутбуки",
-      "context": "Базовая ставка сбора составляет 746 рублей за ноутбук или планшет и 373 рубля за смартфон.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9225149"
-        }
-      ],
-      "published_at": "2026-12-27T13:36:00+03:00"
-    },
-    {
-      "id": "gazprom-armenia-gas-record",
-      "headline": "Газпром обновил абсолютный исторический рекорд суточных поставок российского газа в Армению",
-      "context": "Исторический максиму суточных поставок газа в страну был зафиксирован компаниями 24 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1392743.php"
-        },
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398485"
-        }
-      ],
-      "published_at": "2026-12-26T18:12:00+03:00"
-    },
-    {
-      "id": "fico-arrives-moscow",
-      "headline": "Премьер-министр Словакии Роберт Фицо прибыл в Москву для проведения переговоров",
-      "context": "Правительственный самолет Словакии приземлился в аэропорту Шереметьево.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9225226"
-        },
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/388997"
-        }
-      ],
-      "published_at": "2026-12-27T18:59:00+03:00"
-    },
-    {
-      "id": "russia-gold-production-2027",
-      "headline": "Минприроды заявило о возможности существенного увеличения добычи золота в России в 2027 году",
-      "context": "Ведомство спрогнозировало возможный рост показателей добычи драгоценного металла.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/27/1424297-minprirodi-rf-rossiya"
-        }
-      ],
-      "published_at": "2026-12-27T13:27:00+03:00"
+      "published_at": "2026-12-27T15:53:00+03:00"
     }
   ],
-  "yesterday": [
-    {
-      "id": "council-stock-market-siluanov",
-      "headline": "Правительство России создало Координационный совет по развитию фондового рынка во главе с Силуановым",
-      "context": "Постановление о создании нового органа подписано в правительстве РФ.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1392742.php"
-        }
-      ],
-      "published_at": "2026-12-26T18:05:00+03:00"
-    },
-    {
-      "id": "vtb-additional-issue-375b",
-      "headline": "ВТБ привлек 375 миллиардов рублей в рамках дополнительной эмиссии акций",
-      "context": "Объем привлеченных средств в ходе допэмиссии банка составил 375 миллиардов рублей.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25288"
-        }
-      ],
-      "published_at": "2026-12-26T10:03:00+03:00"
-    },
-    {
-      "id": "banking-sector-profit-11m",
-      "headline": "Прибыль российского банковского сектора за одиннадцать месяцев достигла 4,3 триллиона рублей",
-      "context": "По итогам года прибыль сектора может составит порядка 4,5 триллиона рублей.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@mozgovikresearch",
-          "url": "https://t.me/mozgovikresearch/4117"
-        }
-      ],
-      "published_at": "2026-12-26T19:11:00+03:00"
-    },
-    {
-      "id": "debt-market-defaults",
-      "headline": "На российском долговом рынке с 21 по 26 декабря зафиксировано 34 дефолтных события",
-      "context": "По данным Cbonds, новых участников в списке дефолтов на этой неделе не появилось.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25289"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/323419"
-        }
-      ],
-      "published_at": "2026-12-26T12:10:00+03:00"
-    },
-    {
-      "id": "bcs-vtb-control",
-      "headline": "Инвестиционная компания БКС может перейти под контроль группы ВТБ",
-      "context": "Появилась информация о вероятной смене контроля над инвестиционной компанией.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25288"
-        }
-      ],
-      "published_at": "2026-12-26T10:03:00+03:00"
-    },
-    {
-      "id": "digital-ruble-limit-cb",
-      "headline": "Банк России увеличит втрое лимит на пополнение счетов в цифровых рублях",
-      "context": "Регулятор готовит повышение лимитов по операциям пополнения цифровых счетов.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25288"
-        }
-      ],
-      "published_at": "2026-12-26T10:03:00+03:00"
-    },
-    {
-      "id": "corporate-bonds-redemption-2027",
-      "headline": "Российским компаниям в 2027 году предстоит погасить рублевые облигации почти на 3 триллиона рублей",
-      "context": "Оценка объема погашений долговых бумаг отечественных эмитентов на следующий год превышает 2,9 триллиона рублей.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25288"
-        }
-      ],
-      "published_at": "2026-12-26T10:03:00+03:00"
-    },
-    {
-      "id": "jetland-executive-replacement-cb",
-      "headline": "Банк России направил требование оператору краудлендинговой платформы Джетленд о замене исполнительного органа",
-      "context": "Центробанк затребовал смену руководящего состава оператора платформы.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25288"
-        }
-      ],
-      "published_at": "2026-12-26T10:03:00+03:00"
-    }
-  ],
+  "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "week_ahead",
-    "title": "К новой неделе",
-    "context": "в воскресенье, накануне открытия недели",
+    "kind": "intraday",
+    "title": "Сводка к текущей сессии",
+    "context": "уже во время основной сессии Мосбиржи",
     "last_trading_day": "2026-12-25"
   }
 }
