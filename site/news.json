@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T13:20:49+03:00",
+  "generated_at": "2026-12-28T16:43:47+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись ростом, в то время как азиатские площадки и котировки нефти Brent снижаются.",
+  "external_backdrop": "Азиатские индексы Nikkei 225 и Hang Seng, а также нефть Brent и золото снижаются.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -34,160 +34,172 @@
     },
     {
       "name": "Brent",
-      "value": "88.58",
-      "change_pct": "-2.44%",
+      "value": "88.61",
+      "change_pct": "-2.41%",
       "as_of": "2026-12-28",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3614.60",
-      "change_pct": "-0.88%",
+      "value": "3596.50",
+      "change_pct": "-1.38%",
       "as_of": "2026-12-28",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2182.20",
-      "change_pct": "-1.03%",
-      "as_of": "2026-12-28 13:20:46",
+      "value": "2166.04",
+      "change_pct": "-1.76%",
+      "as_of": "2026-12-28 16:43:43",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "839.33",
-      "change_pct": "-1.03%",
-      "as_of": "2026-12-28 13:20:47",
+      "value": "833.12",
+      "change_pct": "-1.76%",
+      "as_of": "2026-12-28 16:43:44",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "82.92",
-      "change_pct": "+0.01%",
-      "as_of": "2026-12-28 13:20:46",
+      "value": "82.85",
+      "change_pct": "-0.04%",
+      "as_of": "2026-12-28 16:43:35",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
       "value": "12.26",
-      "change_pct": "+0.13%",
-      "as_of": "2026-12-28 13:20:49",
+      "change_pct": "+0.10%",
+      "as_of": "2026-12-28 16:43:46",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "usa-strikes-cuba",
-      "headline": "США нанесли авиаудары по военным объектам на территории Кубы",
-      "context": "На фоне геополитической эскалации индекс Мосбиржи ускорил падение ниже уровня 2200 пунктов.",
-      "category": "geopolitics",
-      "investment_relevant": false,
+      "id": "evraz-delisting-buyback",
+      "headline": "Совет директоров Евраза 29 декабря рассмотрит вопросы о цене выкупа акций и делистинге",
+      "context": "В качестве причин решения компания назвала низкую ликвидность, отсутствие потребности в привлечении капитала и санкционные риски.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "РБК",
-          "url": "https://www.rbc.ru/politics/28/12/2026/6b32116e73fcd8f3f7f35d34"
+          "url": "https://www.rbc.ru/business/21/05/2021/60a77b619a79477be10f9189"
         },
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9225588"
+          "url": "https://www.kommersant.ru/doc/9225838"
         }
       ],
-      "published_at": "2026-12-28T12:21:00+03:00"
+      "published_at": "2026-12-28T15:31:00+03:00"
     },
     {
-      "id": "totalenergies-yamal-lng",
-      "headline": "TotalEnergies перенаправит российский СПГ в третьи страны после вступления в силу эмбарго ЕС",
-      "context": "Французская компания владеет 20% в проекте Ямал СПГ и использует исключения из санкционного законодательства Евросоюза.",
+      "id": "tatneft-dividends-approved",
+      "headline": "Акционеры Татнефти утвердили дивиденды за третий квартал 2026 года в 31.44 рубля на акцию",
+      "context": "Совокупный размер выплат за девять месяцев 2026 года с учетом первого полугодия составил 64.32 рубля на бумагу.",
       "category": "corporate",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/28/1424545-tatnefti-dividendi"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9225804"
+        }
+      ],
+      "published_at": "2026-12-28T15:15:00+03:00"
+    },
+    {
+      "id": "cbr-bm-bank-sanitation-finished",
+      "headline": "Банк России объявил о завершении процедуры финансового оздоровления БМ-Банка",
+      "context": "Регулятор прекратил действие плана участия АСВ в предупреждении банкротства банка, входящего в группу ВТБ.",
+      "category": "cb_policy",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398579"
+          "name": "Интерфакс",
+          "url": "https://t.me/interfax_news/389174"
+        },
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25299"
         }
       ],
-      "published_at": "2026-12-28T13:13:00+03:00"
+      "published_at": "2026-12-28T16:36:00+03:00"
     },
     {
-      "id": "transneft-lawsuits-slavneft",
-      "headline": "Транснефть подала судебные иски к Славнефти и Мессояханефтегазу на 2,7 млрд рублей",
-      "context": "Заявления зарегистрированы Арбитражным судом Москвы 25 декабря 2026 года.",
+      "id": "rosseti-buy-electroseati-kubani",
+      "headline": "Компания Россети приобрела 67.87 процента акций Электросетей Кубани",
+      "context": "До совершения данной сделки доля Россетей в капитале краснодарской компании составляла 0%.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
           "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393141.php"
+          "url": "https://smart-lab.ru/blog/1393300.php"
         }
       ],
-      "published_at": "2026-12-28T12:15:00+03:00"
+      "published_at": "2026-12-28T16:01:00+03:00"
     },
     {
-      "id": "russia-inflation-forecast-2027",
-      "headline": "Инфляция в России может замедлиться до 5,4% к концу 2027 года",
-      "context": "Согласно консенсус-прогнозу, по итогам 2026 года показатель зафиксируется на уровне 7,7%.",
+      "id": "cbr-interbank-commission-sbp",
+      "headline": "Банк России ограничил межбанковскую комиссию за пополнение счетов через сторонние банкоматы по СБП",
+      "context": "С 1 апреля 2027 года предельный размер вознаграждения владельцу банкомата со стороны банка-получателя составит 0.8% от суммы операции.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/324276"
+        },
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9225798"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2026/12/28/1424558-tsb-ogranichil-komissiyu"
+        }
+      ],
+      "published_at": "2026-12-28T14:50:00+03:00"
+    },
+    {
+      "id": "us-strike-cuba-geopolitics",
+      "headline": "Президент США заявил о нанесении точечных военных ударов по объектам на Кубе",
+      "context": "Дональд Трамп сообщил об уничтожении кубинских программ БПЛА и ракет, добавив, что новые удары не планируются.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b3230ee1bcbcde11c6f0d0d"
+        }
+      ],
+      "published_at": "2026-12-28T10:11:00+03:00"
+    },
+    {
+      "id": "acra-mortgage-rate-forecast",
+      "headline": "АКРА прогнозирует снижение ставок по рыночной ипотеке до 13.5-15 процентов к 2028 году",
+      "context": "По оценке агентства, в 2027 году ставки по ипотеке могут составить от 17% до 18.5%.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88058"
-        }
-      ],
-      "published_at": "2026-12-28T09:58:00+03:00"
-    },
-    {
-      "id": "housing-market-decline-2027",
-      "headline": "Рынок новостроек в России может сократиться на 30–35% в 2027 году",
-      "context": "Сокращение связано с недоступностью рыночной ипотеки при текущей ключевой ставке и сворачиванием льготных программ.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88057"
-        }
-      ],
-      "published_at": "2026-12-28T09:22:00+03:00"
-    },
-    {
-      "id": "it-mortgage-cancellation-regions",
-      "headline": "Российские регионы отказались самостоятельно финансировать IT-ипотеку с 2027 года",
-      "context": "Федеральное субсидирование программы прекращается в конце декабря 2026 года.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/324089"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25290"
+          "url": "https://frankmedia.ru/323751"
         }
       ],
-      "published_at": "2026-12-28T07:56:00+03:00"
-    },
-    {
-      "id": "promomed-ozempic-generic",
-      "headline": "Правительство разрешило Промомеду производить аналог Оземпика без согласия правообладателя",
-      "context": "Распоряжение подписано по статье 1360 ГК РФ и действует до конца 2028 года.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88048"
-        }
-      ],
-      "published_at": "2026-12-27T15:53:00+03:00"
+      "published_at": "2026-12-28T08:20:00+03:00"
     }
   ],
   "yesterday": [],
