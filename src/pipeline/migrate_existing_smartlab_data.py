@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import math
 from pathlib import Path
 
 import pandas as pd
@@ -20,6 +21,7 @@ SMARTLAB_BACKUP_FILES = [
 METRIC_MAP = {
     "revenue_mln": ("revenue", "income_statement", "currency", 1_000_000),
     "ebitda_mln": ("ebitda", "income_statement", "currency", 1_000_000),
+    "operating_profit_mln": ("operating_profit", "income_statement", "currency", 1_000_000),
     "net_profit_mln": ("net_income", "income_statement", "currency", 1_000_000),
     "equity_mln": ("total_equity", "balance_sheet", "currency", 1_000_000),
     "assets_mln": ("total_assets", "balance_sheet", "currency", 1_000_000),
@@ -41,6 +43,67 @@ REGISTRY_FIELDS = [
 ]
 
 
+def financial_panel(panel_path: Path, root: Path) -> pd.DataFrame:
+    """Prepare annual RUB presentation data without modifying the training panel."""
+    panel = pd.read_csv(panel_path).set_index(["ticker", "year"])
+    if "net_debt_mln" in panel and "cash_mln" in panel:
+        suspect = panel["net_debt_mln"].eq(0) & panel["cash_mln"].isna()
+        for field in ("net_debt_mln", "net_debt_to_ebitda"):
+            if field in panel:
+                panel.loc[suspect, field] = float("nan")
+
+    path = root / "data/mapping/annual_panel_corrections.csv"
+    if not path.exists():
+        return panel.reset_index()
+    corrections = pd.read_csv(path)
+    needed = set(corrections["column"]) | {"ev_mln", "net_debt_to_ebitda"}
+    panel = panel.reindex(columns=[*panel.columns, *sorted(needed - set(panel.columns))])
+    for key, group in corrections.groupby(["ticker", "year"]):
+        if key not in panel.index:
+            continue
+        applied = set()
+        for item in group.itertuples():
+            field = item.column
+            old = panel.at[key, field]
+            # Accept a reviewed missing value or the exact legacy input. A newer
+            # filing or an already converted amount must survive a repeat build.
+            if pd.notna(old) and (pd.isna(item.legacy_mln) or not math.isclose(old, item.legacy_mln, rel_tol=1e-12)):
+                continue
+            panel.at[key, field] = item.rub_mln
+            applied.add(field)
+        if not applied:
+            continue
+        row = panel.loc[key]
+        debt, cash = row.get("total_debt_mln"), row.get("cash_mln")
+        if pd.isna(row.get("net_debt_mln")) and {"cash_mln", "total_debt_mln"} <= applied and pd.notna(debt) and pd.notna(cash):
+            panel.at[key, "net_debt_mln"] = debt - cash
+        if pd.isna(row.get("FCF")) and {"CFO_", "CAPEX_"} <= applied:
+            panel.at[key, "FCF"] = row["CFO_"] - abs(row["CAPEX_"])
+        if group.source_currency.ne("RUB").any():
+            # The panel mixes ruble market caps with native-currency financials.
+            # Rebuild their derived multiples only from same-currency amounts.
+            cap = row.get("market_cap_mln", float("nan"))
+            panel.at[key, "ev_mln"] = cap + panel.at[key, "net_debt_mln"]
+            for field, numerator, denominator in (
+                ("pe", "market_cap_mln", "net_profit_mln"),
+                ("pbv", "market_cap_mln", "equity_mln"),
+                ("ps", "market_cap_mln", "revenue_mln"),
+                ("ev_ebitda", "ev_mln", "ebitda_mln"),
+                ("EV_Sales", "ev_mln", "revenue_mln"),
+                ("debt_to_equity", "total_debt_mln", "equity_mln"),
+            ):
+                denom = row.get(denominator, float("nan"))
+                value = cap + row.get("net_debt_mln", float("nan")) if numerator == "ev_mln" else row.get(numerator, float("nan"))
+                panel.at[key, field] = value / denom if denom > 0 else float("nan")
+            for field in ("roe_pct", "roa_pct", "net_margin_pct", "ebitda_margin_pct"):
+                panel.at[key, field] = float("nan")  # derived from normalized base facts
+            if row.get("payout_ratio_pct") != 0:
+                panel.at[key, "payout_ratio_pct"] = float("nan")
+        ebitda = panel.at[key, "ebitda_mln"]
+        panel.at[key, "net_debt_to_ebitda"] = panel.at[key, "net_debt_mln"] / ebitda if ebitda > 0 else float("nan")
+    return panel.reset_index()
+
+
 def migrate_smartlab(root: Path = REPO_ROOT, make_backup: bool = True) -> dict:
     panel_rel = PANEL_PRIMARY if (root / PANEL_PRIMARY).exists() else PANEL_FALLBACK
     panel_path = root / panel_rel
@@ -51,7 +114,7 @@ def migrate_smartlab(root: Path = REPO_ROOT, make_backup: bool = True) -> dict:
     if make_backup:
         backup_path = backup_files([root / p for p in SMARTLAB_BACKUP_FILES], root / "data" / "backups" / "smartlab")
 
-    df = pd.read_csv(panel_path)
+    df = financial_panel(panel_path, root)
     required = {"ticker", "year"}
     if not required.issubset(df.columns):
         raise ValueError(f"{panel_rel}: required columns missing: {sorted(required - set(df.columns))}")

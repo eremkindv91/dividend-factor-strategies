@@ -264,6 +264,9 @@ jobs:
             python scripts/check_predeploy_contract.py   # повтор: битьё после fallback → job fail, gh-pages остаётся last-good
           fi
 
+      - name: Синхронизация фундаментальных данных и анонсов дивидендов
+        run: python scripts/build_data.py --sync-site-facts
+
       - name: Не затирать более свежие новости полным деплоем
         # news.yml публикует аддитивно и может быть свежее checkout source branch.
         # Берём newest valid по generated_at между локальным и текущим gh-pages.

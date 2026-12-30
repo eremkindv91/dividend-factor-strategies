@@ -6,6 +6,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from src.pipeline.migrate_existing_smartlab_data import financial_panel
+
 from src.io_utils import utc_now_iso, write_csv, write_json, write_parquet
 from src.normalization.tickers import canonical_ticker
 from src.paths import REPO_ROOT
@@ -206,7 +208,7 @@ def build_smartlab_fundamentals_layers(
         gap_summary = smartlab_gap_summary(gap)
         coverage = pd.DataFrame(columns=SAMPLE_COVERAGE_COLUMNS)
         return cleaned, backfilled, gap, gap_summary, coverage
-    panel = pd.read_csv(panel_path)
+    panel = financial_panel(panel_path, root)
     if not {"ticker", "year"}.issubset(panel.columns):
         raise ValueError(f"{panel_rel}: required columns missing")
     mappings = load_fundamental_map(root)

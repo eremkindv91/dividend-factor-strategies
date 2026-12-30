@@ -28,6 +28,7 @@ python3 scripts/build_dividend_calendar.py
 python3 scripts/validate_dividend_calendar.py
 python3 scripts/update_events_calendar.py
 python3 scripts/validate_events_calendar.py
+python3 scripts/build_data.py --sync-site-facts
 python3 scripts/check_predeploy_contract.py
 python3 scripts/build_site_status.py
 python3 scripts/validate_site_data.py

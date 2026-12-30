@@ -164,6 +164,72 @@ def load_announced_dividends() -> dict:
     return best
 
 
+def announcement_for_row(row, announced):
+    announced = dict(announced) if announced else None
+    if announced:
+        dps = row.get("dividend_forecast")
+        if isinstance(dps, (int, float)) and dps > 0:
+            announced["model_forecast"] = dps
+            announced["divergence_pct"] = round(100 * (announced["value"] - dps) / dps, 1)
+            lo, hi = row.get("dividend_forecast_lo"), row.get("dividend_forecast_hi")
+            if isinstance(lo, (int, float)) and isinstance(hi, (int, float)):
+                announced["outside_model_band"] = not (lo <= announced["value"] <= hi)
+        price = row.get("price")
+        if isinstance(price, (int, float)) and price > 0:
+            announced["yield_pct"] = round(100 * announced["value"] / price, 2)
+    return announced
+
+
+def sync_published_facts(data, financials):
+    announcements = load_announced_dividends()
+    fundamentals = financials.get("fundamentals", {})
+    feature_year = data["meta"].get("feature_year")
+    for row in data["tickers"]:
+        ticker = row["ticker"]
+        row["announced_dividend"] = announcement_for_row(row, announcements.get(ticker))
+        metrics = {
+            metric["field"]: {p["year"]: p["value"] for p in metric["values"]}
+            for group in fundamentals.get(ticker, {}).values()
+            for metric in group
+        }
+        history = row.get("history")
+        normalized_history = ticker in {"GEMC", "ENPG", "RUAL"} and bool(metrics)
+        if normalized_history and history and "revenue" in metrics:
+            last_year = max(history["years"], default=0)
+            history["years"] = sorted(set(history["years"]) | {
+                year for year, value in metrics["revenue"].items() if year > last_year and value is not None
+            })
+            for field, metric in {
+                "revenue_mln": "revenue", "net_profit_mln": "net_income",
+                "ebitda_mln": "ebitda", "roe_pct": "roe", "assets_mln": "total_assets",
+                "equity_mln": "total_equity",
+            }.items():
+                history[field] = [metrics.get(metric, {}).get(year) for year in history["years"]]
+        old_leverage = row.get("nd_ebitda")
+        if normalized_history or (old_leverage == 0 and metrics and feature_year is not None):
+            latest = metrics.get("net_debt_to_ebitda", {}).get(feature_year)
+            row["nd_ebitda"] = round(latest, 2) if latest is not None else None
+            valuation = row.get("valuation") or {}
+            verdict = compute_verdict(row.get("stability_score"), valuation.get("upside_pct"),
+                                      valuation.get("alert"), row["nd_ebitda"])
+            row["verdict"] = verdict
+            row["verdict_score"] = verdict["score"] if verdict else ND
+
+
+def sync_site_facts():
+    financials_path = os.path.join(REPO, "site", "site_financials.json")
+    with open(financials_path, encoding="utf-8") as file:
+        financials = json.load(file)
+    with open(OUT_JSON, encoding="utf-8") as file:
+        data = json.load(file)
+    sync_published_facts(data, financials)
+    temporary = OUT_JSON + ".tmp"
+    with open(temporary, "w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
+    os.replace(temporary, OUT_JSON)
+    return 0
+
+
 def fail(msg: str) -> "NoReturn":  # type: ignore[name-defined]
     sys.stderr.write(f"[build_data] ОШИБКА: {msg}\n")
     sys.exit(1)
@@ -326,8 +392,7 @@ def main() -> int:
     out_rows = []
     n_ok = n_insuff = n_yield_rejected = n_yield_high = n_payout_neg = n_payout_high = 0
 
-    announced_dividends = load_announced_dividends()
-
+    announcements = load_announced_dividends()
     for r in records:
         tk = r["ticker"]
         p = prices.get(tk, {})
@@ -389,26 +454,8 @@ def main() -> int:
 
         ranking_quality = classify_ranking_quality(status, flags)
 
-        # ── объявленный дивиденд (если есть) ──
-        # Прогноз НЕ подменяем: анонс идёт отдельным блоком со своим статусом
-        # достоверности. Расхождение считаем здесь, чтобы фронт мог показать его
-        # без арифметики и чтобы оно попало в экспорт CSV.
-        announced = announced_dividends.get(tk)
-        if announced:
-            announced = dict(announced)
-            if isinstance(dps, (int, float)) and dps > 0:
-                announced["model_forecast"] = num(dps)
-                announced["divergence_pct"] = num(round(
-                    100.0 * (announced["value"] - dps) / dps, 1))
-                lo, hi = r.get("dividend_forecast_lo"), r.get("dividend_forecast_hi")
-                if isinstance(lo, (int, float)) and isinstance(hi, (int, float)):
-                    # факт вне интервала модели — сигнал, что прогноз устарел по этой бумаге
-                    announced["outside_model_band"] = not (lo <= announced["value"] <= hi)
-            if price and price > 0:
-                announced["yield_pct"] = num(round(100.0 * announced["value"] / price, 2))
-
         out_rows.append({
-            "announced_dividend": announced,
+            "announced_dividend": announcement_for_row(dict(r, price=price), announcements.get(tk)),
             "ticker": tk,
             "name": p.get("name") or tk,
             "full_name": p.get("full_name") or None,

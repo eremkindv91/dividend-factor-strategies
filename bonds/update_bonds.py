@@ -429,6 +429,7 @@ def build_screener(gt: np.ndarray, gy: np.ndarray, ratings: dict[str, dict]) -> 
             "duration_years": round(dur_years, 2),
             "coupon_pct": round(coup_pct, 2),
             "freq": coupon_freq(s.get("COUPONPERIOD")),
+            **({"coupon_period_days": int(s["COUPONPERIOD"])} if s.get("COUPONPERIOD") else {}),
             "maturity": s.get("MATDATE"),
             "valtoday": round(float(md.get("VALTODAY")), 0),
             "lot_value": float(s.get("LOTVALUE") or s.get("FACEVALUE") or face),
@@ -498,6 +499,23 @@ def build_chart(gt: np.ndarray, gy: np.ndarray, bonds: list[dict]) -> dict:
             "spread": SPREAD, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}
 
 
+def enrich_research_snapshot(bonds: list[dict]) -> None:
+    path = os.path.join(REPO, "data", "bond_finder", "research_issue_snapshot.json")
+    with open(path, encoding="utf-8") as file:
+        snapshot = json.load(file)
+    for bond in bonds:
+        isin = bond.get("isin")
+        terms = snapshot["terms"].get(isin)
+        if terms and all(terms[key] == bond.get(key) for key in ("maturity", "coupon_pct", "face", "currency")):
+            bond.setdefault("coupon_period_days", terms["coupon_period_days"])
+            bond.setdefault("lot_size", terms["lot_size"])
+            bond["terms_snapshot_date"] = snapshot["snapshot_date"]
+        history = snapshot["rating_history"].get(isin)
+        if history:
+            bond["rating_history"] = history
+            bond["rating_history_snapshot_date"] = snapshot["snapshot_date"]
+
+
 def main() -> int:
     os.makedirs(OUT_DIR, exist_ok=True)
     try:
@@ -509,6 +527,7 @@ def main() -> int:
         if not screener:
             sys.stderr.write("[bonds] СТОП: скринер пуст — не публикуем\n")
             return 1
+        enrich_research_snapshot(screener)
         portfolios = build_portfolios(screener)
         chart = build_chart(gt, gy, screener)
     except Exception as e:  # noqa: BLE001
