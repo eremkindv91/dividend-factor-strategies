@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T00:54:18+03:00",
+  "generated_at": "2026-12-30T12:52:05+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы, котировки нефти Brent и золота снизились.",
+  "external_backdrop": "Американские фондовые индексы закрылись снижением, ключевые азиатские площадки растут, цены на нефть Brent снижаются.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -20,203 +20,205 @@
     },
     {
       "name": "Nikkei 225",
-      "value": "59947.27",
-      "change_pct": "-0.49%",
-      "as_of": "2026-12-28",
+      "value": "61060.46",
+      "change_pct": "+0.50%",
+      "as_of": "2026-12-30",
       "group": "global_equity"
     },
     {
       "name": "Hang Seng",
-      "value": "22383.55",
-      "change_pct": "-1.38%",
-      "as_of": "2026-12-28",
+      "value": "22723.81",
+      "change_pct": "+1.01%",
+      "as_of": "2026-12-30",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "86.89",
-      "change_pct": "-3.62%",
-      "as_of": "2026-12-29",
+      "value": "85.84",
+      "change_pct": "-3.95%",
+      "as_of": "2026-12-30",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3557.00",
-      "change_pct": "-1.28%",
-      "as_of": "2026-12-29",
+      "value": "3560.80",
+      "change_pct": "-0.10%",
+      "as_of": "2026-12-30",
       "group": "commodity"
     },
     {
       "name": "IMOEX",
-      "value": "2161.74",
-      "change_pct": "-0.23%",
-      "as_of": "2026-12-29 23:50:03",
+      "value": "2162.59",
+      "change_pct": "-0.61%",
+      "as_of": "2026-12-30 12:51:48",
       "group": "ru_equity"
     },
     {
       "name": "RTS",
-      "value": "829.66",
-      "change_pct": "-0.37%",
-      "as_of": "2026-12-29 23:50:02",
+      "value": "829.92",
+      "change_pct": "-0.61%",
+      "as_of": "2026-12-30 12:51:50",
       "group": "ru_equity"
     },
     {
       "name": "USD/RUB",
-      "value": "83.05",
-      "change_pct": "+0.24%",
-      "as_of": "2026-12-29 23:55:00",
+      "value": "83.82",
+      "change_pct": "+0.27%",
+      "as_of": "2026-12-30 12:51:49",
       "group": "fx"
     },
     {
       "name": "CNY/RUB",
-      "value": "12.29",
-      "change_pct": "+0.24%",
-      "as_of": "2026-12-29 23:50:02",
+      "value": "12.44",
+      "change_pct": "+1.22%",
+      "as_of": "2026-12-30 12:52:04",
       "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "samolet-sanation-agreement-441bn",
-      "headline": "ГК Самолет заключила соглашение о санации с банками-кредиторами на 441,5 миллиарда рублей",
-      "context": "Соглашение о реструктуризации задолженности подлежит утверждению судом и рассчитано на четыре года.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393974.php"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/324859"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9226827"
-        }
-      ],
-      "published_at": "2026-12-29T23:50:00+03:00"
-    },
-    {
-      "id": "evraz-delisting-board-decision",
-      "headline": "Совет директоров Евраза рекомендовал делистинг и утвердил цену выкупа акций по 50 рублей",
-      "context": "Вопрос о прекращении публичного статуса компании вынесен на внеочередное собрание акционеров 4 февраля.",
+      "id": "samolet-vosa-quorum",
+      "headline": "Внеочередное собрание акционеров девелопера «Самолет» не состоялось из-за отсутствия кворума",
+      "context": "Компания не смогла провести ВОСА в связи с нехваткой участников.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "@markettwits",
-          "url": "https://t.me/markettwits/398761"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9226782"
+          "url": "https://t.me/markettwits/398825"
         }
       ],
-      "published_at": "2026-12-29T20:16:00+03:00"
+      "published_at": "2026-12-30T12:49:00+03:00"
     },
     {
-      "id": "magnit-sale-leaseback-real-estate",
-      "headline": "Магнит выставил на продажу и последующую аренду 710 объектов недвижимости до 64,7 миллиарда рублей",
-      "context": "Компания рассчитывает направит полученные денежные средства на снижение своей долговой нагрузки.",
+      "id": "samolet-sanction-deal",
+      "headline": "«Самолет» подписал соглашение о санации и реструктуризации долга на 441,5 миллиарда рублей",
+      "context": "Соглашение подписано со Сбербанком, ВТБ, Совкомбанком, РСХБ и требует утверждения судом.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
       "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393975.php"
-        },
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88116"
-        }
-      ],
-      "published_at": "2026-12-29T19:35:00+03:00"
-    },
-    {
-      "id": "cyan-d8-exit-shareholder",
-      "headline": "Инвестиционная компания Д8 полностью вышла из капитала сервиса Циан",
-      "context": "Компания утратила право распоряжаться пакетом акций в размере 5,84% уставного капитала.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393988.php"
-        },
         {
           "name": "@frank_media",
-          "url": "https://t.me/frank_media/25318"
+          "url": "https://t.me/frank_media/25319"
         }
       ],
-      "published_at": "2026-12-29T20:49:00+03:00"
+      "published_at": "2026-12-29T21:53:00+03:00"
     },
     {
-      "id": "nornickel-dudinka-utilities-transfer",
-      "headline": "Норникель возьмет под управление коммунальные системы города Дудинка",
-      "context": "Передача объектов инфраструктуры направлена на восстановление системы жизнеобеспечения после аварии.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
+      "id": "vtb-bank-reserves-2027",
+      "headline": "ВТБ спрогнозировал рост отчислений банков в резервы по корпоративным кредитам в 2027 году",
+      "context": "Рост резервирования потребуется на фоне дефицита денежного потока в ряде ключевых отраслей.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 4,
       "sources": [
         {
           "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88123"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9226812"
+          "url": "https://t.me/if_market_news/88132"
         }
       ],
-      "published_at": "2026-12-29T21:34:00+03:00"
+      "published_at": "2026-12-30T12:39:00+03:00"
     },
     {
-      "id": "segezha-export-geography-expansion",
-      "headline": "Сегежа планирует нарастить экспорт древесной продукции на Ближний Восток и в Северную Африку",
-      "context": "Компания намеренно увеличивает коммерческие поставки за пределы китайского рынка.",
+      "id": "rkk-energia-additional-issue",
+      "headline": "РКК «Энергия» начала закрытую допэмиссию акций по цене 8252 рубля за бумагу",
+      "context": "В рамках размещения по закрытой подписке запланирован выпуск 3 684 098 акций.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 3,
+      "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393978.php"
-        },
-        {
           "name": "@markettwits",
-          "url": "https://t.me/markettwits/398769"
+          "url": "https://t.me/markettwits/398822"
         }
       ],
-      "published_at": "2026-12-29T21:50:00+03:00"
+      "published_at": "2026-12-30T12:16:00+03:00"
     },
     {
-      "id": "us-api-crude-inventories-increase",
-      "headline": "Запасы сырой нефти в США по данным API выросли на 8,508 миллиона баррелей",
-      "context": "Фактический рост коммерческих запасов сырья существенно превысил предварительные оценки аналитиков.",
+      "id": "russia-services-pmi-december",
+      "headline": "Индекс деловой активности в сфере услуг России в декабре снизился до 47,6 пункта",
+      "context": "Показатель снижается второй месяц подряд, зафиксировав самое сильное падение с сентября 2025 года.",
       "category": "macro",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227081"
+        }
+      ],
+      "published_at": "2026-12-30T12:09:00+03:00"
+    },
+    {
+      "id": "aeroflot-privatization-discount",
+      "headline": "Минфин не планирует предоставлять скидки при продаже части госпакета акций «Аэрофлота»",
+      "context": "Ведомство рассчитывает выбрать наиболее благоприятный момент для проведения сделки.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/88129"
+        }
+      ],
+      "published_at": "2026-12-30T10:57:00+03:00"
+    },
+    {
+      "id": "a7-settlements-monopoly",
+      "headline": "Компания А7 добивается статуса монополиста по международным расчетам госкомпаний",
+      "context": "Инициатива предполагает закрепление за оператором эксклюзивных прав на транзакции с Китаем и Индией.",
+      "category": "banks",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398777"
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25324"
         }
       ],
-      "published_at": "2026-12-30T00:40:00+03:00"
+      "published_at": "2026-12-30T10:46:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "cb-currency-sales-h1-2027",
-      "headline": "Центробанк увеличит дополнительную продажу валюты вне бюджетного правила в первом полугодии 2027 года",
-      "context": "Регулятор будет ежедневно продавать валюту на 1,97 млрд рублей в рамках зеркалирования инвестиций ФНБ.",
-      "category": "cb_policy",
+      "id": "siluanov-gazprom-dividends",
+      "headline": "Минфин заявил о несвоевременности ожидания высоких дивидендов и прибыли от «Газпрома»",
+      "context": "Глава ведомства Антон Силуанов сослался на масштабную инвестиционную программу и изменение рынков сбыта.",
+      "category": "corporate",
       "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/389404"
+        }
+      ],
+      "published_at": "2026-12-29T18:28:00+03:00"
+    },
+    {
+      "id": "minfin-ofz-rate-pause",
+      "headline": "Минфин отказался от размещения ОФЗ в случае сохранения рыночных ставок выше 17 процентов",
+      "context": "Министерство финансов намерено убеждать участников рынка в отсутствии доходностей выше этого уровня.",
+      "category": "markets",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://frankmedia.ru/324769"
+        }
+      ],
+      "published_at": "2026-12-29T17:45:00+03:00"
+    },
+    {
+      "id": "cbr-fx-sales-first-half-2027",
+      "headline": "Банк России увеличит продажи валюты вне бюджетного правила в первом полугодии 2027 года",
+      "context": "Регулятор будет ежедневно продавать валюту на 1,97 миллиарда рублей для зеркалирования инвестиций из ФНБ.",
+      "category": "cb_policy",
+      "investment_relevant": false,
       "importance": 5,
       "sources": [
         {
@@ -227,81 +229,24 @@
       "published_at": "2026-12-29T13:00:00+03:00"
     },
     {
-      "id": "minfin-ofz-placement-plan-q1-2027",
-      "headline": "Минфин планирует привлечь 1,2 триллиона рублей на аукционах ОФЗ в первом квартале 2027 года",
-      "context": "Первый аукцион по размещению облигаций федерального займа в новом году запланирован на 13 января.",
-      "category": "macro",
+      "id": "minfin-ofz-plan-q1-2027",
+      "headline": "Минфин запланировал привлечь 1,2 триллиона рублей на аукционах ОФЗ в первом квартале",
+      "context": "Первый аукцион по размещению облигаций федерального займа в 2027 году запланирован на 13 января.",
+      "category": "markets",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
           "url": "https://frankmedia.ru/324799"
-        },
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389403"
         }
       ],
       "published_at": "2026-12-29T18:23:00+03:00"
     },
     {
-      "id": "cb-digital-ruble-grace-period-extended",
-      "headline": "Банк России продлил бесплатный период по операциям с цифровым рублем для юрлиц до 2028 года",
-      "context": "Компании смогут проводить платежи и переводы в цифровых рублях без комиссионных сборов до 1 апреля 2028 года.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25309"
-        }
-      ],
-      "published_at": "2026-12-29T11:07:00+03:00"
-    },
-    {
-      "id": "vtb-rvb-deal-client-growth",
-      "headline": "ВТБ рассчитывает увеличить розничную клиентскую базу до 65 миллионов человек к 2029 году",
-      "context": "Ускорение прироста клиентов связано с оформлением партнерства и допэмиссией под сделку с РВБ.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25314"
-        },
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25315"
-        }
-      ],
-      "published_at": "2026-12-29T15:09:00+03:00"
-    },
-    {
-      "id": "minfin-ofz-rate-limit",
-      "headline": "Минфин заявили об отказе размещать ОФЗ с доходностью выше 17% годовых при текущих ставках",
-      "context": "Министерство готово продолжать паузу в аукционах, если участники рынка будут требовать более высокую доходность.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/324769"
-        },
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389402"
-        }
-      ],
-      "published_at": "2026-12-29T18:18:00+03:00"
-    },
-    {
-      "id": "budget-expenses-overrun-2026",
+      "id": "russia-budget-expenses-2026",
       "headline": "Расходы федерального бюджета России в 2026 году превысили плановый показатель на 4,5 триллиона рублей",
-      "context": "Дополнительные расходы были профинансированы за счет ненефтегазовых доходов и внутренних перераспределений.",
+      "context": "Превышение было профинансировано за счет ненефтегазовых доходов и перераспределения средств.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 4,
@@ -314,87 +259,86 @@
       "published_at": "2026-12-29T18:19:00+03:00"
     },
     {
-      "id": "minfin-small-business-taxes",
-      "headline": "Минфин сообщил об отсутствии планов по повышению налоговой нагрузки на малый бизнес",
-      "context": "Правительство намерено лишь упорядочить спецрежимы и пенсионные отчисления для самозанятых и ИП.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88114"
-        },
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393942.php"
-        }
-      ],
-      "published_at": "2026-12-29T18:44:00+03:00"
-    },
-    {
-      "id": "samolet-tech-default-bo-p14",
-      "headline": "ГК Самолет допустила однодневный технический дефолт по выпуску облигаций серии БО-П14",
-      "context": "Выплата купона и погашение на 275,4 млн рублей задержались из-за технической задержки перевода в НРД.",
+      "id": "magnit-real-estate-sale-plan",
+      "headline": "«Магнит» рассмотрит продажу недвижимости на 65 миллиардов рублей с её последующей арендой",
+      "context": "Ритейлер рассчитывает снизить долговую нагрузку за счет сделки со структурой, близкой к группе «Марафон».",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393923.php"
-        },
-        {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/324756"
-        }
-      ],
-      "published_at": "2026-12-29T18:10:00+03:00"
-    },
-    {
-      "id": "russia-air-tax-bill",
-      "headline": "Правительство внесло в Государственную думу законопроект о введении авиасбора с пассажиров",
-      "context": "Размер сбора составит 500 рублей для российских авиакомпаний и 1000 рублей для зарубежных перевозчиков.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1393922.php"
-        },
-        {
           "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88119"
+          "url": "https://t.me/if_market_news/88116"
         }
       ],
-      "published_at": "2026-12-29T18:33:00+03:00"
+      "published_at": "2026-12-29T17:54:00+03:00"
     },
     {
-      "id": "russia-food-import-tariffs",
-      "headline": "Правительство России повысило ввозные пошлины на продукты питания из недружественных стран",
-      "context": "Ставки таможенных пошлин увеличены на кондитерские изделия, морепродукты и жареный кофе.",
+      "id": "vtb-wildberries-partnership-targets",
+      "headline": "ВТБ рассчитывает увеличить розничную клиентскую базу до 65 миллионов человек к 2029 году",
+      "context": "Ускорение роста клиентов произойдет благодаря партнерству с объединением Wildberries и Russ.",
+      "category": "banks",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25314"
+        }
+      ],
+      "published_at": "2026-12-29T14:39:00+03:00"
+    },
+    {
+      "id": "russia-aviation-fee-bill",
+      "headline": "Правительство направит в Госдуму законопроект о введении сбора с авиапассажиров",
+      "context": "Размер сбора составит 500 рублей для российских и 1000 рублей для иностранных авиакомпаний.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/29/1424964-poshlini-na-produkti"
-        },
         {
           "name": "@markettwits",
-          "url": "https://t.me/markettwits/398772"
+          "url": "https://t.me/markettwits/398758"
         }
       ],
-      "published_at": "2026-12-29T18:15:00+03:00"
+      "published_at": "2026-12-29T18:50:00+03:00"
+    },
+    {
+      "id": "minfin-fuel-damper-changes",
+      "headline": "Минфин планирует вынести на обсуждение в январе изменения параметров топливного демпфера",
+      "context": "Ведомство предложит скорректировать механизм компенсационных выплат нефтеперерабатывающим заводами.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@if_market_news",
+          "url": "https://t.me/if_market_news/88113"
+        }
+      ],
+      "published_at": "2026-12-29T17:06:00+03:00"
+    },
+    {
+      "id": "cbr-digital-ruble-grace-period",
+      "headline": "ЦБ продлил льготный период по операциям бизнеса с цифровым рублем до 2028 года",
+      "context": "Юридические лица смогут принимать платежи и переводить средства без комиссий до 1 апреля 2028 года.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@frank_media",
+          "url": "https://t.me/frank_media/25309"
+        }
+      ],
+      "published_at": "2026-12-29T11:07:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "premarket",
-    "title": "Сводка до открытия",
-    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "kind": "intraday",
+    "title": "Сводка к текущей сессии",
+    "context": "уже во время основной сессии Мосбиржи",
     "last_trading_day": "2026-12-29"
   }
 }
