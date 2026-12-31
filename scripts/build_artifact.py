@@ -81,6 +81,12 @@ def top3_ensemble_models() -> list:
 
 def main() -> int:
     live = "--live" in sys.argv
+    annual = None
+    if live:
+        from verified_annual_panel import ARTIFACT, PANEL, VERIFICATION, assess, read
+        annual = assess(PANEL, VERIFICATION, read(ARTIFACT), datetime.now(timezone.utc).date())
+        if not annual["ready"]:
+            raise ValueError(annual["reason"])
 
     # ── панель → признаки (нужны и для SHAP, и для live-переобучения) ──
     print("[build_artifact] панель и признаки:", os.path.relpath(PANEL_CSV, REPO))
@@ -91,6 +97,10 @@ def main() -> int:
     feats = dm.drop_correlated(panel, feats, cats)
     cat_feats = [c for c in cats if c in feats and c in RF_CAT_COLS]
     pred_year = int(panel["year"].max())
+    if annual is not None and pred_year != annual["feature_year"]:
+        raise ValueError("Год обучающего среза отличается от проверенного года.")
+    if not live and pred_year != 2025:
+        raise ValueError("Замороженный артефакт рассчитан для панели за 2025 год.")
     print(f"  признаков: {len(feats)} | прогнозный срез year={pred_year} → дивиденды {pred_year + 1}")
 
     # ── источник прогноза: LIVE-переобучение ИЛИ замороженный xlsx ВКР ──
@@ -214,6 +224,7 @@ def main() -> int:
     artifact = {
         "meta": {
             "market": "RU",
+            **({"annual_panel": annual} if annual is not None else {}),
             "forecast_asof": (datetime.now(timezone.utc).astimezone().strftime("%Y-%m-%d")
                               if live else forecast_asof()),
             "feature_year": pred_year,
@@ -230,7 +241,7 @@ def main() -> int:
                           "факторов, влияющих на вероятность выплаты в ансамблевом прогнозе "
                           "(величины приближённые — калибровка вероятности монотонна)."),
             "shap_features_used": len(feats),
-            "source_note": ("Прогноз переобучен на текущей панели (live) — обновляется квартально."
+            "source_note": ("Прогноз переобучен на проверенной годовой панели."
                             if live else
                             "Прогноз заморожен на дату прогона ВКР; обновляется только при ручной пересборке."),
             "audit": {

@@ -33,6 +33,7 @@ sys.path.insert(0, os.path.join(REPO, "scripts"))
 
 from moex_iss import get_prices  # noqa: E402
 import trading_calendar as tc  # noqa: E402
+from deli_valuation import deli_valuation  # noqa: E402
 
 ARTIFACT = os.path.join(REPO, "model_output", "forecast_rf.json")
 MOMENTUM = os.path.join(REPO, "model_output", "momentum.json")
@@ -483,7 +484,7 @@ def main() -> int:
             "forecast_note": r.get("forecast_note"),
             "flags": flags,
             "shap_top5": r.get("shap_top5", []),
-            "valuation": valuation_row(r.get("valuation"), price),
+            "valuation": valuation_row(deli_valuation() if tk == "DELI" else r.get("valuation"), price),
             "history": r.get("history"),
             "sector_percentiles": copy_sp(r.get("sector_percentiles")),
             "nd_ebitda": r.get("nd_ebitda"),
@@ -546,6 +547,7 @@ def main() -> int:
             "price_asof": pmeta.get("price_asof"),
             "feature_year": meta_a.get("feature_year"),
             "forecast_year": meta_a.get("forecast_year"),
+            **({"annual_panel": meta_a["annual_panel"]} if meta_a.get("annual_panel") else {}),
             "valuation_asof": meta_a.get("valuation_asof"),
             "rf_ofz": meta_a.get("rf_ofz"),
             "source": "MOEX ISS (борд TQBR), цены с задержкой/на закрытие",

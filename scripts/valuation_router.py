@@ -221,6 +221,17 @@ class ValuationRouter:
         sector = str(sub["sector"].dropna().iloc[-1]) if sub["sector"].notna().any() else "?"
         vclass = classify(ticker, sector)
         price = self._price(ticker, sub)
+        if ticker == "DELI":
+            from deli_valuation import deli_valuation
+            review = deli_valuation()
+            fair = review["fair_price"]
+            grid = review["sensitivity"]
+            sensitivity = pd.DataFrame(grid["values"], index=grid["rows"], columns=grid["cols"]) if grid else None
+            upside = (fair / price - 1) * 100 if fair is not None and price else float("nan")
+            return ValuationResult(ticker, sector, vclass, review["method"],
+                                   fair if fair is not None else float("nan"),
+                                   price, upside, review["assumptions"],
+                                   review["note"], review["alert"], sensitivity)
         beta = _latest(sub, "beta_imoex", 1.0) or 1.0
         re = self.rf + beta * ERP_RU                    # ближняя ставка (спот) — для стадии-1
         re_term = NORM_RF + beta * NORM_ERP             # нормализованная — для терминала Гордона
