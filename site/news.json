@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:56:35+03:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:22:35+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись снижением, тогда как азиатские площадки, нефть Brent и золото демонстрируют рост.",
+  "external_backdrop": "Фондовые индексы США закрылись снижением, нефть Brent и золото выросли.",
   "market_snapshot": [
     {
       "name": "S&P 500",
-      "value": "7331.44",
-      "change_pct": "-0.84%",
-      "as_of": "2026-12-30",
+      "value": "7265.61",
+      "change_pct": "-0.90%",
+      "as_of": "2026-12-31",
       "group": "global_equity"
     },
     {
       "name": "Nasdaq",
-      "value": "24729.82",
-      "change_pct": "-0.83%",
-      "as_of": "2026-12-30",
+      "value": "24493.17",
+      "change_pct": "-0.96%",
+      "as_of": "2026-12-31",
       "group": "global_equity"
     },
     {
@@ -27,348 +27,351 @@
     },
     {
       "name": "Hang Seng",
-      "value": "22773.48",
-      "change_pct": "+0.22%",
-      "as_of": "2026-12-31",
+      "value": "22723.81",
+      "change_pct": "+1.01%",
+      "as_of": "2026-12-30",
       "group": "global_equity"
     },
     {
       "name": "Brent",
-      "value": "89.08",
-      "change_pct": "+2.36%",
+      "value": "90.16",
+      "change_pct": "+3.60%",
       "as_of": "2026-12-31",
       "group": "commodity"
     },
     {
       "name": "Золото",
-      "value": "3567.00",
-      "change_pct": "+0.95%",
+      "value": "3584.80",
+      "change_pct": "+1.45%",
       "as_of": "2026-12-31",
       "group": "commodity"
-    },
-    {
-      "name": "IMOEX",
-      "value": "2181.17",
-      "change_pct": "+0.25%",
-      "as_of": "2026-12-30 23:50:03",
-      "group": "ru_equity"
-    },
-    {
-      "name": "RTS",
-      "value": "827.82",
-      "change_pct": "-0.86%",
-      "as_of": "2026-12-30 23:50:02",
-      "group": "ru_equity"
-    },
-    {
-      "name": "USD/RUB",
-      "value": "84.17",
-      "change_pct": "+1.35%",
-      "as_of": "2026-12-30 23:54:58",
-      "group": "fx"
-    },
-    {
-      "name": "CNY/RUB",
-      "value": "12.43",
-      "change_pct": "+1.14%",
-      "as_of": "2026-12-30 23:50:01",
-      "group": "fx"
     }
   ],
   "overnight": [
     {
-      "id": "cb-zabotkin-dkp-tightening-2027",
-      "headline": "Банк России допустил дополнительное ужесточение денежно-кредитной политики в 2027 году",
-      "context": "Зампред ЦБ Алексей Заботкин заявил о возможной необходимости большей жесткости ДКП при ускорении устойчивой инфляции.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "eu-ban-russian-lng-imports",
+      "headline": "В Евросоюзе вступил в силу полный запрет на импорт российского СПГ по долгосрочным контрактам",
+      "context": "С сентября 2027 года также запланирован запрет на поставки российского трубопроводного газа.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6afd94a0fa3f216c7b67ed18"
+        }
+      ],
+      "published_at": "2027-01-01T00:06:00+03:00"
+    },
+    {
+      "id": "ksir-tankers-ormuz-explosion",
+      "headline": "КСИР сообщил о подрыве четырех нефтяных танкеров в районе Ормузского пролива",
+      "context": "Военно-морские силы Ирана заявили о возгорании танкеров после подрыва на морских минах.",
+      "category": "geopolitics",
+      "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
           "name": "Интерфакс",
-          "url": "https://www.interfax.ru/business/1139854"
+          "url": "https://www.interfax.ru/world/1139999"
         }
       ],
-      "published_at": "2026-12-30T18:38:00+03:00"
+      "published_at": "2026-12-31T23:14:00+03:00"
     },
     {
-      "id": "brent-rises-on-us-iran-tensions",
-      "headline": "Цены на нефть Brent выросли на сообщениях о возможных ударах США по Ирану",
-      "context": "Фьючерсы подорожали более чем на 4% на фоне сообщений о рассматриваемых Белым домом военных сценариях.",
-      "category": "markets",
-      "investment_relevant": false,
-      "importance": 5,
+      "id": "russia-progressive-ndfl-tax-in-effect",
+      "headline": "В России вступила в силу единая прогрессивная шкала НДФЛ со ставками до 22%",
+      "context": "Налоговая база объединила заработную плату и пассивные доходы, включая дивиденды и проценты по вкладам.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88152"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/finances/20/11/2026/6afc77b87cabb9a6bddf26db"
         }
       ],
-      "published_at": "2026-12-31T12:01:00+03:00"
+      "published_at": "2027-01-01T00:06:00+03:00"
     },
     {
-      "id": "yandex-stops-ads-telegram-youtube",
-      "headline": "Яндекс прекратил размещение рекламных материалов в Telegram и на платформе YouTube",
-      "context": "Владельцы каналов больше не смогу монетизировать контент на этих площадках через сервисы Яндекса.",
+      "id": "fas-ban-ad-telegram-youtube-in-effect",
+      "headline": "В России вступил в силу запрет на размещение рекламы в Telegram и YouTube",
+      "context": "Переходный период, предоставленный Федеральной антимонопольной службой, завершился к началу 2027 года.",
       "category": "tech",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/325034"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/technology_and_media/14/12/2026/6b1fea1529745e22ae330a75"
         }
       ],
-      "published_at": "2026-12-30T21:38:00+03:00"
+      "published_at": "2027-01-01T00:06:00+03:00"
     },
     {
-      "id": "promomed-compulsory-licensing-hiv",
-      "headline": "Правительство разрешило Промомеду производство двух препаратов от ВИЧ без согласия патентообладателей",
-      "context": "Компания получила право выпускать лекарственные средства в рамках механизма принудительного лицензирования.",
+      "id": "putin-permits-gazprom-subsidiary-deals",
+      "headline": "Путин разрешил Газпрому проводить сделки с акциями дочерних компаний",
+      "context": "Разрешение распространяется на бумаги и доли в уставных капиталах, не принадлежащие недружественным нерезидентам.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394558.php"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227666"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/finances/28/08/2026/6a917b1d9a7947581d5ffac4"
         }
       ],
-      "published_at": "2026-12-30T22:12:00+03:00"
+      "published_at": "2026-12-31T19:18:00+03:00"
     },
     {
-      "id": "cb-subordinated-debt-attractiveness",
-      "headline": "Центробанк повысит привлекательность субординированных инструментов банков с 1 января 2027 года",
-      "context": "Регулятор вводит новые меры по регулированию банковских субординированных облигаций.",
-      "category": "banks",
+      "id": "presidential-commission-digital-ecosystems",
+      "headline": "В России образована комиссия при президенте по развитию цифровых экосистем",
+      "context": "Комиссия будет заниматься вопросами развития экосистем цифровой экономики и цифровых платформ.",
+      "category": "tech",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1139991"
+        }
+      ],
+      "published_at": "2026-12-31T20:12:00+03:00"
+    },
+    {
+      "id": "gov-fee-state-procurement-platforms",
+      "headline": "Правительство установило плату для операторов площадок госзакупок с 1 января",
+      "context": "Размер сбора составит 7,5% от тарифов площадок в бюджет с ростом до 10% к 2032 году.",
+      "category": "macro",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/technology_and_media/07/09/2026/6a997eff9a794779507bedbf"
+        }
+      ],
+      "published_at": "2026-12-31T19:49:00+03:00"
+    },
+    {
+      "id": "cb-representatives-foreign-diplomatic-missions",
+      "headline": "Путин разрешил направлять сотрудников Центробанка в российские дипмиссии за рубежом",
+      "context": "Указ президента вступает в силу с 1 января 2027 года.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227669"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b3297274a4dbfed07dc5943"
+        }
+      ],
+      "published_at": "2026-12-31T19:29:00+03:00"
+    }
+  ],
+  "yesterday": [
+    {
+      "id": "putin-extends-foreign-equity-purchase-ban",
+      "headline": "Путин продлил запрет на покупку долей в иностранных компаниях без разрешения ЦБ",
+      "context": "Ограничения на вложения российских резидентов в капитал зарубежных компаний действуют до конца 2027 года.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227646"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1139975"
+        }
+      ],
+      "published_at": "2026-12-31T17:18:00+03:00"
+    },
+    {
+      "id": "cbr-considered-rate-hike-december",
+      "headline": "Банк России рассматривал повышение ключевой ставки до 15-16% на декабрьском заседании",
+      "context": "Госбанки готовятся начать повышение ставок по рыночной ипотеке в январе.",
+      "category": "cb_policy",
+      "investment_relevant": true,
+      "importance": 5,
+      "sources": [
+        {
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25332"
+        }
+      ],
+      "published_at": "2026-12-31T10:03:00+03:00"
+    },
+    {
+      "id": "cbr-set-year-end-fx-rates-surgutneftegas",
+      "headline": "ЦБ установил официальный курс доллара на уровне 83,00 рубля и юаня на 12,43 рубля",
+      "context": "С начала года доллар вырос к рублю на 6,1%, юань — на 11,4%, опеределив финансовый результат для привилегированных акций Сургутнефтегаза.",
+      "category": "markets",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394545.php"
+          "name": "Mozgovik Research",
+          "url": "https://t.me/mozgovikresearch/4124"
         }
       ],
-      "published_at": "2026-12-30T21:05:00+03:00"
+      "published_at": "2026-12-31T16:23:00+03:00"
     },
     {
-      "id": "us-auto-import-ban-china-russia",
-      "headline": "США запретили ввоз и продажу автомобилей из России Китая Ирана и КНДР",
-      "context": "Ограничения также распространяются на компании, в которых китайским владельцам принадлежит более 25% акций.",
-      "category": "geopolitics",
-      "investment_relevant": false,
+      "id": "gold-finishes-2026-with-major-drop",
+      "headline": "Золото завершает 2026 год с падением почти на 18% из-за ужесточения политики ФРС",
+      "context": "Отступление от январских максимумов составило более треть стоимости на фоне роста доходностей облигаций и доллара.",
+      "category": "markets",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "@if_market_news",
+          "name": "InvestFuture",
+          "url": "https://t.me/if_market_news/88154"
+        }
+      ],
+      "published_at": "2026-12-31T12:24:00+03:00"
+    },
+    {
+      "id": "us-auto-import-ban-china-russia",
+      "headline": "Трамп запретил ввоз в США автомобилей из России Китая Ирана и КНДР",
+      "context": "Запрет касается также компаний с долей китайского владения более 25% с понижением порога до 20% к 2030 году.",
+      "category": "geopolitics",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "InvestFuture",
           "url": "https://t.me/if_market_news/88153"
         }
       ],
       "published_at": "2026-12-31T12:11:00+03:00"
     },
     {
-      "id": "fomc-minutes-rate-hikes-ahead",
-      "headline": "Протокол заседания ФРС отразил готовность большинства участников к дальнейшему повышению ставки",
-      "context": "Участники комитета по открытым рынкам считают необходимой дополнительную жесткость монетарной политики.",
-      "category": "cb_policy",
-      "investment_relevant": false,
+      "id": "oil-prices-surge-iran-strike-reports",
+      "headline": "Фьючерсы на нефть Brent поднялись выше 87 долларов за баррель на рисках ударов по Ирану",
+      "context": "Котировки прибавили более 4% после публикаций о возможном решении США нанести удары по иранским объектам.",
+      "category": "macro",
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394560.php"
+          "name": "InvestFuture",
+          "url": "https://t.me/if_market_news/88152"
         }
       ],
-      "published_at": "2026-12-30T22:29:00+03:00"
-    },
-    {
-      "id": "emc-acquires-family-doctor-chain",
-      "headline": "ЕМС консолидировала 100% долей сети медицинских клиник Семейный доктор",
-      "context": "Компания стала единственным акционером сети, завершив сделку по консолидации актива.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394528.php"
-        }
-      ],
-      "published_at": "2026-12-30T20:15:00+03:00"
-    }
-  ],
-  "yesterday": [
-    {
-      "id": "cbr-rate-discussion-15-16-percent",
-      "headline": "Банк России рассматривал возможность повышения ключевой ставки до 15-16% в декабре",
-      "context": "Из резюме обсуждения следует, что регулятор предметно оценивал вариант более жесткого шага из-за высоков устойчивой инфляции.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25328"
-        }
-      ],
-      "published_at": "2026-12-30T15:40:00+03:00"
-    },
-    {
-      "id": "moex-delisting-pik-group-shares",
-      "headline": "Московская биржа проведет делистинг акций застройщика ПИК с 1 февраля",
-      "context": "Торги ценными бумагами девелопера на площадке будут полностью прекращены.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394464.php"
-        }
-      ],
-      "published_at": "2026-12-30T17:54:00+03:00"
+      "published_at": "2026-12-31T12:01:00+03:00"
     },
     {
       "id": "tmk-debt-refinancing-agreement",
-      "headline": "ТМК заключила соглашение с банками о рефинансировании задолженности на 334,6 млрд рублей",
-      "context": "Лимит нового кредитного соглашения предоставлен компании сроком на 8 лет.",
+      "headline": "Трубная металлургическая компания заключила соглашение с банками о рефинансировании долгов",
+      "context": "Условия соглашения с банковскими организациями эмитент в сообщении не раскрыл.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/324983"
+          "url": "https://t.me/frank_media/25332"
         }
       ],
-      "published_at": "2026-12-30T14:36:00+03:00"
+      "published_at": "2026-12-31T10:03:00+03:00"
     },
     {
-      "id": "moex-stops-trading-eurotrans-shares",
-      "headline": "Московская биржа прекратила торги акциями компании Евротранс",
-      "context": "Решение принято после ввода процедуры наблюдения в отношении эмитента и серии дефолтов по облигациям.",
+      "id": "astra-group-investor-increased-stake",
+      "headline": "Профильный инвестор нарастил долю в капитале Группы Астра до 23,9%",
+      "context": "Изменения в структуре акционеров произошли на фоне расширения операций компании.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
+      "importance": 4,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/investments/news/2026/12/30/1425298-prekratila-torgi-evrotransa"
+          "name": "Frank Media",
+          "url": "https://t.me/frank_media/25332"
         }
       ],
-      "published_at": "2026-12-30T18:14:00+03:00"
+      "published_at": "2026-12-31T10:03:00+03:00"
     },
     {
-      "id": "cbr-inflation-forecast-exceeded",
-      "headline": "Центробанк допустил превышение официального прогноза по инфляции 7,6% по итогам года",
-      "context": "Резюме обсуждения ключевой ставки указывает на риски достижения инфляцией более высоких значений.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227348"
-        }
-      ],
-      "published_at": "2026-12-30T17:09:00+03:00"
-    },
-    {
-      "id": "vtb-domrf-mortgage-rates-increase",
-      "headline": "Госбанки ВТБ и Дом.рф объявили о повышении ставок по рыночной ипотеке в январе",
-      "context": "ВТБ повысит базовые ставки на 0,9-1,4 п.п. с 11 января, а Дом.рф скорректирует условия с 1 января.",
+      "id": "belarus-registers-first-cryptobank",
+      "headline": "Нацбанк Белоруссии зарегистрировал первый в стране криптобанк Уайт Бэнк",
+      "context": "Регулятор включает ЗАО Уайт Бэнк в реестр криптобанков с 4 января 2027 года.",
       "category": "banks",
       "investment_relevant": true,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25330"
-        }
-      ],
-      "published_at": "2026-12-30T17:34:00+03:00"
-    },
-    {
-      "id": "astra-group-stake-increase",
-      "headline": "Инвестор увеличил долю в Группе Астра до 23,9% за счет пакета Дениса Фролова",
-      "context": "Один из основателей компании сократил свое участие в капитале разработчика ПО.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1139972"
+        },
         {
-          "name": "Frank Media",
-          "url": "https://frankmedia.ru/324968"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227653"
         }
       ],
-      "published_at": "2026-12-30T13:38:00+03:00"
+      "published_at": "2026-12-31T17:29:00+03:00"
     },
     {
-      "id": "fas-rzhd-tariff-surcharge",
-      "headline": "ФАС установила дополнительную целевую надбавку 4% к грузовым ж/д тарифам РЖД",
-      "context": "Коэффициент 1,04 вводится с 1 марта для финансирования транспортной безопасности на инфраструктуре.",
-      "category": "macro",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "SmartLab",
-          "url": "https://smart-lab.ru/blog/1394459.php"
-        }
-      ],
-      "published_at": "2026-12-30T17:45:00+03:00"
-    },
-    {
-      "id": "putin-trump-talks-uae-january",
-      "headline": "Владимир Путин и Дональд Трамп договорились о раунде переговоров по Украине в январе",
-      "context": "Встреча с участием американских переговорщиков запланирована к проведению в Абу-Даби.",
-      "category": "geopolitics",
+      "id": "us-death-bets-act-approved",
+      "headline": "В США утвержден закон о запрете биржевых ставок на военные конфликты и гибель людей",
+      "context": "Документ DEATH BETS Act запрещает заключение пари на события, связанные с трагедиями и военными действиями.",
+      "category": "markets",
       "investment_relevant": false,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227401"
+          "url": "https://www.kommersant.ru/doc/9227607"
         }
       ],
-      "published_at": "2026-12-30T18:36:00+03:00"
+      "published_at": "2026-12-31T14:25:00+03:00"
     },
     {
-      "id": "expert-ra-downgrades-baltic-leasing",
-      "headline": "Агентство Эксперт РА понизило рейтинг компании Балтийский лизинг до уровня BBB-",
-      "context": "Кредитный рейтинг лизинговой компании снижен с ранее действовавшего уровня A.",
+      "id": "russian-davos-forum-manzherok-january",
+      "headline": "В середине января на курорте Манжерок пройдет закрытый экономический форум",
+      "context": "Встреча порядка 100 представителей бизнеса и власти будет посвящена технологиям, демографии и цифровым финансам.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "InvestFuture",
+          "url": "https://t.me/if_market_news/88156"
+        }
+      ],
+      "published_at": "2026-12-31T14:03:00+03:00"
+    },
+    {
+      "id": "baltic-leasing-rating-downgraded",
+      "headline": "Рейтинговое агентство Эксперт РА снова понизило рейтинг Балтийского лизинга",
+      "context": "Понижение кредитного рейтинга отражает динамику финансовых показателей компании.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
           "name": "Frank Media",
-          "url": "https://frankmedia.ru/324982"
+          "url": "https://t.me/frank_media/25332"
         }
       ],
-      "published_at": "2026-12-30T14:58:00+03:00"
-    },
-    {
-      "id": "rosstat-postpones-economic-statistics",
-      "headline": "Росстат повторно перенес сроки публикации ключей экономической статистики за прошлые месяцы",
-      "context": "Сдвиг дат сдачи отчетов от госорганов и бизнеса произошел из-за последствий осенней кибератаки.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@frank_media",
-          "url": "https://t.me/frank_media/25329"
-        }
-      ],
-      "published_at": "2026-12-30T16:10:00+03:00"
+      "published_at": "2026-12-31T10:03:00+03:00"
     }
   ],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
-    "last_trading_day": "2026-12-30"
+    "kind": "premarket",
+    "title": "Сводка до открытия",
+    "context": "до открытия основной сессии Мосбиржи (10:00 МСК)",
+    "last_trading_day": "2026-12-31"
   }
 }
