@@ -27,13 +27,22 @@ jobs:
 
       - uses: ./.github/actions/market-data-tls
 
+      - name: Проверка календаря сбора
+        id: fiscal
+        run: |
+          if [ "$(date -u +%Y)" -gt 2026 ]; then
+            echo "closed=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/cache/restore@v4
+        if: steps.fiscal.outputs.closed == 'true'
         with:
           path: .cache/data-foundry
           key: annual-foundry-${{ github.run_id }}
           restore-keys: data-foundry-
 
       - uses: actions/cache@v4
+        if: steps.fiscal.outputs.closed == 'true'
         with:
           path: .cache/annual-panel/market.json
           key: annual-panel-market-${{ github.run_id }}
