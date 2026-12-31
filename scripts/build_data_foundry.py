@@ -164,10 +164,9 @@ def build(tickers, output):
     return result
 
 
-def build_from_database(tickers, output, database=None):
-    """One versioned export avoids per-fact MCP rate limits for the whole universe."""
+def download_database(database=None):
+    """Return a path to the versioned export after verifying it against MCP."""
     export = Client().call('get_database_download', {})
-    dataset = export['dataset']
     if database is None:
         directory = ROOT / '.cache/data-foundry'
         directory.mkdir(parents=True, exist_ok=True)
@@ -191,7 +190,14 @@ def build_from_database(tickers, output, database=None):
             temporary.unlink(missing_ok=True)
             raise ValueError('Database size or SHA-256 mismatch')
         temporary.replace(database)
-    connection = sqlite3.connect(f'file:{database}?mode=ro', uri=True)
+    return database, export
+
+
+def build_from_database(tickers, output, database=None):
+    """One versioned export avoids per-fact MCP rate limits for the whole universe."""
+    database, export = download_database(database)
+    dataset = export["dataset"]
+    connection = sqlite3.connect(database.resolve().as_uri() + '?mode=ro', uri=True)
     metrics = {row[0]: json.loads(row[1]) for row in connection.execute('SELECT code,payload FROM metrics')}
     names = {code: definition.get('name_ru', code) for code, definition in metrics.items()}
     accepted, companies, source_ids = [], [], set()

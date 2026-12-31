@@ -47,3 +47,23 @@ def test_deli_lease_cash_bridge():
     assert result["assumptions"]["ttm_cfo_less_cash_capex"] == 6619
     assert result["assumptions"]["ttm_cash_after_interest_and_lease_principal"] == -5217
     assert result["assumptions"]["net_debt_including_leases"] == 34649
+
+
+def test_collector_candidate_preserves_history_and_never_zeros_missing_dividends():
+    import csv
+    import io
+
+    from scripts.collect_annual_panel import candidate
+    with gate.PANEL.open(encoding="utf-8") as file:
+        historical = next(row for row in csv.DictReader(file)
+                          if row["year"] == "2024" and row["ticker"] == "DELI")
+    # Verified monetary figures from DELI's FY 2025 statement, in RUB mln.
+    values = {"revenue_mln":"30832","net_profit_mln":"-3734","assets_mln":"35967","equity_mln":"2454"}
+    evidence = {"period_end":"2025-12-31","basis":"IFRS","available_by":"2026-03-11"}
+    payload, proof = candidate(gate.PANEL,2025,{"DELI":(values,evidence)},
+                               {"prices":{}, "dividends":{}},{})
+    rows = list(csv.DictReader(io.StringIO(payload.decode())))
+    assert [row for row in rows if row["year"] == "2024" and row["ticker"] == "DELI"] == [historical]
+    assert rows[-1]["div_paid_flag"] == "" and rows[-1]["price_end"] == ""
+    assert proof["panel_sha256"] == gate.digest(payload)
+    assert proof["dividend_events_through"] is None

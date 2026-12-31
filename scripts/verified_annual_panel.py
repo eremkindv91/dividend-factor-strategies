@@ -57,7 +57,7 @@ def assess(panel, proof, artifact, today):
     meta = artifact["meta"]
     if (year != verified.get("feature_year") or year < int(meta["feature_year"])
             or year_end >= today
-            or not year_end <= date.fromisoformat(verified.get("dividend_events_through", "1900-01-01")) <= today):
+            or not year_end <= date.fromisoformat((verified.get("dividend_events_through") or "1900-01-01")) <= today):
         return {"ready": False, "reason": "Год не завершён, не совпадает с манифестом или неполны метки выплат."}
     reports = verified.get("reports", {})
     if not isinstance(reports, dict) or set(latest) != set(reports):
@@ -69,7 +69,7 @@ def assess(panel, proof, artifact, today):
                 or report.get("normalized_currency") != "RUB"
                 or report.get("monetary_unit") != "million"
                 or not str(report.get("source_url", "")).startswith("https://")
-                or not year_end <= date.fromisoformat(report.get("published_at", "1900-01-01")) <= today):
+                or not year_end <= date.fromisoformat(report.get("published_at") or report.get("available_by") or "1900-01-01") <= today):
             return {"ready": False, "reason": "Есть непроверенная дата раскрытия, период, валюта или единица измерения."}
     universe = {r["ticker"] for r in artifact["tickers"]}
     overlap = set(latest) & universe

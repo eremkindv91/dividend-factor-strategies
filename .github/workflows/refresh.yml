@@ -2,7 +2,7 @@ name: refresh (проверенная годовая панель и перео�
 
 on:
   schedule:
-    - cron: "43 1 3 * *"   # 04:43 МСК 3-го числа каждого месяца
+    - cron: "43 1 * * *"   # 04:43 МСК ежедневно
   workflow_dispatch:
 
 permissions:
@@ -25,12 +25,40 @@ jobs:
           python-version: "3.11"
           cache: pip
 
+      - uses: ./.github/actions/market-data-tls
+
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/data-foundry
+          key: annual-foundry-${{ github.run_id }}
+          restore-keys: data-foundry-
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache/annual-panel/market.json
+          key: annual-panel-market-${{ github.run_id }}
+          restore-keys: annual-panel-market-
+
+      - name: Сбор и сверка годовой панели из Data Foundry и MOEX
+        continue-on-error: true
+        run: |
+          python -m pip install requests
+          python -m scripts.collect_annual_panel --promote
+
+      - name: Отчёт о покрытии годовой панели
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: annual-panel-provenance
+          path: |
+            .cache/annual-panel/manifest.json
+            .cache/annual-panel/status.json
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Проверка готовности и версии годовой панели
         id: annual
         run: python scripts/verified_annual_panel.py
-
-      - uses: ./.github/actions/market-data-tls
-        if: steps.annual.outputs.ready == 'true'
 
       - name: Установка зависимостей ML
         if: steps.annual.outputs.ready == 'true'
@@ -53,7 +81,8 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add model_output/forecast_rf.json model_output/quality_rf.json
+          git add model_output/forecast_rf.json model_output/quality_rf.json \
+            data/panels_final/panel_russia_final.csv data/panels_final/panel_russia_verified_annual.json
           if git diff --staged --quiet; then
             echo "Изменений нет — коммит не нужен."
             exit 0

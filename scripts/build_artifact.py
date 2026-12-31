@@ -93,10 +93,11 @@ def main() -> int:
     panel = dm.load_panel(PANEL_CSV)
     panel = dm.build_targets(panel, RF_DPS_COL, RF_FLAG_COL, RF_PRICE_COL)
     panel = dm.add_dsi_proxy(panel)
-    feats, cats = dm.safe_features(panel)
+    from divmodel.pipeline import covered_forecast_features
+    pred_year = int(panel["year"].max())
+    feats, cats = (covered_forecast_features(panel, pred_year) if live else dm.safe_features(panel))
     feats = dm.drop_correlated(panel, feats, cats)
     cat_feats = [c for c in cats if c in feats and c in RF_CAT_COLS]
-    pred_year = int(panel["year"].max())
     if annual is not None and pred_year != annual["feature_year"]:
         raise ValueError("Год обучающего среза отличается от проверенного года.")
     if not live and pred_year != 2025:

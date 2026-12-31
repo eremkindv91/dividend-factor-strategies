@@ -108,6 +108,21 @@ def safe_features(df: pd.DataFrame) -> Tuple[List[str], List[str]]:
     return feats, cats
 
 
+def covered_forecast_features(df, pred_year):
+    """Keep features with observable support in the prediction and training regimes."""
+    features, cats = safe_features(df)
+    latest = df.loc[df["year"] == pred_year, features]
+    historic = df.loc[df["year"] < pred_year, ["year", *features]]
+    if latest.empty or historic.empty:
+        raise ValueError("Missing latest or historical feature rows")
+    observed = historic.set_index("year").notna().groupby(level=0).mean()
+    features = [field for field in features if latest[field].notna().mean() >= .80
+                and (observed[field] >= .50).sum() >= 3]
+    if not features:
+        raise ValueError("Features lack comparable multiyear coverage")
+    return features, [field for field in cats if field in features]
+
+
 def drop_correlated(df: pd.DataFrame, feats: List[str],
                     cat_feats: List[str], threshold: float = 0.98) -> List[str]:
     """Удалить по одному из пары признаков с |r|>threshold (нб 03)."""

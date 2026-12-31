@@ -25,7 +25,7 @@ from sklearn.metrics import roc_auc_score
 
 from .config import SEED, CV_START_YEAR, YIELD_CAP  # noqa: F401
 from .pipeline import (
-    MultiModelZI, safe_cat, safe_features, drop_correlated,
+    MultiModelZI, safe_cat, covered_forecast_features, drop_correlated,
 )
 
 MODEL_NAMES = ("catboost", "xgboost", "lightgbm", "rf", "logreg")
@@ -100,11 +100,11 @@ def train_and_forecast(df: pd.DataFrame, dps_col: str, flag_col: str,
       ticker, sector, p_ens, dps_ens, dps_lo_conf, dps_hi_conf, stability,
       div_streak, current_dps, current_paid. Метаданные — в .attrs.
     """
-    feats, cats = safe_features(df)
-    feats = drop_correlated(df, feats, cats)
-    cat_feats = [c for c in cats if c in feats and c in cat_cols]
     if pred_year is None:
         pred_year = int(df["year"].max())
+    feats, cats = covered_forecast_features(df, pred_year)
+    feats = drop_correlated(df, feats, cats)
+    cat_feats = [c for c in cats if c in feats and c in cat_cols]
 
     # 1) walk-forward OOF по моделям → медианный AUC
     oofs: Dict[str, pd.DataFrame] = {}
