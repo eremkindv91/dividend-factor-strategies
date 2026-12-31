@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "43 1 * * *"   # 04:43 МСК ежедневно
   workflow_dispatch:
+    inputs:
+      diagnostic_year:
+        description: "Год для проверки покрытия без обучения и публикации"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -48,11 +53,17 @@ jobs:
           key: annual-panel-market-${{ github.run_id }}
           restore-keys: annual-panel-market-
 
-      - name: Сбор и сверка годовой панели из Data Foundry и MOEX
+      - name: Сбор годовой панели из Data Foundry, MOEX и раскрытий эмитентов
         continue-on-error: true
+        env:
+          DIAGNOSTIC_YEAR: ${{ inputs.diagnostic_year }}
         run: |
           python -m pip install requests
-          python -m scripts.collect_annual_panel --promote
+          if [ -n "$DIAGNOSTIC_YEAR" ]; then
+            python -m scripts.collect_annual_panel --year "$DIAGNOSTIC_YEAR"
+          else
+            python -m scripts.collect_annual_panel --promote
+          fi
 
       - name: Отчёт о покрытии годовой панели
         if: always()
@@ -67,6 +78,7 @@ jobs:
           retention-days: 7
 
       - name: Проверка готовности и версии годовой панели
+        if: inputs.diagnostic_year == ''
         id: annual
         run: python scripts/verified_annual_panel.py
 

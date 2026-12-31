@@ -120,10 +120,12 @@ def financial_rows(database, year, today, observed_by=None):
     return result
 
 
-def verified_financial_export(path, year, today):
+def verified_financial_export(paths, year, today):
     """Import reviewed excerpts of an exact annual edition with row-level citations."""
     out, conflicts = {}, set()
-    for row in json.loads(path.read_bytes()):
+    if isinstance(paths, Path):
+        paths = (paths,)
+    for row in (row for path in paths for row in json.loads(path.read_bytes())):
         day = date_value(row.get("published_at") or row.get("available_by"))
         if (row.get("period_end") != f"{year}-12-31" or day is None
                 or not date(year,12,31) < day <= today
@@ -260,7 +262,8 @@ def load_market(path, year, today):
         day = date_value(price["date"])
         if (day and end-timedelta(days=6) <= day <= end and
                 math.isfinite(float(price["value"])) and float(price["value"]) > 0
-                and price["url"].startswith(ISS+"/history/")):
+                and (price["url"].startswith(ISS+"/history/")
+                     or price["url"] == f"{ISS}/engines/stock/markets/shares/boards/TQBR/securities/{ticker}/candles.json")):
             valid["prices"][ticker] = price
     for ticker, div in payload["dividends"].items():
         seen = date_value(div["observed"])
@@ -323,6 +326,8 @@ def main():
     parser.add_argument("--database", type=Path, help="Local Data Foundry SQLite; no download")
     parser.add_argument("--verified-reports", type=Path,
                         default=ROOT/"data/mapping/verified_annual_reports.json")
+    parser.add_argument("--moex-reports", type=Path,
+                        default=ROOT/"data/mapping/moex_annual_reports.json")
     parser.add_argument("--issuer-shares", type=Path,
                         default=ROOT/"data/mapping/annual_issuer_shares.json")
     parser.add_argument("--market-input",type=Path,help="Local verified MOEX export in collector cache format")
@@ -355,7 +360,7 @@ def main():
             dataset = export["dataset"]
             observed = date_value(dataset.get("published_at"))
     direct = financial_rows(database,year,today,observed) if database else {}
-    supplemental = verified_financial_export(args.verified_reports, year, today)
+    supplemental = verified_financial_export([args.verified_reports, args.moex_reports], year, today)
     statements = dict(direct)
     conflicts = set()
     for ticker, (values,evidence) in supplemental.items():
@@ -410,7 +415,15 @@ def main():
     atomic(draft,data)
     atomic(manifest,json_bytes(proof))
     verdict = assess(draft,manifest,artifact,today)
+    panel_universe = watch & proof["reports"].keys()
+    count_prices = len(panel_universe & market["prices"].keys())
+    count_dividends = len(panel_universe & market["dividends"].keys())
     status = {"financial_reports":len(relevant),
+              "panel_securities":len(panel_universe), "reference_universe":len(watch),
+              "input_coverage": {key: round(count / max(len(watch), 1), 6)
+                                 for key, count in {**dict.fromkeys(CORE, len(panel_universe)),
+                                                    "price_end":count_prices,
+                                                    "div_paid_flag":count_dividends}.items()},
               "data_foundry_reports":len(watch & direct.keys()),
               "additional_reviewed_report_securities":len(watch & (before_classes - direct.keys())),
               "additional_share_classes":len(watch & (statements.keys() - before_classes)),

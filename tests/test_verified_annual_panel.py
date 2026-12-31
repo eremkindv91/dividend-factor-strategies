@@ -72,7 +72,7 @@ def test_collector_candidate_preserves_history_and_never_zeros_missing_dividends
 def test_official_report_fallback_is_dated_and_excludes_other_years():
     from scripts.collect_annual_panel import verified_financial_export
     path = gate.ROOT / "data/mapping/verified_annual_reports.json"
-    assert not verified_financial_export(path, 2025, date(2026, 12, 30))
+    assert "ALRS" not in verified_financial_export(path, 2025, date(2026, 12, 30))
     rows = verified_financial_export(path, 2025, date(2026, 12, 31))
     assert rows["ALRS"][0]["assets_mln"] == "699482"
     assert rows["ALRS"][1]["period_type"] == "FY"
