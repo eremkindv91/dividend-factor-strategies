@@ -53,6 +53,7 @@ def financial_rows(database, year, today, observed_by=None):
     end = f"{year}-12-31"
     end_date = date.fromisoformat(end)
     buckets = defaultdict(lambda: defaultdict(dict))
+    editions = defaultdict(list)
     columns = ",".join("?" for _ in METRICS)
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         cursor = db.execute(f"""SELECT f.ticker,f.metric_code,f.period_key,f.payload,e.payload
@@ -82,13 +83,22 @@ def financial_rows(database, year, today, observed_by=None):
             if (available is None or not end_date < available <= today
                     or fact.get("value") is None or not math.isfinite(float(fact["value"]))):
                 continue
-            key = (available, basis, url, doc, published)
+            identity = ("sha256",source["sha256"]) if source.get("sha256") else ("document_id",doc)
+            key = (basis, identity)
             number = Decimal(str(fact["value"])) / 1_000_000
             buckets[ticker][key].setdefault(field, {})[number] = fact["source_id"]
+            editions[ticker,key].append((available, url, doc, published))
     result = {}
-    for ticker, editions in buckets.items():
-        valid = [(key, fields) for key, fields in editions.items()
-                 if CORE <= fields.keys() and all(len(fields[k]) == 1 for k in CORE)]
+    for ticker, documents in buckets.items():
+        valid = []
+        for key, fields in documents.items():
+            if not CORE <= fields.keys() or any(len(fields[k]) != 1 for k in CORE):
+                continue
+            tags = editions[ticker,key]
+            available, url, doc, _ = max(tags,key=lambda x:(x[0],x[1],x[2]))
+            dates = {tag[3] for tag in tags if tag[3] is not None}
+            published = next(iter(dates)) if len(dates)==1 else None
+            valid.append(((available,key[0],url,doc,published),fields))
         if not valid:
             continue
         newest = max(key[0] for key, _ in valid)
@@ -107,6 +117,51 @@ def financial_rows(database, year, today, observed_by=None):
             **({"published_at": published.isoformat()} if published else {}),
             "source_ids": {k: next(iter(fields[k].values())) for k in values},
         })
+    return result
+
+
+def verified_financial_export(path, year, today):
+    """Import reviewed excerpts of an exact annual edition with row-level citations."""
+    out, conflicts = {}, set()
+    for row in json.loads(path.read_bytes()):
+        day = date_value(row.get("published_at") or row.get("available_by"))
+        if (row.get("period_end") != f"{year}-12-31" or day is None
+                or not date(year,12,31) < day <= today
+                or row.get("basis") != "IFRS" or row.get("scope") != "consolidated"
+                or row.get("normalized_currency") != "RUB" or row.get("monetary_unit") != "million"
+                or not str(row.get("source_url", "")).startswith("https://")):
+            continue
+        values = {k:v for k,v in row.get("values",{}).items() if k in METRICS.values()}
+        locators = row.get("locators", {})
+        if (not CORE <= values.keys() or not all(locators.get(k) for k in values)
+                or not all(Decimal(str(v)).is_finite() for v in values.values())
+                or Decimal(str(values["assets_mln"])) <= 0):
+            continue
+        ticker = row["ticker"]
+        if ticker in out and out[ticker][0] != values:
+            conflicts.add(ticker)
+        evidence = {k:v for k,v in row.items() if k != "values"}
+        evidence.update(period_type="FY", source_provider="reviewed_official_report")
+        out[ticker] = (values,evidence)
+    return {t:v for t,v in out.items() if t not in conflicts}
+
+
+def share_class_reports(statements, registry):
+    """Share only issuer-level facts with an independently identified share class."""
+    result = dict(statements)
+    for inn, shares in registry["issuers"].items():
+        sources = [r for r in shares if r["type"]=="common_share" and r["secid"] in statements]
+        if len(sources) != 1:
+            continue
+        ordinary = sources[0]
+        values, evidence = statements[ordinary["secid"]]
+        for share in shares:
+            ticker = share["secid"]
+            if share["type"] != "preferred_share" or ticker in result:
+                continue
+            result[ticker] = (dict(values),dict(
+                evidence, issuer_ticker=ordinary["secid"], issuer_inn=inn,
+                security_isin=share["isin"], share_class_source=registry["source"]))
     return result
 
 
@@ -266,6 +321,10 @@ def candidate(base, year, statements, market, dataset):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--database", type=Path, help="Local Data Foundry SQLite; no download")
+    parser.add_argument("--verified-reports", type=Path,
+                        default=ROOT/"data/mapping/verified_annual_reports.json")
+    parser.add_argument("--issuer-shares", type=Path,
+                        default=ROOT/"data/mapping/annual_issuer_shares.json")
     parser.add_argument("--market-input",type=Path,help="Local verified MOEX export in collector cache format")
     parser.add_argument("--offline",action="store_true")
     parser.add_argument("--promote",action="store_true",help="Replace live input pair only after the readiness gate")
@@ -287,10 +346,28 @@ def main():
     if args.database:
         database, dataset, observed = args.database, {"source":"local SQLite"}, None
     else:
-        database, export = download_database()
-        dataset = export["dataset"]
-        observed = date_value(dataset.get("published_at"))
-    statements = financial_rows(database, year, today, observed)
+        try:
+            database, export = download_database()
+        except (OSError,ValueError,KeyError) as error:
+            print(f"Экспорт Data Foundry недоступен: {type(error).__name__}")
+            database, dataset, observed = None, {"source":"unavailable"}, None
+        else:
+            dataset = export["dataset"]
+            observed = date_value(dataset.get("published_at"))
+    direct = financial_rows(database,year,today,observed) if database else {}
+    supplemental = verified_financial_export(args.verified_reports, year, today)
+    statements = dict(direct)
+    conflicts = set()
+    for ticker, (values,evidence) in supplemental.items():
+        if ticker in direct and any(Decimal(str(values[k])) != Decimal(str(direct[ticker][0][k]))
+                                    for k in CORE):
+            conflicts.add(ticker)
+        else:
+            statements.setdefault(ticker,(values,evidence))
+    for ticker in conflicts:
+        statements.pop(ticker)
+    before_classes = set(statements)
+    statements = share_class_reports(statements,json.loads(args.issuer_shares.read_bytes()))
     watch = {r["ticker"] for r in artifact["tickers"]}
     relevant = watch & statements.keys()
     market_path = args.output / "market.json"
@@ -333,7 +410,11 @@ def main():
     atomic(draft,data)
     atomic(manifest,json_bytes(proof))
     verdict = assess(draft,manifest,artifact,today)
-    status = {"financial_reports":len(relevant),"prices":len(relevant & market["prices"].keys()),
+    status = {"financial_reports":len(relevant),
+              "data_foundry_reports":len(watch & direct.keys()),
+              "additional_reviewed_report_securities":len(watch & (before_classes - direct.keys())),
+              "additional_share_classes":len(watch & (statements.keys() - before_classes)),
+              "financial_conflicts":sorted(watch & conflicts),"prices":len(relevant & market["prices"].keys()),
               "dividend_histories":len(relevant & market["dividends"].keys()), **verdict}
     atomic(args.output / "status.json",json_bytes(status))
     print(json.dumps(status,ensure_ascii=False))

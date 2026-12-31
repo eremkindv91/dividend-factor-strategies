@@ -1,0 +1,522 @@
+{
+  "source": "https://iss.moex.com/iss/securities.json?group_by=group&group_by_filter=stock_shares",
+  "snapshot_date": "2026-11-27",
+  "issuers": {
+    "0274051582": [
+      {
+        "secid": "BANE",
+        "isin": "RU0007976957",
+        "type": "common_share"
+      },
+      {
+        "secid": "BANEP",
+        "isin": "RU0007976965",
+        "type": "preferred_share"
+      }
+    ],
+    "1215099739": [
+      {
+        "secid": "MISB",
+        "isin": "RU000A0D8K33",
+        "type": "common_share"
+      },
+      {
+        "secid": "MISBP",
+        "isin": "RU000A0D8K41",
+        "type": "preferred_share"
+      }
+    ],
+    "1435028701": [
+      {
+        "secid": "YKEN",
+        "isin": "RU0009257075",
+        "type": "common_share"
+      },
+      {
+        "secid": "YKENP",
+        "isin": "RU0007796827",
+        "type": "preferred_share"
+      }
+    ],
+    "1644003838": [
+      {
+        "secid": "TATN",
+        "isin": "RU0009033591",
+        "type": "common_share"
+      },
+      {
+        "secid": "TATNP",
+        "isin": "RU0006944147",
+        "type": "preferred_share"
+      }
+    ],
+    "1651000010": [
+      {
+        "secid": "NKNC",
+        "isin": "RU0009100507",
+        "type": "common_share"
+      },
+      {
+        "secid": "NKNCP",
+        "isin": "RU0006765096",
+        "type": "preferred_share"
+      }
+    ],
+    "1658008723": [
+      {
+        "secid": "KZOS",
+        "isin": "RU0009089825",
+        "type": "common_share"
+      },
+      {
+        "secid": "KZOSP",
+        "isin": "RU0006753456",
+        "type": "preferred_share"
+      }
+    ],
+    "1826000655": [
+      {
+        "secid": "IGST",
+        "isin": "RU0002155292",
+        "type": "common_share"
+      },
+      {
+        "secid": "IGSTP",
+        "isin": "RU0002155300",
+        "type": "preferred_share"
+      }
+    ],
+    "2466132221": [
+      {
+        "secid": "KRSB",
+        "isin": "RU000A0HMLY1",
+        "type": "common_share"
+      },
+      {
+        "secid": "KRSBP",
+        "isin": "RU000A0HMLZ8",
+        "type": "preferred_share"
+      }
+    ],
+    "2626033550": [
+      {
+        "secid": "STSB",
+        "isin": "RU000A0ET1W4",
+        "type": "common_share"
+      },
+      {
+        "secid": "STSBP",
+        "isin": "RU000A0ET1Z7",
+        "type": "preferred_share"
+      }
+    ],
+    "3445071523": [
+      {
+        "secid": "VGSB",
+        "isin": "RU000A0D8L73",
+        "type": "common_share"
+      },
+      {
+        "secid": "VGSBP",
+        "isin": "RU000A0D8L57",
+        "type": "preferred_share"
+      }
+    ],
+    "3663050467": [
+      {
+        "secid": "VRSB",
+        "isin": "RU000A0DPG67",
+        "type": "common_share"
+      },
+      {
+        "secid": "VRSBP",
+        "isin": "RU000A0DPG75",
+        "type": "preferred_share"
+      }
+    ],
+    "4100000668": [
+      {
+        "secid": "KCHE",
+        "isin": "RU0006753498",
+        "type": "common_share"
+      },
+      {
+        "secid": "KCHEP",
+        "isin": "RU0006753480",
+        "type": "preferred_share"
+      }
+    ],
+    "4401050567": [
+      {
+        "secid": "KTSB",
+        "isin": "RU000A0D8LW9",
+        "type": "common_share"
+      },
+      {
+        "secid": "KTSBP",
+        "isin": "RU000A0D8PA6",
+        "type": "preferred_share"
+      }
+    ],
+    "4501122913": [
+      {
+        "secid": "KGKC",
+        "isin": "RU000A0JP120",
+        "type": "common_share"
+      },
+      {
+        "secid": "KGKCP",
+        "isin": "RU000A0JP138",
+        "type": "preferred_share"
+      }
+    ],
+    "4704012874": [
+      {
+        "secid": "VSYD",
+        "isin": "RU0006334372",
+        "type": "common_share"
+      },
+      {
+        "secid": "VSYDP",
+        "isin": "RU0006334380",
+        "type": "preferred_share"
+      }
+    ],
+    "4909047148": [
+      {
+        "secid": "MAGE",
+        "isin": "RU0006758919",
+        "type": "common_share"
+      },
+      {
+        "secid": "MAGEP",
+        "isin": "RU0006758893",
+        "type": "preferred_share"
+      }
+    ],
+    "5200000046": [
+      {
+        "secid": "GAZA",
+        "isin": "RU0009034268",
+        "type": "common_share"
+      },
+      {
+        "secid": "GAZAP",
+        "isin": "RU000A0ZYHF5",
+        "type": "preferred_share"
+      }
+    ],
+    "5260148520": [
+      {
+        "secid": "NNSB",
+        "isin": "RU000A0ET5A1",
+        "type": "common_share"
+      },
+      {
+        "secid": "NNSBP",
+        "isin": "RU000A0ET5B9",
+        "type": "preferred_share"
+      }
+    ],
+    "5904123809": [
+      {
+        "secid": "PMSB",
+        "isin": "RU000A0ET123",
+        "type": "common_share"
+      },
+      {
+        "secid": "PMSBP",
+        "isin": "RU000A0ET156",
+        "type": "preferred_share"
+      }
+    ],
+    "6168002922": [
+      {
+        "secid": "RTSB",
+        "isin": "RU000A0D8PB4",
+        "type": "common_share"
+      },
+      {
+        "secid": "RTSBP",
+        "isin": "RU000A0D8PC2",
+        "type": "preferred_share"
+      }
+    ],
+    "6315222985": [
+      {
+        "secid": "SAGO",
+        "isin": "RU0009098255",
+        "type": "common_share"
+      },
+      {
+        "secid": "SAGOP",
+        "isin": "RU0009084495",
+        "type": "preferred_share"
+      }
+    ],
+    "6320005915": [
+      {
+        "secid": "KAZT",
+        "isin": "RU000A0B9BV2",
+        "type": "common_share"
+      },
+      {
+        "secid": "KAZTP",
+        "isin": "RU000A0B9BW0",
+        "type": "preferred_share"
+      }
+    ],
+    "6450014808": [
+      {
+        "secid": "SARE",
+        "isin": "RU0009100754",
+        "type": "common_share"
+      },
+      {
+        "secid": "SAREP",
+        "isin": "RU0009100762",
+        "type": "preferred_share"
+      }
+    ],
+    "6451114900": [
+      {
+        "secid": "KRKN",
+        "isin": "RU0009100408",
+        "type": "common_share"
+      },
+      {
+        "secid": "KRKNP",
+        "isin": "RU0009100416",
+        "type": "preferred_share"
+      }
+    ],
+    "6829010210": [
+      {
+        "secid": "TASB",
+        "isin": "RU000A0D8NG8",
+        "type": "common_share"
+      },
+      {
+        "secid": "TASBP",
+        "isin": "RU000A0D8NH6",
+        "type": "preferred_share"
+      }
+    ],
+    "7017114672": [
+      {
+        "secid": "TORS",
+        "isin": "RU000A0ETZF2",
+        "type": "common_share"
+      },
+      {
+        "secid": "TORSP",
+        "isin": "RU000A0ETZM8",
+        "type": "preferred_share"
+      }
+    ],
+    "7114001610": [
+      {
+        "secid": "DZRD",
+        "isin": "RU000A0JQW11",
+        "type": "common_share"
+      },
+      {
+        "secid": "DZRDP",
+        "isin": "RU000A0JQW29",
+        "type": "preferred_share"
+      }
+    ],
+    "7601001107": [
+      {
+        "secid": "JNOS",
+        "isin": "RU0009100895",
+        "type": "common_share"
+      },
+      {
+        "secid": "JNOSP",
+        "isin": "RU0009101927",
+        "type": "preferred_share"
+      }
+    ],
+    "7606052264": [
+      {
+        "secid": "YRSB",
+        "isin": "RU000A0D8760",
+        "type": "common_share"
+      },
+      {
+        "secid": "YRSBP",
+        "isin": "RU000A0D88B3",
+        "type": "preferred_share"
+      }
+    ],
+    "7606053324": [
+      {
+        "secid": "TGKB",
+        "isin": "RU000A0JNGS7",
+        "type": "common_share"
+      },
+      {
+        "secid": "TGKBP",
+        "isin": "RU000A0JNGT5",
+        "type": "preferred_share"
+      }
+    ],
+    "7703034574": [
+      {
+        "secid": "WTCM",
+        "isin": "RU0008137070",
+        "type": "common_share"
+      },
+      {
+        "secid": "WTCMP",
+        "isin": "RU0008137088",
+        "type": "preferred_share"
+      }
+    ],
+    "7703370008": [
+      {
+        "secid": "MTLR",
+        "isin": "RU000A0DKXV5",
+        "type": "common_share"
+      },
+      {
+        "secid": "MTLRP",
+        "isin": "RU000A0JPV70",
+        "type": "preferred_share"
+      }
+    ],
+    "7706043263": [
+      {
+        "secid": "KROT",
+        "isin": "RU0008913850",
+        "type": "common_share"
+      },
+      {
+        "secid": "KROTP",
+        "isin": "RU0008913868",
+        "type": "preferred_share"
+      }
+    ],
+    "7707049388": [
+      {
+        "secid": "RTKM",
+        "isin": "RU0008943394",
+        "type": "common_share"
+      },
+      {
+        "secid": "RTKMP",
+        "isin": "RU0009046700",
+        "type": "preferred_share"
+      }
+    ],
+    "7707083893": [
+      {
+        "secid": "SBER",
+        "isin": "RU0009029540",
+        "type": "common_share"
+      },
+      {
+        "secid": "SBERP",
+        "isin": "RU0009029557",
+        "type": "preferred_share"
+      }
+    ],
+    "7710016640": [
+      {
+        "secid": "MGTS",
+        "isin": "RU0009036461",
+        "type": "common_share"
+      },
+      {
+        "secid": "MGTSP",
+        "isin": "RU0009036479",
+        "type": "preferred_share"
+      }
+    ],
+    "7710146208": [
+      {
+        "secid": "CNTL",
+        "isin": "RU0007665147",
+        "type": "common_share"
+      },
+      {
+        "secid": "CNTLP",
+        "isin": "RU0007665139",
+        "type": "preferred_share"
+      }
+    ],
+    "7803002209": [
+      {
+        "secid": "LSNG",
+        "isin": "RU0009034490",
+        "type": "common_share"
+      },
+      {
+        "secid": "LSNGP",
+        "isin": "RU0009092134",
+        "type": "preferred_share"
+      }
+    ],
+    "7814693830": [
+      {
+        "secid": "SVET",
+        "isin": "RU000A100592",
+        "type": "common_share"
+      },
+      {
+        "secid": "SVETP",
+        "isin": "RU000A1005A9",
+        "type": "preferred_share"
+      }
+    ],
+    "7831000027": [
+      {
+        "secid": "BSPB",
+        "isin": "RU0009100945",
+        "type": "common_share"
+      },
+      {
+        "secid": "BSPBP",
+        "isin": "RU000A0JP0U9",
+        "type": "preferred_share"
+      }
+    ],
+    "8602060555": [
+      {
+        "secid": "SNGS",
+        "isin": "RU0008926258",
+        "type": "common_share"
+      },
+      {
+        "secid": "SNGSP",
+        "isin": "RU0009029524",
+        "type": "preferred_share"
+      }
+    ],
+    "8605003932": [
+      {
+        "secid": "MFGS",
+        "isin": "RU0009011126",
+        "type": "common_share"
+      },
+      {
+        "secid": "MFGSP",
+        "isin": "RU0009011134",
+        "type": "preferred_share"
+      }
+    ],
+    "8609000160": [
+      {
+        "secid": "VJGZ",
+        "isin": "RU0009046460",
+        "type": "common_share"
+      },
+      {
+        "secid": "VJGZP",
+        "isin": "RU0007964789",
+        "type": "preferred_share"
+      }
+    ]
+  }
+}

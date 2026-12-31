@@ -1,0 +1,27 @@
+[
+  {
+    "ticker": "ALRS",
+    "period_end": "2025-12-31",
+    "available_by": "2026-12-31",
+    "scope": "consolidated",
+    "basis": "IFRS",
+    "normalized_currency": "RUB",
+    "monetary_unit": "million",
+    "source_url": "https://www.alrosa.ru/upload/iblock/a99/4hp8remrsc6u7pvt32f2xo4fq2wtjf3w/%D0%90%D0%9B%D0%A0%D0%9E%D0%A1%D0%90_%D0%93%D0%9E2025%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8.pdf",
+    "values": {"revenue_mln": "235089", "net_profit_mln": "36239", "assets_mln": "699482", "equity_mln": "406714"},
+    "locators": {"revenue_mln": "99: Выручка от продаж", "net_profit_mln": "99: Прибыль за год", "assets_mln": "98: Всего активы", "equity_mln": "98: Итого капитал"}
+  },
+  {
+    "ticker": "PHOR",
+    "period_end": "2025-12-31",
+    "available_by": "2026-12-31",
+    "scope": "consolidated",
+    "basis": "IFRS",
+    "normalized_currency": "RUB",
+    "monetary_unit": "million",
+    "source_url": "https://www.akm.ru/upload/akmrating/Fosagro_annual_report_2025.pdf",
+    "crosscheck_url": "https://www.moex.com/ru/bonds/ru000a10eer6?board=liqr",
+    "values": {"revenue_mln": "573628", "net_profit_mln": "114243", "assets_mln": "663888", "equity_mln": "239793"},
+    "locators": {"revenue_mln": "172: Выручка", "net_profit_mln": "172: Прибыль за год", "assets_mln": "172: Итого активов", "equity_mln": "172: Итого капитала"}
+  }
+]
