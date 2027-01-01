@@ -368,11 +368,17 @@ def main():
     statements = dict(direct)
     conflicts = set()
     for ticker, (values,evidence) in supplemental.items():
-        if ticker in direct and any(Decimal(str(values[k])) != Decimal(str(direct[ticker][0][k]))
-                                    for k in CORE):
-            conflicts.add(ticker)
-        else:
-            statements.setdefault(ticker,(values,evidence))
+        if ticker not in direct:
+            statements[ticker] = (values, evidence)
+            continue
+        for key in CORE:
+            official = Decimal(str(values[key]))
+            foundry = Decimal(str(direct[ticker][0][key]))
+            # Compare at the precision of the published figure in RUB millions.
+            quantum = Decimal(1).scaleb(min(0, official.as_tuple().exponent))
+            if abs(official - foundry) > quantum / 2:
+                conflicts.add(ticker)
+                break
     for ticker in conflicts:
         statements.pop(ticker)
     before_classes = set(statements)
