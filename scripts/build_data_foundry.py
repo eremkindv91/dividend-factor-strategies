@@ -164,11 +164,13 @@ def build(tickers, output):
     return result
 
 
-def download_database(database=None, *, download_seconds=None):
+def download_database(database=None, *, download_seconds=None, cached_only=False):
     """Return a path to the versioned export after verifying it against MCP."""
+    directory = ROOT / '.cache/data-foundry'
+    if cached_only and database is None and not any(directory.glob('*.sqlite')):
+        raise FileNotFoundError("No cached Data Foundry database")
     export = Client().call('get_database_download', {})
     if database is None:
-        directory = ROOT / '.cache/data-foundry'
         directory.mkdir(parents=True, exist_ok=True)
         database = directory / export['filename']
     def verified(path):
@@ -180,6 +182,8 @@ def download_database(database=None, *, download_seconds=None):
                 digest.update(chunk)
         return digest.hexdigest() == export['sha256']
     if not verified(database):
+        if cached_only:
+            raise FileNotFoundError("No cached Data Foundry database for the current version")
         temporary = database.with_suffix('.download')
         started = time.monotonic()
         received = 0

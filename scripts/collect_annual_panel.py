@@ -13,7 +13,8 @@ import math
 from pathlib import Path
 import sqlite3
 
-from .build_data_foundry import download_database
+from .build_data_foundry import Client, download_database
+from .issuer_annual_reports import collect_issuer_reports
 from .moex_http import MoexHTTP, MoexTransportError
 from .verified_annual_panel import ARTIFACT, MIN_SECURITIES, PANEL, ROOT, VERIFICATION, assess, digest
 
@@ -118,6 +119,97 @@ def financial_rows(database, year, today, observed_by=None):
             "source_ids": {k: next(iter(fields[k].values())) for k in values},
         })
     return result
+
+
+def public_financial_rows(tickers, year, today):
+    """Read reviewed rows through the public MCP, without the bulk SQLite download."""
+    end = f"{year}-12-31"
+    codes = [code for code, field in METRICS.items() if field in CORE]
+    rows = {}
+    tickers = sorted(tickers)
+    client = Client()
+    try:
+        for start in range(0, len(tickers), 10):
+            batch = tickers[start:start + 10]
+            query = {"metrics": codes, "periods": [f"{year}-FY", f"ASOF:{end}"],
+                     "accounting_basis": "IFRS", "currency": "RUB", "mode": "table", "limit": 100}
+            while batch:
+                response = client.call("get_series", dict(query, companies=batch))
+                missing = str(response.get("message") or "").removeprefix("Company selector: ")
+                if response.get("status") != "not_found" or missing not in batch:
+                    break
+                batch.remove(missing)
+            if not batch:
+                continue
+            series = list(response.get("items", []))
+            cursor = response.get("page", {}).get("next_cursor")
+            cursors = set()
+            while cursor and cursor not in cursors:
+                cursors.add(cursor)
+                response = client.call("get_series", dict(query, companies=batch, cursor=cursor))
+                series.extend(response.get("items", []))
+                cursor = response.get("page", {}).get("next_cursor")
+            if cursor:
+                raise ValueError("Repeated cursor in Data Foundry annual batch")
+            candidates = defaultdict(dict)
+            duplicates = set()
+            for item in series:
+                dims = item.get("dimensions") or {}
+                code = item.get("metric_code")
+                ticker = item.get("ticker")
+                if (ticker not in batch or code not in codes or item.get("accounting_basis") != "IFRS"
+                        or item.get("consolidation_scope") != "consolidated"
+                        or item.get("currency") != "RUB" or item.get("unit") not in {"currency", "RUB"}
+                        or set(dims) - {"business_segment", "geography"}
+                        or dims.get("business_segment", "all") != "all"
+                        or dims.get("geography", "group") not in {"all", "group"}):
+                    continue
+                field = METRICS[code]
+                period = f"ASOF:{end}" if field in STOCKS else f"{year}-FY"
+                for fact in item.get("values", []):
+                    if (fact.get("period") != period or fact.get("has_source_conflict")
+                            or fact.get("status") not in (None, "canonical") or not fact.get("source_id")):
+                        continue
+                    value = Decimal(str(fact["value"])) / 1_000_000
+                    if not value.is_finite() or (field == "assets_mln" and value <= 0):
+                        continue
+                    entry = (str(value), fact["source_id"])
+                    if candidates[ticker].get(field, entry) != entry:
+                        duplicates.add(ticker)
+                    candidates[ticker][field] = entry
+            complete = {ticker: fields for ticker, fields in candidates.items()
+                        if fields.keys() == CORE and ticker not in duplicates}
+            ids = sorted({sid for fields in complete.values() for _, sid in fields.values()})
+            if not ids:
+                continue
+            evidence = {}
+            for offset in range(0, len(ids), 20):
+                items = client.pages("get_evidence", {"source_ids": ids[offset:offset + 20], "detail": "full"})
+                evidence.update((item["source_id"], item) for item in items)
+            for ticker, fields in complete.items():
+                sources = [evidence.get(sid, {}) for _, sid in fields.values()]
+                identities = {item.get("sha256") or item.get("document_id") for item in sources}
+                urls = {item.get("official_url") for item in sources}
+                seen = [date_value(item.get("reviewed_at")) for item in sources]
+                if (len(identities) != 1 or None in identities or len(urls) != 1
+                        or not str(next(iter(urls))).startswith("https://")
+                        or any(item.get("kind") != "document" or not item.get("locator")
+                               or item.get("review_status") not in REVIEWED for item in sources)
+                        or any(day is None or not date(year, 12, 31) < day <= today for day in seen)):
+                    continue
+                rows[ticker] = ({key: value for key, (value, _) in fields.items()}, {
+                    "source_url": next(iter(urls)), "document_id": sources[0].get("document_id"),
+                    "source_ids": {key: sid for key, (_, sid) in fields.items()},
+                    "locators": {key: evidence[sid]["locator"] for key, (_, sid) in fields.items()},
+                    "available_by": max(seen).isoformat(), "source_provider": "public_data_foundry",
+                    "period_type": "FY", "period_end": end, "basis": "IFRS",
+                    "normalized_currency": "RUB", "monetary_unit": "million",
+                })
+    except (OSError, ValueError, KeyError, TypeError, ArithmeticError, StopIteration) as error:
+        print(f"Публичный Data Foundry недоступен: {type(error).__name__}", flush=True)
+    finally:
+        client.session.close()
+    return rows, client.dataset or {"source": "public Data Foundry unavailable"}
 
 
 def verified_financial_export(paths, year, today):
@@ -349,22 +441,25 @@ def main():
         return
     if args.offline and not args.database:
         parser.error("--offline требует --database")
+    watch = {r["ticker"] for r in artifact["tickers"]}
+    issuer_reports, issuer_status = ({}, {}) if args.offline else collect_issuer_reports(watch, year, today)
     if args.database:
-        database, dataset, observed = args.database, {"source":"local SQLite"}, None
+        direct = financial_rows(args.database, year, today)
+        dataset = {"source": "local SQLite"}
     else:
+        direct, dataset = public_financial_rows(watch, year, today)
         try:
-            print("Получаем версию Data Foundry и проверяем кеш SQLite.", flush=True)
-            database, export = download_database(download_seconds=300)
-        except (OSError,ValueError,KeyError) as error:
-            print(f"Экспорт Data Foundry недоступен: {type(error).__name__}", flush=True)
-            database, dataset, observed = None, {"source":"unavailable"}, None
+            database, export = download_database(cached_only=True)
+        except (OSError, ValueError, KeyError, StopIteration):
+            pass
         else:
-            dataset = export["dataset"]
-            observed = date_value(dataset.get("published_at"))
-    direct = financial_rows(database,year,today,observed) if database else {}
+            observed = date_value(export["dataset"].get("published_at"))
+            if not dataset.get("version") or dataset["version"] == export["dataset"].get("version"):
+                direct.update(financial_rows(database, year, today, observed))
+                dataset = export["dataset"]
     supplemental = verified_financial_export(args.verified_reports, year, today)
     moex_reports = verified_financial_export(args.moex_reports, year, today)
-    supplemental = {**moex_reports, **supplemental}
+    supplemental = {**issuer_reports, **moex_reports, **supplemental}
     statements = dict(direct)
     conflicts = set()
     for ticker, (values,evidence) in supplemental.items():
@@ -383,7 +478,6 @@ def main():
         statements.pop(ticker)
     before_classes = set(statements)
     statements = share_class_reports(statements,json.loads(args.issuer_shares.read_bytes()))
-    watch = {r["ticker"] for r in artifact["tickers"]}
     relevant = watch & statements.keys()
     market_path = args.output / "market.json"
     market = load_market(market_path,year,today)
@@ -429,6 +523,10 @@ def main():
     count_prices = len(panel_universe & market["prices"].keys())
     count_dividends = len(panel_universe & market["dividends"].keys())
     status = {"financial_reports":len(relevant),
+              "public_issuer_checks":issuer_status,
+              "public_data_foundry_reports":sum(
+                  evidence.get("source_provider") == "public_data_foundry"
+                  for _, evidence in direct.values()),
               "panel_securities":len(panel_universe), "reference_universe":len(watch),
               "input_coverage": {key: round(count / max(len(watch), 1), 6)
                                  for key, count in {**dict.fromkeys(CORE, len(panel_universe)),

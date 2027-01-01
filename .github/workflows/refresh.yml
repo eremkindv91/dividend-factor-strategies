@@ -61,6 +61,9 @@ jobs:
           DIAGNOSTIC_YEAR: ${{ inputs.diagnostic_year }}
         run: |
           python -m pip install requests
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
           if [ -n "$DIAGNOSTIC_YEAR" ]; then
             python -m scripts.collect_annual_panel --year "$DIAGNOSTIC_YEAR"
           else
