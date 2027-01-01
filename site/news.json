@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T16:26:23+03:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:42:38+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские фондовые индексы закрылись снижением, котировки нефти Brent и золота выросли.",
+  "external_backdrop": "Американские фондовые индексы завершили торги снижением, в то время как азиатские рынки, нефть Brent и золото выросли.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -77,54 +77,36 @@
   ],
   "overnight": [
     {
-      "id": "eu-lng-ban-in-effect",
-      "headline": "Вступил в силу запрет Европейского союза на импорт российского сжиженного природного газа",
-      "context": "Запрет ЕС вступил в силу с 1 января 2027 года, после чего проект Ямал СПГ начал перенаправлять поставки.",
+      "id": "rosseti-deals",
+      "headline": "Президент разрешил сделки с пакетами акций двух дочерних структур Россетей",
+      "context": "Специальное разрешение выдано на сделки с 16% акций Россети Центр и 16,5% акций Россети Центр и Приволжье компании New Russian Generation Limited.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398872"
-        }
-      ],
-      "published_at": "2027-01-01T14:12:00+03:00"
-    },
-    {
-      "id": "gazprom-deals-allowed",
-      "headline": "Президент РФ разрешил Газпрому совершать сделки с акциями компаний без недружественных совладельцев",
-      "context": "Указ разрешает Газпрому и компаниям группы сделки с акциями при условии отсутствия лиц из недружественных юрисдикций.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@markettwits",
-          "url": "https://t.me/markettwits/398861"
-        }
-      ],
-      "published_at": "2026-12-31T19:59:00+03:00"
-    },
-    {
-      "id": "hormuz-tanker-mines",
-      "headline": "Два танкера подорвались на минах к востоку от Ормузского пролива по заявлению ВМС Ирана",
-      "context": "ВМС Ирана заявили о зафиксированных подрывах двух судов, проходивших через запретную зону без согласования.",
-      "category": "geopolitics",
-      "investment_relevant": false,
       "importance": 4,
       "sources": [
         {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389801"
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227835"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1140068"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425530-sdelki-aktsiyami-rossetei"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/quote/30/12/2026/6b2d375643bbd3f7b312acc9"
         }
       ],
-      "published_at": "2027-01-01T14:29:00+03:00"
+      "published_at": "2027-01-01T19:28:00+03:00"
     },
     {
-      "id": "transneft-tariffs-increase",
-      "headline": "Тарифы Транснефти на прокачку нефти и нефтепродуктов выросли на пять процентов с первого января",
-      "context": "Повышение тарифов компании вступило в силу 1 января 2027 года.",
+      "id": "transneft-tariffs",
+      "headline": "Тарифы Транснефти на прокачку нефти и нефтепродуктов выросли на 5%",
+      "context": "Повышение тарифов компании вступило в силу с 1 января 2027 года.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
@@ -137,213 +119,118 @@
       "published_at": "2027-01-01T14:09:00+03:00"
     },
     {
-      "id": "turkstream-gas-exports-2026",
-      "headline": "Поставки российского газа в Европу по Турецкому потоку в 2026 году составили 18,1 миллиарда кубометров",
-      "context": "Объём экспорта по газопроводу сохранился на уровне 2025 года.",
+      "id": "eu-lng-ban",
+      "headline": "Вступил в силу запрет Евросоюза на импорт российского СПГ по долгосрочным контрактам",
+      "context": "Одновременно начал действовать запрет Великобритании на морские перевозки СПГ и импорт нефтепродуктов.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227732"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret"
+        },
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398872"
         }
       ],
-      "published_at": "2027-01-01T12:25:00+03:00"
+      "published_at": "2027-01-01T09:09:00+03:00"
     },
     {
-      "id": "eu-gas-storage-under-50",
-      "headline": "Заполненность подземных хранилищ газа в шести странах Евросоюза опустилась ниже 50%",
-      "context": "Уровень запасов газа в ПХГ снизился в шести государствах ЕС.",
+      "id": "usn-income-limit",
+      "headline": "Предельный доход для работы на упрощенной системе налогообложения вырос до 518,85 млн рублей",
+      "context": "Новый лимит вступил в силу с 1 января, при этом право на патентную систему сохраняется при доходах до 15 млн рублей.",
       "category": "macro",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425516-zapolnennost-phg"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/business/29/12/2026/6b2e08cc8f5820a5e761752b"
         }
       ],
-      "published_at": "2027-01-01T15:36:00+03:00"
+      "published_at": "2027-01-01T20:29:00+03:00"
     },
     {
-      "id": "us-canada-car-tariffs",
-      "headline": "США повысили пошлины на ввоз канадских автомобилей и автозапчастей до 35%",
-      "context": "Президент США подписал указ об увеличении ввозных пошлин с 25% до 35%.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227778"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil"
-        }
-      ],
-      "published_at": "2027-01-01T15:01:00+03:00"
-    }
-  ],
-  "yesterday": [
-    {
-      "id": "foreign-capital-restriction-extended",
-      "headline": "Путин продлил запрет на покупку долей в иностранных компаниях без разрешения ЦБ до конца 2027 года",
-      "context": "Ограничение на инвестиции резидентов РФ в капитал зарубежных организаций продолжит действовать до конца 2027 года.",
-      "category": "cb_policy",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227646"
-        },
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389729"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425454-putin-prodlil-zapret"
-        }
-      ],
-      "published_at": "2026-12-31T17:18:00+03:00"
-    },
-    {
-      "id": "surgutneftegas-pref-div-exchange-rate",
-      "headline": "Курсы доллара и юаня ЦБ определили итоговую дивидендную доходность привилегированных акций Сургутнефтегаза",
-      "context": "Официальный курс Банка России на 31 декабря 2026 года составил 83,0028 рубля за доллар и 12,4264 рубля за юань.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 5,
-      "sources": [
-        {
-          "name": "@mozgovikresearch",
-          "url": "https://t.me/mozgovikresearch/4124"
-        }
-      ],
-      "published_at": "2026-12-31T16:23:00+03:00"
-    },
-    {
-      "id": "us-car-import-ban",
-      "headline": "Трамп запретил ввоз в США автомобилей из России Китая Ирана и КНДР",
-      "context": "Закон также запрещает продажу и производство авто в США компаниям с долей китайских владельцев более 25%.",
-      "category": "geopolitics",
-      "investment_relevant": false,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88153"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227593"
-        }
-      ],
-      "published_at": "2026-12-31T12:11:00+03:00"
-    },
-    {
-      "id": "brent-oil-rises-iran",
-      "headline": "Фьючерсы на нефть Brent выросли на 4,2% после сообщений о возможных ударах США по Ирану",
-      "context": "Котировки поднялись до $87,86 за баррель на фоне рисков военных действий на Ближнем Востоке.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88152"
-        }
-      ],
-      "published_at": "2026-12-31T12:01:00+03:00"
-    },
-    {
-      "id": "gazprom-armenia-gas-record",
-      "headline": "Газпром установил новый суточный рекорд поставок природного газа в Армению",
-      "context": "Исторический максимум суточного импорта российского газа в Армению был зафиксирован 29 декабря.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389733"
-        }
-      ],
-      "published_at": "2026-12-31T18:47:00+03:00"
-    },
-    {
-      "id": "belarus-first-cryptobank",
-      "headline": "Национальный банк Белоруссии зарегистрировал первый в стране криптобанк",
-      "context": "ЗАО Уайт Бэнк включается в реестр криптобанков с 4 января 2027 года.",
+      "id": "deposit-tax-deduction",
+      "headline": "С 2027 года гражданам стали доступны налоговые вычеты на проценты по вкладам",
+      "context": "Изменения вступили в силу в рамках обновления налогового законодательства.",
       "category": "banks",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389726"
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2027/01/01/1425517-dostupni-nalogovie"
+        }
+      ],
+      "published_at": "2027-01-01T15:38:00+03:00"
+    },
+    {
+      "id": "mrot-increase",
+      "headline": "Минимальный размер оплаты труда в России вырос до 29 935 рублей с 1 января",
+      "context": "Показатель вырос на 1 842 рубля по сравнению с предыдущим значением.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227719"
         },
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227653"
-        }
-      ],
-      "published_at": "2026-12-31T17:29:00+03:00"
-    },
-    {
-      "id": "makhachkala-port-cargo-growth",
-      "headline": "Махачкалинский морской порт увеличил перевалку грузов на 27,9% в 2026 году",
-      "context": "Предприятие обработало 4,1 млн тонн грузов по итогам 2026 года.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1140057"
+        },
         {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389718"
+          "name": "РБК",
+          "url": "https://www.rbc.ru/society/01/01/2027/6b325b73fbb62ffe2662231f"
         }
       ],
-      "published_at": "2026-12-31T15:56:00+03:00"
+      "published_at": "2027-01-01T11:57:00+03:00"
     },
     {
-      "id": "gold-yearly-drop-2026",
-      "headline": "Котировки золота завершают 2026 год падением на 18% на фоне ужесточения политики ФРС",
-      "context": "Падение цены металла за год стало максимальным с 2013 года.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88154"
-        }
-      ],
-      "published_at": "2026-12-31T12:24:00+03:00"
-    },
-    {
-      "id": "death-bets-act-signed",
-      "headline": "Трамп подписал закон о запрете биржевых ставок на военные конфликты",
-      "context": "Документ запрещает пари на события, связанные с военными действиями и гибелью людей.",
-      "category": "markets",
+      "id": "food-price-monitoring",
+      "headline": "В России запущен государственный мониторинг цен на продукты по цепочке поставок",
+      "context": "Вступивший в силу закон вводит систему контроля цен от производителя до магазина.",
+      "category": "macro",
       "investment_relevant": false,
-      "importance": 2,
+      "importance": 3,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227607"
+          "url": "https://www.kommersant.ru/doc/9227696"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring"
         }
       ],
-      "published_at": "2026-12-31T14:25:00+03:00"
+      "published_at": "2027-01-01T10:34:00+03:00"
+    },
+    {
+      "id": "digital-ruble-limit",
+      "headline": "Лимит пополнения кошелька цифрового рубля вырос до 1 млн рублей в месяц",
+      "context": "С 1 января 2027 года граждане могут пополнять цифровые счета со своих банковских счетов на сумму до 1 млн рублей в месяц.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1140013"
+        }
+      ],
+      "published_at": "2027-01-01T04:23:00+03:00"
     }
   ],
+  "yesterday": [],
   "today_agenda": [],
   "briefing": {
-    "kind": "intraday",
-    "title": "Сводка к текущей сессии",
-    "context": "уже во время основной сессии Мосбиржи",
+    "kind": "weekend",
+    "title": "Обзор недели",
+    "context": "в выходной день, когда биржа закрыта",
     "last_trading_day": "2026-12-31"
   }
 }
