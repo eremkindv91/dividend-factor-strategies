@@ -143,7 +143,8 @@ def verified_financial_export(paths, year, today):
         if ticker in out and out[ticker][0] != values:
             conflicts.add(ticker)
         evidence = {k:v for k,v in row.items() if k != "values"}
-        evidence.update(period_type="FY", source_provider="reviewed_official_report")
+        evidence["period_type"] = "FY"
+        evidence.setdefault("source_provider", "reviewed_official_report")
         out[ticker] = (values,evidence)
     return {t:v for t,v in out.items() if t not in conflicts}
 
@@ -361,7 +362,9 @@ def main():
             dataset = export["dataset"]
             observed = date_value(dataset.get("published_at"))
     direct = financial_rows(database,year,today,observed) if database else {}
-    supplemental = verified_financial_export([args.verified_reports, args.moex_reports], year, today)
+    supplemental = verified_financial_export(args.verified_reports, year, today)
+    moex_reports = verified_financial_export(args.moex_reports, year, today)
+    supplemental = {**moex_reports, **supplemental}
     statements = dict(direct)
     conflicts = set()
     for ticker, (values,evidence) in supplemental.items():
@@ -427,6 +430,9 @@ def main():
                                                     "div_paid_flag":count_dividends}.items()},
               "data_foundry_reports":len(watch & direct.keys()),
               "additional_reviewed_report_securities":len(watch & (before_classes - direct.keys())),
+              "moex_report_securities":sum(
+                  proof["reports"][t].get("source_provider") == "moex_datamcp_disclosures"
+                  and not proof["reports"][t].get("issuer_ticker") for t in panel_universe),
               "additional_share_classes":len(watch & (statements.keys() - before_classes)),
               "financial_conflicts":sorted(watch & conflicts),"prices":len(relevant & market["prices"].keys()),
               "dividend_histories":len(relevant & market["dividends"].keys()), **verdict}

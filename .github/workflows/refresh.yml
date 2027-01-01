@@ -40,7 +40,9 @@ jobs:
           fi
 
       - uses: actions/cache/restore@v4
-        if: steps.fiscal.outputs.closed == 'true'
+        if: steps.fiscal.outputs.closed == 'true' && inputs.diagnostic_year == ''
+        timeout-minutes: 3
+        continue-on-error: true
         with:
           path: .cache/data-foundry
           key: annual-foundry-${{ github.run_id }}
