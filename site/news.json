@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T13:11:24+03:00",
+  "generated_at": "2027-01-01T16:26:23+03:00",
   "session_open": "10:00 MSK",
-  "external_backdrop": "Американские индексы снизились, азиатские рынки, нефть Brent и золото выросли.",
+  "external_backdrop": "Американские фондовые индексы закрылись снижением, котировки нефти Brent и золота выросли.",
   "market_snapshot": [
     {
       "name": "S&P 500",
@@ -77,47 +77,69 @@
   ],
   "overnight": [
     {
-      "id": "eu-bans-russian-lng",
-      "headline": "В странах Евросоюза вступил в силу запрет на импорт российского сжиженного природного газа",
-      "context": "Ограничение касается долгосрочных контрактов, заключенных до 17 июня 2025 года.",
+      "id": "eu-lng-ban-in-effect",
+      "headline": "Вступил в силу запрет Европейского союза на импорт российского сжиженного природного газа",
+      "context": "Запрет ЕС вступил в силу с 1 января 2027 года, после чего проект Ямал СПГ начал перенаправлять поставки.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227677"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425480"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398872"
         }
       ],
-      "published_at": "2027-01-01T08:01:00+03:00"
+      "published_at": "2027-01-01T14:12:00+03:00"
     },
     {
-      "id": "gazprom-subsidiaries-deals",
-      "headline": "Путин разрешил Газпрому совершать сделки с акциями дочерних структур без согласия недружественных лиц",
-      "context": "Разрешение распространяется на «Газпром» и подконтрольные ему компании при условии отсутствия среди владельцев лиц из недружественных юрисдикций.",
+      "id": "gazprom-deals-allowed",
+      "headline": "Президент РФ разрешил Газпрому совершать сделки с акциями компаний без недружественных совладельцев",
+      "context": "Указ разрешает Газпрому и компаниям группы сделки с акциями при условии отсутствия лиц из недружественных юрисдикций.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 5,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227666"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425460"
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398861"
         }
       ],
-      "published_at": "2026-12-31T19:18:00+03:00"
+      "published_at": "2026-12-31T19:59:00+03:00"
     },
     {
-      "id": "gazprom-turkish-stream-exports-2026",
-      "headline": "Экспорт российского газа в Европу по Турецкому потоку в 2026 году составил 18,1 миллиарда кубометров",
-      "context": "Поставки по трубопроводу остались на уровне 2025 года, когда объем экспорта составил 18,06 млрд куб. м.",
+      "id": "hormuz-tanker-mines",
+      "headline": "Два танкера подорвались на минах к востоку от Ормузского пролива по заявлению ВМС Ирана",
+      "context": "ВМС Ирана заявили о зафиксированных подрывах двух судов, проходивших через запретную зону без согласования.",
+      "category": "geopolitics",
+      "investment_relevant": false,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/389801"
+        }
+      ],
+      "published_at": "2027-01-01T14:29:00+03:00"
+    },
+    {
+      "id": "transneft-tariffs-increase",
+      "headline": "Тарифы Транснефти на прокачку нефти и нефтепродуктов выросли на пять процентов с первого января",
+      "context": "Повышение тарифов компании вступило в силу 1 января 2027 года.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398871"
+        }
+      ],
+      "published_at": "2027-01-01T14:09:00+03:00"
+    },
+    {
+      "id": "turkstream-gas-exports-2026",
+      "headline": "Поставки российского газа в Европу по Турецкому потоку в 2026 году составили 18,1 миллиарда кубометров",
+      "context": "Объём экспорта по газопроводу сохранился на уровне 2025 года.",
       "category": "corporate",
       "investment_relevant": true,
       "importance": 4,
@@ -130,98 +152,45 @@
       "published_at": "2027-01-01T12:25:00+03:00"
     },
     {
-      "id": "housing-deposits-start-2027",
-      "headline": "В России с 1 января 2027 года вступило в силу право на открытие целевых жилищных вкладов",
-      "context": "Инструмент предназначен для накопления средств на покупку недвижимости и первоначальный взнос по ипотеке.",
-      "category": "banks",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/finances/27/08/2026/6a9029959a794751d1a1fd9f"
-        }
-      ],
-      "published_at": "2027-01-01T11:12:00+03:00"
-    },
-    {
-      "id": "food-price-monitoring-law",
-      "headline": "В России начал действовать закон о мониторинге цен на продовольствие по всей цепочке поставок",
-      "context": "Закон отслеживает движение 24 наименований продовольственных товаров от производителя до магазина.",
+      "id": "eu-gas-storage-under-50",
+      "headline": "Заполненность подземных хранилищ газа в шести странах Евросоюза опустилась ниже 50%",
+      "context": "Уровень запасов газа в ПХГ снизился в шести государствах ЕС.",
       "category": "macro",
       "investment_relevant": false,
-      "importance": 4,
+      "importance": 3,
       "sources": [
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425474"
-        },
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227696"
-        },
-        {
-          "name": "РБК",
-          "url": "https://www.rbc.ru/rbcfreenews/6970e7be9a7947ddb7818bde"
+          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425516-zapolnennost-phg"
         }
       ],
-      "published_at": "2027-01-01T08:25:00+03:00"
+      "published_at": "2027-01-01T15:36:00+03:00"
     },
     {
-      "id": "mrot-increase-russia-2027",
-      "headline": "Минимальный размер оплаты труда в России с 1 января увеличился до 29 935 рублей",
-      "context": "Размер МРОТ вырос на 1 842 рубля по сравнению с предшествовавшим показателем.",
-      "category": "macro",
+      "id": "us-canada-car-tariffs",
+      "headline": "США повысили пошлины на ввоз канадских автомобилей и автозапчастей до 35%",
+      "context": "Президент США подписал указ об увеличении ввозных пошлин с 25% до 35%.",
+      "category": "geopolitics",
       "investment_relevant": false,
       "importance": 3,
       "sources": [
         {
           "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227719"
-        }
-      ],
-      "published_at": "2027-01-01T11:57:00+03:00"
-    },
-    {
-      "id": "single-tor-far-east-arctic",
-      "headline": "Закон о создании единой территории опережающего развития на Дальнем Востоке и в Арктике вступил в силу",
-      "context": "Пакет из трех законов вступил в силу с 1 января 2027 года.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389770"
-        }
-      ],
-      "published_at": "2027-01-01T04:32:00+03:00"
-    },
-    {
-      "id": "cb-staff-diplomatic-missions",
-      "headline": "Президент России разрешил направлять сотрудников Банка России для работы в зарубежных дипмиссиях",
-      "context": "Указ вступает в силу с 1 января 2027 года.",
-      "category": "cb_policy",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227669"
+          "url": "https://www.kommersant.ru/doc/9227778"
         },
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425459"
+          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil"
         }
       ],
-      "published_at": "2026-12-31T19:29:00+03:00"
+      "published_at": "2027-01-01T15:01:00+03:00"
     }
   ],
   "yesterday": [
     {
-      "id": "putin-extends-foreign-capital-restrictions",
-      "headline": "Президент продлил запрет на покупку резидентами долей в иностранных компаниях без разрешения ЦБ",
-      "context": "Ограничения на вложения российских резидентов в капитал зарубежных компаний оставлены в силе до конца 2027 года.",
+      "id": "foreign-capital-restriction-extended",
+      "headline": "Путин продлил запрет на покупку долей в иностранных компаниях без разрешения ЦБ до конца 2027 года",
+      "context": "Ограничение на инвестиции резидентов РФ в капитал зарубежных организаций продолжит действовать до конца 2027 года.",
       "category": "cb_policy",
       "investment_relevant": true,
       "importance": 5,
@@ -236,33 +205,18 @@
         },
         {
           "name": "Ведомости",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425454"
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425454-putin-prodlil-zapret"
         }
       ],
       "published_at": "2026-12-31T17:18:00+03:00"
     },
     {
-      "id": "gazprom-armenia-gas-record",
-      "headline": "Газпром обновил суточный рекорд поставок природного газа в Армению на фоне похолодания",
-      "context": "Компания 29 декабря установила новый абсолютный исторический максимум суточных поставок.",
+      "id": "surgutneftegas-pref-div-exchange-rate",
+      "headline": "Курсы доллара и юаня ЦБ определили итоговую дивидендную доходность привилегированных акций Сургутнефтегаза",
+      "context": "Официальный курс Банка России на 31 декабря 2026 года составил 83,0028 рубля за доллар и 12,4264 рубля за юань.",
       "category": "corporate",
       "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389733"
-        }
-      ],
-      "published_at": "2026-12-31T18:47:00+03:00"
-    },
-    {
-      "id": "surgutneftegaz-pref-fx-rate",
-      "headline": "Банк России установил официальный курс доллара на уровне 83,0028 рубля и юаня 12,4264 рубля",
-      "context": "С начала года доллар подорожал к рублю на 6,1%, а юань на 11,4%.",
-      "category": "markets",
-      "investment_relevant": true,
-      "importance": 4,
+      "importance": 5,
       "sources": [
         {
           "name": "@mozgovikresearch",
@@ -272,25 +226,10 @@
       "published_at": "2026-12-31T16:23:00+03:00"
     },
     {
-      "id": "makhachkala-port-cargo-2026",
-      "headline": "Махачкалинский морской торговый порт в 2026 году увеличил перевалку грузов на 27,9 процента",
-      "context": "Объем обработанных грузов по итогам года составил 4,1 млн тонн.",
-      "category": "corporate",
-      "investment_relevant": true,
-      "importance": 4,
-      "sources": [
-        {
-          "name": "@interfax_news",
-          "url": "https://t.me/interfax_news/389718"
-        }
-      ],
-      "published_at": "2026-12-31T15:56:00+03:00"
-    },
-    {
-      "id": "us-ban-chinese-cars",
-      "headline": "Президент США запретил ввоз в страну автомобилей из России Китая Ирана и КНДР",
-      "context": "Компаниям с долей китайского владения более 25% запретят продавать или производить авто в США.",
-      "category": "macro",
+      "id": "us-car-import-ban",
+      "headline": "Трамп запретил ввоз в США автомобилей из России Китая Ирана и КНДР",
+      "context": "Закон также запрещает продажу и производство авто в США компаниям с долей китайских владельцев более 25%.",
+      "category": "geopolitics",
       "investment_relevant": false,
       "importance": 4,
       "sources": [
@@ -306,11 +245,11 @@
       "published_at": "2026-12-31T12:11:00+03:00"
     },
     {
-      "id": "oil-rises-us-iran-threat",
-      "headline": "Фьючерсы на нефть Brent выросли до 87,86 доллара за баррель из-за геополитической напряженности",
-      "context": "Рост цен произошел после сообщений о возможных новых ударах США по Ирану.",
+      "id": "brent-oil-rises-iran",
+      "headline": "Фьючерсы на нефть Brent выросли на 4,2% после сообщений о возможных ударах США по Ирану",
+      "context": "Котировки поднялись до $87,86 за баррель на фоне рисков военных действий на Ближнем Востоке.",
       "category": "markets",
-      "investment_relevant": false,
+      "investment_relevant": true,
       "importance": 4,
       "sources": [
         {
@@ -321,9 +260,24 @@
       "published_at": "2026-12-31T12:01:00+03:00"
     },
     {
-      "id": "belarus-crypto-bank-registration",
-      "headline": "Национальный банк Белоруссии зарегистрировал первый в стране криптобанк Уайт Бэнк",
-      "context": "Регулятор включает ЗАО «Уайт Бэнк» в реестр криптобанков с 4 января 2027 года.",
+      "id": "gazprom-armenia-gas-record",
+      "headline": "Газпром установил новый суточный рекорд поставок природного газа в Армению",
+      "context": "Исторический максимум суточного импорта российского газа в Армению был зафиксирован 29 декабря.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/389733"
+        }
+      ],
+      "published_at": "2026-12-31T18:47:00+03:00"
+    },
+    {
+      "id": "belarus-first-cryptobank",
+      "headline": "Национальный банк Белоруссии зарегистрировал первый в стране криптобанк",
+      "context": "ЗАО Уайт Бэнк включается в реестр криптобанков с 4 января 2027 года.",
       "category": "banks",
       "investment_relevant": false,
       "importance": 3,
@@ -340,41 +294,26 @@
       "published_at": "2026-12-31T17:29:00+03:00"
     },
     {
-      "id": "us-death-bets-act",
-      "headline": "Президент США Дональд Трамп подписал закон о запрете биржевых ставок на военные конфликты",
-      "context": "Документ DEATH BETS Act запрещает биржевые пари на события, связанные с гибелью людей и военными действиями.",
-      "category": "macro",
-      "investment_relevant": false,
+      "id": "makhachkala-port-cargo-growth",
+      "headline": "Махачкалинский морской порт увеличил перевалку грузов на 27,9% в 2026 году",
+      "context": "Предприятие обработало 4,1 млн тонн грузов по итогам 2026 года.",
+      "category": "corporate",
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
-          "name": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9227607"
+          "name": "@interfax_news",
+          "url": "https://t.me/interfax_news/389718"
         }
       ],
-      "published_at": "2026-12-31T14:25:00+03:00"
+      "published_at": "2026-12-31T15:56:00+03:00"
     },
     {
-      "id": "manzherok-russian-davos-forum",
-      "headline": "В Горном Алтае в середине января 2027 года пройдет экономический форум Русский Давос",
-      "context": "Встречи пройдут 13–16 января на курорте Манжерок с участием около 100 представителей бизнеса и власти.",
-      "category": "macro",
-      "investment_relevant": false,
-      "importance": 3,
-      "sources": [
-        {
-          "name": "@if_market_news",
-          "url": "https://t.me/if_market_news/88156"
-        }
-      ],
-      "published_at": "2026-12-31T14:03:00+03:00"
-    },
-    {
-      "id": "gold-drops-2026-fed",
-      "headline": "Стоимость золота на торгах в Лондоне снизилась на 18 процентов по итогам 2026 года",
-      "context": "Снижение котировок драгметалла произошло на фоне ужесточения денежно-кредитной политики ФРС США.",
+      "id": "gold-yearly-drop-2026",
+      "headline": "Котировки золота завершают 2026 год падением на 18% на фоне ужесточения политики ФРС",
+      "context": "Падение цены металла за год стало максимальным с 2013 года.",
       "category": "markets",
-      "investment_relevant": false,
+      "investment_relevant": true,
       "importance": 3,
       "sources": [
         {
@@ -383,6 +322,21 @@
         }
       ],
       "published_at": "2026-12-31T12:24:00+03:00"
+    },
+    {
+      "id": "death-bets-act-signed",
+      "headline": "Трамп подписал закон о запрете биржевых ставок на военные конфликты",
+      "context": "Документ запрещает пари на события, связанные с военными действиями и гибелью людей.",
+      "category": "markets",
+      "investment_relevant": false,
+      "importance": 2,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227607"
+        }
+      ],
+      "published_at": "2026-12-31T14:25:00+03:00"
     }
   ],
   "today_agenda": [],
