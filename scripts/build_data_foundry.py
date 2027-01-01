@@ -164,7 +164,7 @@ def build(tickers, output):
     return result
 
 
-def download_database(database=None):
+def download_database(database=None, *, download_seconds=None):
     """Return a path to the versioned export after verifying it against MCP."""
     export = Client().call('get_database_download', {})
     if database is None:
@@ -181,15 +181,27 @@ def download_database(database=None):
         return digest.hexdigest() == export['sha256']
     if not verified(database):
         temporary = database.with_suffix('.download')
-        with requests.get(export['url'], stream=True, timeout=(30, 90)) as response:
-            response.raise_for_status()
-            with temporary.open('wb') as handle:
-                for chunk in response.iter_content(1024 * 1024):
-                    handle.write(chunk)
-        if not verified(temporary):
+        started = time.monotonic()
+        received = 0
+        try:
+            with requests.get(export['url'], stream=True, timeout=(30, 30)) as response:
+                response.raise_for_status()
+                with temporary.open('wb') as handle:
+                    chunks = response.iter_content(1024 * 1024)
+                    if download_seconds:
+                        chunks = iter(lambda: response.raw.read1(1024 * 1024, decode_content=True), b'')
+                    for chunk in chunks:
+                        received += len(chunk)
+                        if received > export['size_bytes']:
+                            raise ValueError('Database exceeded its declared size')
+                        if download_seconds and time.monotonic() - started > download_seconds:
+                            raise TimeoutError('Data Foundry database download exceeded its time budget')
+                        handle.write(chunk)
+            if not verified(temporary):
+                raise ValueError('Database size or SHA-256 mismatch')
+            temporary.replace(database)
+        finally:
             temporary.unlink(missing_ok=True)
-            raise ValueError('Database size or SHA-256 mismatch')
-        temporary.replace(database)
     return database, export
 
 

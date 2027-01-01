@@ -91,5 +91,29 @@
     },
     "published_at": "2026-02-26",
     "crosscheck_url": "https://rostelecom.e-disclosure.ru/portal/files.aspx?attempt=1&id=141&type=4"
+  },
+  {
+    "ticker": "NVTK",
+    "period_end": "2025-12-31",
+    "scope": "consolidated",
+    "basis": "IFRS",
+    "normalized_currency": "RUB",
+    "monetary_unit": "million",
+    "source_url": "https://www.novatek.ru/common/upload/doc/Novatek_FS_12m2025_RUS.pdf",
+    "crosscheck_url": "https://www.novatek.ru/ru/press/releases/printable.php?from_4=2&id_4=7574",
+    "published_at": "2026-02-11",
+    "document_sha256": "598acd0a2660bf8c04e0ae5f0c08d8530d5228faad0191ad33eaf57e46219e90",
+    "values": {
+      "revenue_mln": "1445593",
+      "net_profit_mln": "186033",
+      "assets_mln": "3589106",
+      "equity_mln": "2842305"
+    },
+    "locators": {
+      "revenue_mln": "8: Итого выручка от реализации",
+      "net_profit_mln": "8: Прибыль",
+      "assets_mln": "7: Итого активы",
+      "equity_mln": "7: Итого капитал"
+    }
   }
 ]

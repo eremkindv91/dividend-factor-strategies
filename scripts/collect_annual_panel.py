@@ -352,9 +352,10 @@ def main():
         database, dataset, observed = args.database, {"source":"local SQLite"}, None
     else:
         try:
-            database, export = download_database()
+            print("Получаем версию Data Foundry и проверяем кеш SQLite.", flush=True)
+            database, export = download_database(download_seconds=300)
         except (OSError,ValueError,KeyError) as error:
-            print(f"Экспорт Data Foundry недоступен: {type(error).__name__}")
+            print(f"Экспорт Data Foundry недоступен: {type(error).__name__}", flush=True)
             database, dataset, observed = None, {"source":"unavailable"}, None
         else:
             dataset = export["dataset"]
