@@ -1,0 +1,443 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-29T04:49:10+00:00",
+  "data_as_of": "2026-12-28",
+  "benchmark": "MCFTR",
+  "horizon_sessions": 20,
+  "run": {
+    "run_id": "2026-12-28-abe94657-e25a3316",
+    "as_of": "2026-12-28",
+    "calculated_at": "2026-12-29T04:49:10+00:00",
+    "model_version": "elastic_net:abe9465755b0c3af",
+    "artifact_hash": "abe9465755b0c3af",
+    "universe_version": "0ed2782193b0de5e",
+    "features_version": "627fc6a9f0aa7200",
+    "constraints_hash": "e25a33166a958b0b",
+    "cost_model_version": "one_way_30bps_v1",
+    "signal_valid_until": null,
+    "next_review_at": null,
+    "next_execution_at": null
+  },
+  "model_status": "research_only",
+  "data_status": "degraded",
+  "signal_status": "no_signal",
+  "action_status": "no_trade",
+  "signal": {
+    "action": "no_trade",
+    "status": "no_signal",
+    "title": "Целевой состав не сформирован",
+    "reason": "Входы модели не прошли контроль качества. Новые веса и операции не публикуются.",
+    "mode": "monthly_threshold"
+  },
+  "published_portfolio": null,
+  "candidate_portfolio": {
+    "run_id": "2026-12-28-abe94657-e25a3316",
+    "as_of": "2026-12-28",
+    "calculated_at": "2026-12-29T04:49:10+00:00",
+    "model_version": "elastic_net:abe9465755b0c3af",
+    "artifact_hash": "abe9465755b0c3af",
+    "universe_version": "0ed2782193b0de5e",
+    "features_version": "627fc6a9f0aa7200",
+    "constraints_hash": "e25a33166a958b0b",
+    "cost_model_version": "one_way_30bps_v1",
+    "signal_valid_until": null,
+    "next_review_at": null,
+    "next_execution_at": null,
+    "status": "rejected",
+    "method": "HRP",
+    "positions": [
+      {
+        "ticker": "FLOT",
+        "name": "Совкомфлот",
+        "sector": "Транспорт",
+        "calculated_weight": 0.05993,
+        "expected_excess_return_20d": -0.008542,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "DOMRF",
+        "name": "ДОМ.РФ",
+        "sector": "Финансы",
+        "calculated_weight": 0.059452,
+        "expected_excess_return_20d": -0.008879,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "HEAD",
+        "name": "Хэдхантер",
+        "sector": "IT",
+        "calculated_weight": 0.058825,
+        "expected_excess_return_20d": -0.007086,
+        "sector_drivers": []
+      },
+      {
+        "ticker": "SNGS",
+        "name": "Сургутнефтегаз",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024445,
+        "expected_excess_return_20d": -0.007289,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "TATNP",
+        "name": "Татнфт 3ап",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024435,
+        "expected_excess_return_20d": 0.007504,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "SNGSP",
+        "name": "Сургутнефтегаз ап",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024416,
+        "expected_excess_return_20d": -0.005939,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "RNFT",
+        "name": "РуссНфт ао",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024406,
+        "expected_excess_return_20d": -0.006645,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "ROSN",
+        "name": "Роснефть",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024383,
+        "expected_excess_return_20d": -0.008041,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "NVTK",
+        "name": "Новатэк ао",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024376,
+        "expected_excess_return_20d": -0.004366,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "SIBN",
+        "name": "Газпрнефть",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.024332,
+        "expected_excess_return_20d": 0.005625,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "TATN",
+        "name": "Татнфт 3ао",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.023914,
+        "expected_excess_return_20d": 0.005348,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      },
+      {
+        "ticker": "LKOH",
+        "name": "ЛУКОЙЛ",
+        "sector": "Нефть и газ",
+        "calculated_weight": 0.020234,
+        "expected_excess_return_20d": -0.006887,
+        "sector_drivers": [
+          {
+            "factor": "oil_sector_return_20d",
+            "value": -0.0816,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_return_60d",
+            "value": -0.0851,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          },
+          {
+            "factor": "oil_sector_relative_20d",
+            "value": -0.0049,
+            "direction": "negative",
+            "data_as_of": "2026-12-28",
+            "status": "APPROVED"
+          }
+        ]
+      }
+    ],
+    "cash_weight": 0.606851,
+    "diagnostic_turnover": 0.393149,
+    "diagnostic_cost_rub": 1179.45,
+    "affects_current_portfolio": false
+  },
+  "execution": {
+    "status": "no_trade",
+    "turnover": null,
+    "estimated_cost_rub": null,
+    "one_way_cost_bps": 30.0,
+    "turnover_cap": 0.4,
+    "turnover_formula": "0.5 * sum(abs(target_weight - current_weight)), including cash",
+    "next_review_at": null,
+    "next_execution_at": null
+  },
+  "portfolio": {
+    "method": "HRP",
+    "positions": [],
+    "cash_weight": 1.0,
+    "turnover": null,
+    "estimated_cost_rub": null,
+    "one_way_cost_bps": 30.0,
+    "annualized_volatility": null,
+    "beta": null,
+    "fallback_reason": "max-sharpe failed: Positive directional derivative for linesearch"
+  },
+  "model": {
+    "champion": "elastic_net",
+    "status": "research_only",
+    "prediction_gate_status": "APPROVED",
+    "forecast_shrinkage": 0.35
+  },
+  "data_quality": {
+    "status": "DEGRADED",
+    "investable_companies": 60,
+    "stale_days": 1
+  },
+  "sector_features": {
+    "status": "DEGRADED",
+    "approved_packs": [
+      "OIL_AND_GAS",
+      "CONSUMER_SECTOR"
+    ],
+    "research_only_packs": [
+      "STEEL_AND_FERROUS_METALS",
+      "BANKS_AND_FINANCIALS",
+      "REAL_ESTATE_DEVELOPERS",
+      "ELECTRIC_UTILITIES",
+      "INFORMATION_TECHNOLOGY",
+      "TELECOMMUNICATIONS",
+      "TRANSPORT",
+      "CHEMICALS_AND_PETROCHEMICALS",
+      "FINANCIAL_SERVICES"
+    ],
+    "blocked_issuer_exposures": true,
+    "last_checked_at": "2026-12-29T04:43:20.281170+00:00"
+  },
+  "diagnostics": {
+    "predictive_gate": {
+      "status": "pass",
+      "actual": {
+        "n": 1435,
+        "mae": 0.06114328480218348,
+        "rmse": 0.08750939054041319,
+        "spearman_ic": 0.12501317874067808,
+        "pearson_ic": 0.08095863142596131,
+        "hit_rate": 0.5756097560975609,
+        "top_decile_mean_excess_return": -0.024704146232873432,
+        "top_bottom_spread": 0.017228894672260464
+      },
+      "thresholds": {
+        "spearman_ic_above_best_baseline_by": 0.01,
+        "hit_rate_minimum": 0.5
+      }
+    },
+    "portfolio_gate": {
+      "status": "fail",
+      "actual": {
+        "excess_cumulative_return": -0.11985,
+        "sharpe_after_costs": -0.610811
+      },
+      "thresholds": {
+        "excess_cumulative_return": "> 0",
+        "sharpe_after_costs": "> 0"
+      }
+    },
+    "constraints": {
+      "turnover_actual": 0.393149,
+      "turnover_cap": 0.4,
+      "one_way_cost_bps": 30.0,
+      "solver_method": "HRP"
+    }
+  },
+  "limitations": [
+    "Исследовательский модельный портфель, не индивидуальная инвестиционная рекомендация.",
+    "Исторический состав бумаг пока неполон: в backtest остаётся остаточный survivorship risk.",
+    "Неразрешённые split-like наблюдения исключаются, а не исправляются догадкой.",
+    "Прогнозы неопределённы; система может воздержаться от изменения портфеля."
+  ]
+}

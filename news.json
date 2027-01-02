@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:42:38+03:00",
+  "session_open": "10:00 MSK",
+  "external_backdrop": "Американские фондовые индексы завершили торги снижением, в то время как азиатские рынки, нефть Brent и золото выросли.",
+  "market_snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7265.61",
+      "change_pct": "-0.90%",
+      "as_of": "2026-12-31",
+      "group": "global_equity"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24493.17",
+      "change_pct": "-0.96%",
+      "as_of": "2026-12-31",
+      "group": "global_equity"
+    },
+    {
+      "name": "Nikkei 225",
+      "value": "61060.46",
+      "change_pct": "+0.50%",
+      "as_of": "2026-12-30",
+      "group": "global_equity"
+    },
+    {
+      "name": "Hang Seng",
+      "value": "22773.48",
+      "change_pct": "+0.22%",
+      "as_of": "2026-12-31",
+      "group": "global_equity"
+    },
+    {
+      "name": "Brent",
+      "value": "90.33",
+      "change_pct": "+3.79%",
+      "as_of": "2026-12-31",
+      "group": "commodity"
+    },
+    {
+      "name": "Золото",
+      "value": "3596.70",
+      "change_pct": "+1.79%",
+      "as_of": "2026-12-31",
+      "group": "commodity"
+    },
+    {
+      "name": "IMOEX",
+      "value": "2181.17",
+      "change_pct": "+0.25%",
+      "as_of": "2026-12-30 23:50:03",
+      "group": "ru_equity"
+    },
+    {
+      "name": "RTS",
+      "value": "827.82",
+      "change_pct": "-0.86%",
+      "as_of": "2026-12-30 23:50:02",
+      "group": "ru_equity"
+    },
+    {
+      "name": "USD/RUB",
+      "value": "84.17",
+      "change_pct": "+1.35%",
+      "as_of": "2026-12-30 23:54:58",
+      "group": "fx"
+    },
+    {
+      "name": "CNY/RUB",
+      "value": "12.43",
+      "change_pct": "+1.14%",
+      "as_of": "2026-12-30 23:50:01",
+      "group": "fx"
+    }
+  ],
+  "overnight": [
+    {
+      "id": "rosseti-deals",
+      "headline": "Президент разрешил сделки с пакетами акций двух дочерних структур Россетей",
+      "context": "Специальное разрешение выдано на сделки с 16% акций Россети Центр и 16,5% акций Россети Центр и Приволжье компании New Russian Generation Limited.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227835"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1140068"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425530-sdelki-aktsiyami-rossetei"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/quote/30/12/2026/6b2d375643bbd3f7b312acc9"
+        }
+      ],
+      "published_at": "2027-01-01T19:28:00+03:00"
+    },
+    {
+      "id": "transneft-tariffs",
+      "headline": "Тарифы Транснефти на прокачку нефти и нефтепродуктов выросли на 5%",
+      "context": "Повышение тарифов компании вступило в силу с 1 января 2027 года.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398871"
+        }
+      ],
+      "published_at": "2027-01-01T14:09:00+03:00"
+    },
+    {
+      "id": "eu-lng-ban",
+      "headline": "Вступил в силу запрет Евросоюза на импорт российского СПГ по долгосрочным контрактам",
+      "context": "Одновременно начал действовать запрет Великобритании на морские перевозки СПГ и импорт нефтепродуктов.",
+      "category": "corporate",
+      "investment_relevant": true,
+      "importance": 4,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret"
+        },
+        {
+          "name": "@markettwits",
+          "url": "https://t.me/markettwits/398872"
+        }
+      ],
+      "published_at": "2027-01-01T09:09:00+03:00"
+    },
+    {
+      "id": "usn-income-limit",
+      "headline": "Предельный доход для работы на упрощенной системе налогообложения вырос до 518,85 млн рублей",
+      "context": "Новый лимит вступил в силу с 1 января, при этом право на патентную систему сохраняется при доходах до 15 млн рублей.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/business/29/12/2026/6b2e08cc8f5820a5e761752b"
+        }
+      ],
+      "published_at": "2027-01-01T20:29:00+03:00"
+    },
+    {
+      "id": "deposit-tax-deduction",
+      "headline": "С 2027 года гражданам стали доступны налоговые вычеты на проценты по вкладам",
+      "context": "Изменения вступили в силу в рамках обновления налогового законодательства.",
+      "category": "banks",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/finance/news/2027/01/01/1425517-dostupni-nalogovie"
+        }
+      ],
+      "published_at": "2027-01-01T15:38:00+03:00"
+    },
+    {
+      "id": "mrot-increase",
+      "headline": "Минимальный размер оплаты труда в России вырос до 29 935 рублей с 1 января",
+      "context": "Показатель вырос на 1 842 рубля по сравнению с предыдущим значением.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227719"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1140057"
+        },
+        {
+          "name": "РБК",
+          "url": "https://www.rbc.ru/society/01/01/2027/6b325b73fbb62ffe2662231f"
+        }
+      ],
+      "published_at": "2027-01-01T11:57:00+03:00"
+    },
+    {
+      "id": "food-price-monitoring",
+      "headline": "В России запущен государственный мониторинг цен на продукты по цепочке поставок",
+      "context": "Вступивший в силу закон вводит систему контроля цен от производителя до магазина.",
+      "category": "macro",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9227696"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring"
+        }
+      ],
+      "published_at": "2027-01-01T10:34:00+03:00"
+    },
+    {
+      "id": "digital-ruble-limit",
+      "headline": "Лимит пополнения кошелька цифрового рубля вырос до 1 млн рублей в месяц",
+      "context": "С 1 января 2027 года граждане могут пополнять цифровые счета со своих банковских счетов на сумму до 1 млн рублей в месяц.",
+      "category": "cb_policy",
+      "investment_relevant": false,
+      "importance": 3,
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1140013"
+        }
+      ],
+      "published_at": "2027-01-01T04:23:00+03:00"
+    }
+  ],
+  "yesterday": [],
+  "today_agenda": [],
+  "briefing": {
+    "kind": "weekend",
+    "title": "Обзор недели",
+    "context": "в выходной день, когда биржа закрыта",
+    "last_trading_day": "2026-12-31"
+  }
+}
